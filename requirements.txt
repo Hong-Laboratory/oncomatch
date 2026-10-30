@@ -1,0 +1,5 @@
+# Tested with Python 3.12.
+pandas>=2.2,<3
+numpy>=1.26,<2
+matplotlib>=3.8
+pytest>=8

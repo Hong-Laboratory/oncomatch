@@ -1,0 +1,1773 @@
+HemOnc_component_name,Diseases,ROA,Drug,Disease
+Cyclophosphamide,Diffuse large B-cell lymphoma,IV,Cyclophosphamide,Diffuse large B-cell lymphoma
+Cyclophosphamide,Light-chain (AL) amyloidosis,IV,Cyclophosphamide,Light-chain (AL) amyloidosis
+Cyclophosphamide,Hodgkin lymphoma nodular lymphocyte-predominant,IV,Cyclophosphamide,Hodgkin lymphoma nodular lymphocyte-predominant
+Cyclophosphamide,Classical Hodgkin lymphoma pediatric,IV,Cyclophosphamide,Classical Hodgkin lymphoma pediatric
+Cyclophosphamide,Anaplastic glioma,IV,Cyclophosphamide,Anaplastic glioma
+Cyclophosphamide,High-grade B-cell lymphoma,IV,Cyclophosphamide,High-grade B-cell lymphoma
+Cyclophosphamide,Burkitt lymphoma,IV,Cyclophosphamide,Burkitt lymphoma
+Cyclophosphamide,Acute myeloid leukemia,IV,Cyclophosphamide,Acute myeloid leukemia
+Cyclophosphamide,Osteosarcoma,IV,Cyclophosphamide,Osteosarcoma
+Cyclophosphamide,Ewing sarcoma,IV,Cyclophosphamide,Ewing sarcoma
+Cyclophosphamide,Ovarian cancer,IV,Cyclophosphamide,Ovarian cancer
+Cyclophosphamide,T-cell acute lymphoblastic leukemia,IV,Cyclophosphamide,T-cell acute lymphoblastic leukemia
+Cyclophosphamide,Mantle cell lymphoma,IV,Cyclophosphamide,Mantle cell lymphoma
+Cyclophosphamide,Testicular cancer,IV,Cyclophosphamide,Testicular cancer
+Cyclophosphamide,Post-transplant lymphoproliferative disorder,IV,Cyclophosphamide,Post-transplant lymphoproliferative disorder
+Cyclophosphamide,Pheochromocytoma,IV,Cyclophosphamide,Pheochromocytoma
+Cyclophosphamide,Follicular lymphoma,IV,Cyclophosphamide,Follicular lymphoma
+Cyclophosphamide,Chronic lymphocytic leukemia,IV,Cyclophosphamide,Chronic lymphocytic leukemia
+Cyclophosphamide,Anaplastic large cell lymphoma,IV,Cyclophosphamide,Anaplastic large cell lymphoma
+Cyclophosphamide,Glioblastoma,IV,Cyclophosphamide,Glioblastoma
+Cyclophosphamide,Non-small cell lung cancer,IV,Cyclophosphamide,Non-small cell lung cancer
+Cyclophosphamide,Thymoma,IV,Cyclophosphamide,Thymoma
+Cyclophosphamide,Transformed lymphoma,IV,Cyclophosphamide,Transformed lymphoma
+Cyclophosphamide,Classical Hodgkin lymphoma,IV,Cyclophosphamide,Classical Hodgkin lymphoma
+Cyclophosphamide,CNS lymphoma,IV,Cyclophosphamide,CNS lymphoma
+Cyclophosphamide,Chronic myeloid leukemia,IV,Cyclophosphamide,Chronic myeloid leukemia
+Cyclophosphamide,Peripheral T-cell lymphoma,IV,Cyclophosphamide,Peripheral T-cell lymphoma
+Cyclophosphamide,Primary mediastinal B-cell lymphoma,IV,Cyclophosphamide,Primary mediastinal B-cell lymphoma
+Cyclophosphamide,CNS leukemia,IV,Cyclophosphamide,CNS leukemia
+Cyclophosphamide,B-cell acute lymphoblastic leukemia,IV,Cyclophosphamide,B-cell acute lymphoblastic leukemia
+Cyclophosphamide,Breast cancer,IV,Cyclophosphamide,Breast cancer
+Cyclophosphamide,Neuroblastoma,IV,Cyclophosphamide,Neuroblastoma
+Cyclophosphamide,Small cell lung cancer,IV,Cyclophosphamide,Small cell lung cancer
+Cyclophosphamide,Graft versus host disease,IV,Cyclophosphamide,Graft versus host disease
+Cyclophosphamide,Acute myeloid leukemia pediatric,IV,Cyclophosphamide,Acute myeloid leukemia pediatric
+Cyclophosphamide,Multiple myeloma,IV,Cyclophosphamide,Multiple myeloma
+Cyclophosphamide,B-cell acute lymphoblastic leukemia pediatric,IV,Cyclophosphamide,B-cell acute lymphoblastic leukemia pediatric
+Cyclophosphamide,Myelodysplastic syndrome,IV,Cyclophosphamide,Myelodysplastic syndrome
+Cyclophosphamide,HIV-associated lymphoma,IV,Cyclophosphamide,HIV-associated lymphoma
+Cyclophosphamide,Medulloblastoma,IV,Cyclophosphamide,Medulloblastoma
+Cyclophosphamide,Adult T-cell leukemia-lymphoma,IV,Cyclophosphamide,Adult T-cell leukemia-lymphoma
+Cyclophosphamide,Rhabdomyosarcoma pediatric,IV,Cyclophosphamide,Rhabdomyosarcoma pediatric
+Cyclophosphamide,Indolent lymphoma,IV,Cyclophosphamide,Indolent lymphoma
+Fludarabine,Transformed lymphoma,IV,Fludarabine,Transformed lymphoma
+Fludarabine,Diffuse large B-cell lymphoma,IV,Fludarabine,Diffuse large B-cell lymphoma
+Fludarabine,Classical Hodgkin lymphoma,IV,Fludarabine,Classical Hodgkin lymphoma
+Fludarabine,Acute myeloid leukemia pediatric,IV,Fludarabine,Acute myeloid leukemia pediatric
+Fludarabine,Mantle cell lymphoma,IV,Fludarabine,Mantle cell lymphoma
+Fludarabine,Myelodysplastic syndrome,IV,Fludarabine,Myelodysplastic syndrome
+Fludarabine,Follicular lymphoma,IV,Fludarabine,Follicular lymphoma
+Fludarabine,Chronic lymphocytic leukemia,IV,Fludarabine,Chronic lymphocytic leukemia
+Fludarabine,Peripheral T-cell lymphoma,IV,Fludarabine,Peripheral T-cell lymphoma
+Fludarabine,Indolent lymphoma,IV,Fludarabine,Indolent lymphoma
+Fludarabine,Acute myeloid leukemia,IV,Fludarabine,Acute myeloid leukemia
+Ibritumomab tiuxetan,Follicular lymphoma,IV,Ibritumomab tiuxetan,Follicular lymphoma
+Ibritumomab tiuxetan,Diffuse large B-cell lymphoma,IV,Ibritumomab tiuxetan,Diffuse large B-cell lymphoma
+Rituximab,Immune thrombocytopenia,IV,Rituximab,Immune thrombocytopenia
+Rituximab,Transformed lymphoma,IV,Rituximab,Transformed lymphoma
+Rituximab,Diffuse large B-cell lymphoma,IV,Rituximab,Diffuse large B-cell lymphoma
+Rituximab,Classical Hodgkin lymphoma,IV,Rituximab,Classical Hodgkin lymphoma
+Rituximab,CNS lymphoma,IV,Rituximab,CNS lymphoma
+Rituximab,Hairy cell leukemia,IV,Rituximab,Hairy cell leukemia
+Rituximab,Primary mediastinal B-cell lymphoma,IV,Rituximab,Primary mediastinal B-cell lymphoma
+Rituximab,High-grade B-cell lymphoma,IV,Rituximab,High-grade B-cell lymphoma
+Rituximab,B-cell acute lymphoblastic leukemia,IV,Rituximab,B-cell acute lymphoblastic leukemia
+Rituximab,Burkitt lymphoma,IV,Rituximab,Burkitt lymphoma
+Rituximab,Waldenstroem macroglobulinemia,IV,Rituximab,Waldenstroem macroglobulinemia
+Rituximab,Warm autoimmune hemolytic anemia,IV,Rituximab,Warm autoimmune hemolytic anemia
+Rituximab,MALT lymphoma,IV,Rituximab,MALT lymphoma
+Rituximab,Graft versus host disease,IV,Rituximab,Graft versus host disease
+Rituximab,Mantle cell lymphoma,IV,Rituximab,Mantle cell lymphoma
+Rituximab,Post-transplant lymphoproliferative disorder,IV,Rituximab,Post-transplant lymphoproliferative disorder
+Rituximab,Follicular lymphoma,IV,Rituximab,Follicular lymphoma
+Rituximab,Chronic lymphocytic leukemia,IV,Rituximab,Chronic lymphocytic leukemia
+Rituximab,Anaplastic large cell lymphoma,IV,Rituximab,Anaplastic large cell lymphoma
+Rituximab,HIV-associated lymphoma,IV,Rituximab,HIV-associated lymphoma
+Rituximab,Peripheral T-cell lymphoma,IV,Rituximab,Peripheral T-cell lymphoma
+Rituximab,Indolent lymphoma,IV,Rituximab,Indolent lymphoma
+Cytarabine,Transformed lymphoma,IV,Cytarabine,Transformed lymphoma
+Cytarabine,Diffuse large B-cell lymphoma,IV,Cytarabine,Diffuse large B-cell lymphoma
+Cytarabine,Classical Hodgkin lymphoma,IV,Cytarabine,Classical Hodgkin lymphoma
+Cytarabine,Acute promyelocytic leukemia,IV,Cytarabine,Acute promyelocytic leukemia
+Cytarabine,CNS lymphoma,IV,Cytarabine,CNS lymphoma
+Cytarabine,Chronic myeloid leukemia,IV,Cytarabine,Chronic myeloid leukemia
+Cytarabine,Classical Hodgkin lymphoma pediatric,IV,Cytarabine,Classical Hodgkin lymphoma pediatric
+Cytarabine,CNS leukemia,IV,Cytarabine,CNS leukemia
+Cytarabine,Burkitt lymphoma,IV,Cytarabine,Burkitt lymphoma
+Cytarabine,B-cell acute lymphoblastic leukemia,IV,Cytarabine,B-cell acute lymphoblastic leukemia
+Cytarabine,Langerhans cell histiocytosis,IV,Cytarabine,Langerhans cell histiocytosis
+Cytarabine,Acute myeloid leukemia,IV,Cytarabine,Acute myeloid leukemia
+Cytarabine,Acute myeloid leukemia pediatric,IV,Cytarabine,Acute myeloid leukemia pediatric
+Cytarabine,T-cell acute lymphoblastic leukemia,IV,Cytarabine,T-cell acute lymphoblastic leukemia
+Cytarabine,B-cell acute lymphoblastic leukemia pediatric,IV,Cytarabine,B-cell acute lymphoblastic leukemia pediatric
+Cytarabine,Mantle cell lymphoma,IV,Cytarabine,Mantle cell lymphoma
+Cytarabine,Myelodysplastic syndrome,IV,Cytarabine,Myelodysplastic syndrome
+Cytarabine,Follicular lymphoma,IV,Cytarabine,Follicular lymphoma
+Cytarabine,Chronic lymphocytic leukemia,IV,Cytarabine,Chronic lymphocytic leukemia
+Cytarabine,Indolent lymphoma,IV,Cytarabine,Indolent lymphoma
+Daunorubicin,Acute promyelocytic leukemia,IV,Daunorubicin,Acute promyelocytic leukemia
+Daunorubicin,Acute myeloid leukemia pediatric,IV,Daunorubicin,Acute myeloid leukemia pediatric
+Daunorubicin,T-cell acute lymphoblastic leukemia,IV,Daunorubicin,T-cell acute lymphoblastic leukemia
+Daunorubicin,B-cell acute lymphoblastic leukemia pediatric,IV,Daunorubicin,B-cell acute lymphoblastic leukemia pediatric
+Daunorubicin,CNS leukemia,IV,Daunorubicin,CNS leukemia
+Daunorubicin,B-cell acute lymphoblastic leukemia,IV,Daunorubicin,B-cell acute lymphoblastic leukemia
+Daunorubicin,Acute myeloid leukemia,IV,Daunorubicin,Acute myeloid leukemia
+Daunorubicin,T-cell acute lymphoblastic leukemia pediatric,IV,Daunorubicin,T-cell acute lymphoblastic leukemia pediatric
+Idarubicin,B-cell acute lymphoblastic leukemia,IV,Idarubicin,B-cell acute lymphoblastic leukemia
+Idarubicin,Acute promyelocytic leukemia,IV,Idarubicin,Acute promyelocytic leukemia
+Idarubicin,Acute myeloid leukemia pediatric,IV,Idarubicin,Acute myeloid leukemia pediatric
+Idarubicin,CNS leukemia,IV,Idarubicin,CNS leukemia
+Idarubicin,Acute myeloid leukemia,IV,Idarubicin,Acute myeloid leukemia
+Gemtuzumab ozogamicin,Acute promyelocytic leukemia,IV,Gemtuzumab ozogamicin,Acute promyelocytic leukemia
+Gemtuzumab ozogamicin,Acute myeloid leukemia,IV,Gemtuzumab ozogamicin,Acute myeloid leukemia
+Gemtuzumab ozogamicin,Acute myeloid leukemia pediatric,IV,Gemtuzumab ozogamicin,Acute myeloid leukemia pediatric
+Mitoxantrone,Diffuse large B-cell lymphoma,IV,Mitoxantrone,Diffuse large B-cell lymphoma
+Mitoxantrone,Classical Hodgkin lymphoma,IV,Mitoxantrone,Classical Hodgkin lymphoma
+Mitoxantrone,Acute promyelocytic leukemia,IV,Mitoxantrone,Acute promyelocytic leukemia
+Mitoxantrone,Acute myeloid leukemia pediatric,IV,Mitoxantrone,Acute myeloid leukemia pediatric
+Mitoxantrone,Mantle cell lymphoma,IV,Mitoxantrone,Mantle cell lymphoma
+Mitoxantrone,B-cell acute lymphoblastic leukemia pediatric,IV,Mitoxantrone,B-cell acute lymphoblastic leukemia pediatric
+Mitoxantrone,Primary mediastinal B-cell lymphoma,IV,Mitoxantrone,Primary mediastinal B-cell lymphoma
+Mitoxantrone,Follicular lymphoma,IV,Mitoxantrone,Follicular lymphoma
+Mitoxantrone,Chronic lymphocytic leukemia,IV,Mitoxantrone,Chronic lymphocytic leukemia
+Mitoxantrone,CNS leukemia,IV,Mitoxantrone,CNS leukemia
+Mitoxantrone,B-cell acute lymphoblastic leukemia,IV,Mitoxantrone,B-cell acute lymphoblastic leukemia
+Mitoxantrone,Breast cancer,IV,Mitoxantrone,Breast cancer
+Mitoxantrone,Prostate cancer,IV,Mitoxantrone,Prostate cancer
+Mitoxantrone,Indolent lymphoma,IV,Mitoxantrone,Indolent lymphoma
+Mitoxantrone,Acute myeloid leukemia,IV,Mitoxantrone,Acute myeloid leukemia
+Mitoxantrone,MALT lymphoma,IV,Mitoxantrone,MALT lymphoma
+Mitoxantrone,T-cell acute lymphoblastic leukemia pediatric,IV,Mitoxantrone,T-cell acute lymphoblastic leukemia pediatric
+Brentuximab vedotin,Classical Hodgkin lymphoma pediatric,IV,Brentuximab vedotin,Classical Hodgkin lymphoma pediatric
+Brentuximab vedotin,Anaplastic large cell lymphoma,IV,Brentuximab vedotin,Anaplastic large cell lymphoma
+Brentuximab vedotin,Classical Hodgkin lymphoma,IV,Brentuximab vedotin,Classical Hodgkin lymphoma
+Brentuximab vedotin,Diffuse large B-cell lymphoma,IV,Brentuximab vedotin,Diffuse large B-cell lymphoma
+Brentuximab vedotin,Peripheral T-cell lymphoma,IV,Brentuximab vedotin,Peripheral T-cell lymphoma
+Dacarbazine,Neuroblastoma,IV,Dacarbazine,Neuroblastoma
+Dacarbazine,Classical Hodgkin lymphoma,IV,Dacarbazine,Classical Hodgkin lymphoma
+Dacarbazine,Uveal melanoma,IV,Dacarbazine,Uveal melanoma
+Dacarbazine,Melanoma,IV,Dacarbazine,Melanoma
+Dacarbazine,Soft tissue sarcoma,IV,Dacarbazine,Soft tissue sarcoma
+Dacarbazine,Classical Hodgkin lymphoma pediatric,IV,Dacarbazine,Classical Hodgkin lymphoma pediatric
+Dacarbazine,Pheochromocytoma,IV,Dacarbazine,Pheochromocytoma
+Dacarbazine,Leiomyosarcoma,IV,Dacarbazine,Leiomyosarcoma
+Doxorubicin,Urothelial carcinoma,IV,Doxorubicin,Urothelial carcinoma
+Doxorubicin,Diffuse large B-cell lymphoma,IV,Doxorubicin,Diffuse large B-cell lymphoma
+Doxorubicin,Gastric cancer,IV,Doxorubicin,Gastric cancer
+Doxorubicin,Classical Hodgkin lymphoma pediatric,IV,Doxorubicin,Classical Hodgkin lymphoma pediatric
+Doxorubicin,Hepatocellular carcinoma,IV,Doxorubicin,Hepatocellular carcinoma
+Doxorubicin,Bladder cancer,IV,Doxorubicin,Bladder cancer
+Doxorubicin,High-grade B-cell lymphoma,IV,Doxorubicin,High-grade B-cell lymphoma
+Doxorubicin,Burkitt lymphoma,IV,Doxorubicin,Burkitt lymphoma
+Doxorubicin,Adrenocortical carcinoma,IV,Doxorubicin,Adrenocortical carcinoma
+Doxorubicin,Acute myeloid leukemia,IV,Doxorubicin,Acute myeloid leukemia
+Doxorubicin,Osteosarcoma,IV,Doxorubicin,Osteosarcoma
+Doxorubicin,Endometrial cancer,IV,Doxorubicin,Endometrial cancer
+Doxorubicin,Osteosarcoma pediatric,IV,Doxorubicin,Osteosarcoma pediatric
+Doxorubicin,Kaposi sarcoma,IV,Doxorubicin,Kaposi sarcoma
+Doxorubicin,Neuroendocrine tumor,IV,Doxorubicin,Neuroendocrine tumor
+Doxorubicin,Ewing sarcoma,IV,Doxorubicin,Ewing sarcoma
+Doxorubicin,Ovarian cancer,IV,Doxorubicin,Ovarian cancer
+Doxorubicin,Mantle cell lymphoma,IV,Doxorubicin,Mantle cell lymphoma
+Doxorubicin,Post-transplant lymphoproliferative disorder,IV,Doxorubicin,Post-transplant lymphoproliferative disorder
+Doxorubicin,Sarcomatoid renal cell carcinoma,IV,Doxorubicin,Sarcomatoid renal cell carcinoma
+Doxorubicin,Follicular lymphoma,IV,Doxorubicin,Follicular lymphoma
+Doxorubicin,Chronic lymphocytic leukemia,IV,Doxorubicin,Chronic lymphocytic leukemia
+Doxorubicin,Anaplastic large cell lymphoma,IV,Doxorubicin,Anaplastic large cell lymphoma
+Doxorubicin,Pancreatic NET,IV,Doxorubicin,Pancreatic NET
+Doxorubicin,T-cell acute lymphoblastic leukemia pediatric,IV,Doxorubicin,T-cell acute lymphoblastic leukemia pediatric
+Doxorubicin,Non-small cell lung cancer,IV,Doxorubicin,Non-small cell lung cancer
+Doxorubicin,Thymoma,IV,Doxorubicin,Thymoma
+Doxorubicin,Transformed lymphoma,IV,Doxorubicin,Transformed lymphoma
+Doxorubicin,Classical Hodgkin lymphoma,IV,Doxorubicin,Classical Hodgkin lymphoma
+Doxorubicin,CNS lymphoma,IV,Doxorubicin,CNS lymphoma
+Doxorubicin,Primary mediastinal B-cell lymphoma,IV,Doxorubicin,Primary mediastinal B-cell lymphoma
+Doxorubicin,CNS leukemia,IV,Doxorubicin,CNS leukemia
+Doxorubicin,B-cell acute lymphoblastic leukemia,IV,Doxorubicin,B-cell acute lymphoblastic leukemia
+Doxorubicin,Breast cancer,IV,Doxorubicin,Breast cancer
+Doxorubicin,Prostate cancer,IV,Doxorubicin,Prostate cancer
+Doxorubicin,Neuroblastoma,IV,Doxorubicin,Neuroblastoma
+Doxorubicin,Small cell lung cancer,IV,Doxorubicin,Small cell lung cancer
+Doxorubicin,Acute myeloid leukemia pediatric,IV,Doxorubicin,Acute myeloid leukemia pediatric
+Doxorubicin,Multiple myeloma,IV,Doxorubicin,Multiple myeloma
+Doxorubicin,B-cell acute lymphoblastic leukemia pediatric,IV,Doxorubicin,B-cell acute lymphoblastic leukemia pediatric
+Doxorubicin,Soft tissue sarcoma,IV,Doxorubicin,Soft tissue sarcoma
+Doxorubicin,Anaplastic large cell lymphoma pediatric,IV,Doxorubicin,Anaplastic large cell lymphoma pediatric
+Doxorubicin,Pancreatic cancer,IV,Doxorubicin,Pancreatic cancer
+Doxorubicin,HIV-associated lymphoma,IV,Doxorubicin,HIV-associated lymphoma
+Doxorubicin,Adult T-cell leukemia-lymphoma,IV,Doxorubicin,Adult T-cell leukemia-lymphoma
+Doxorubicin,Peripheral T-cell lymphoma,IV,Doxorubicin,Peripheral T-cell lymphoma
+Doxorubicin,Indolent lymphoma,IV,Doxorubicin,Indolent lymphoma
+Doxorubicin,Leiomyosarcoma,IV,Doxorubicin,Leiomyosarcoma
+Vinblastine,Non-small cell lung cancer,IV,Vinblastine,Non-small cell lung cancer
+Vinblastine,Urothelial carcinoma,IV,Vinblastine,Urothelial carcinoma
+Vinblastine,Diffuse large B-cell lymphoma,IV,Vinblastine,Diffuse large B-cell lymphoma
+Vinblastine,Classical Hodgkin lymphoma,IV,Vinblastine,Classical Hodgkin lymphoma
+Vinblastine,Kaposi sarcoma,IV,Vinblastine,Kaposi sarcoma
+Vinblastine,Desmoid tumor,IV,Vinblastine,Desmoid tumor
+Vinblastine,Hodgkin lymphoma nodular lymphocyte-predominant,IV,Vinblastine,Hodgkin lymphoma nodular lymphocyte-predominant
+Vinblastine,Testicular cancer,IV,Vinblastine,Testicular cancer
+Vinblastine,Melanoma,IV,Vinblastine,Melanoma
+Vinblastine,Classical Hodgkin lymphoma pediatric,IV,Vinblastine,Classical Hodgkin lymphoma pediatric
+Vinblastine,Bladder cancer,IV,Vinblastine,Bladder cancer
+Vinblastine,Head and neck cancer,IV,Vinblastine,Head and neck cancer
+Vinblastine,HIV-associated lymphoma,IV,Vinblastine,HIV-associated lymphoma
+Vinblastine,Breast cancer,IV,Vinblastine,Breast cancer
+Vinblastine,Langerhans cell histiocytosis,IV,Vinblastine,Langerhans cell histiocytosis
+Alemtuzumab,Chronic lymphocytic leukemia,IV,Alemtuzumab,Chronic lymphocytic leukemia
+Alemtuzumab,Adult T-cell leukemia-lymphoma,IV,Alemtuzumab,Adult T-cell leukemia-lymphoma
+Alemtuzumab,Peripheral T-cell lymphoma,IV,Alemtuzumab,Peripheral T-cell lymphoma
+Alemtuzumab,T-cell prolymphocytic leukemia,IV,Alemtuzumab,T-cell prolymphocytic leukemia
+Vincristine,Colon cancer,IV,Vincristine,Colon cancer
+Vincristine,Diffuse large B-cell lymphoma,IV,Vincristine,Diffuse large B-cell lymphoma
+Vincristine,Low-grade glioma pediatric,IV,Vincristine,Low-grade glioma pediatric
+Vincristine,High-grade glioma pediatric,IV,Vincristine,High-grade glioma pediatric
+Vincristine,Classical Hodgkin lymphoma pediatric,IV,Vincristine,Classical Hodgkin lymphoma pediatric
+Vincristine,Burkitt lymphoma,IV,Vincristine,Burkitt lymphoma
+Vincristine,Acute myeloid leukemia,IV,Vincristine,Acute myeloid leukemia
+Vincristine,Osteosarcoma,IV,Vincristine,Osteosarcoma
+Vincristine,Kaposi sarcoma,IV,Vincristine,Kaposi sarcoma
+Vincristine,Ewing sarcoma,IV,Vincristine,Ewing sarcoma
+Vincristine,T-cell acute lymphoblastic leukemia,IV,Vincristine,T-cell acute lymphoblastic leukemia
+Vincristine,Mantle cell lymphoma,IV,Vincristine,Mantle cell lymphoma
+Vincristine,Testicular cancer,IV,Vincristine,Testicular cancer
+Vincristine,Post-transplant lymphoproliferative disorder,IV,Vincristine,Post-transplant lymphoproliferative disorder
+Vincristine,Wilms tumor,IV,Vincristine,Wilms tumor
+Vincristine,Penile cancer,IV,Vincristine,Penile cancer
+Vincristine,Acquired thrombotic thrombocytopenic purpura,IV,Vincristine,Acquired thrombotic thrombocytopenic purpura
+Vincristine,Pheochromocytoma,IV,Vincristine,Pheochromocytoma
+Vincristine,Follicular lymphoma,IV,Vincristine,Follicular lymphoma
+Vincristine,Chronic lymphocytic leukemia,IV,Vincristine,Chronic lymphocytic leukemia
+Vincristine,Anaplastic large cell lymphoma,IV,Vincristine,Anaplastic large cell lymphoma
+Vincristine,Hepatoblastoma,IV,Vincristine,Hepatoblastoma
+Vincristine,T-cell acute lymphoblastic leukemia pediatric,IV,Vincristine,T-cell acute lymphoblastic leukemia pediatric
+Vincristine,Glioblastoma,IV,Vincristine,Glioblastoma
+Vincristine,Thymoma,IV,Vincristine,Thymoma
+Vincristine,Transformed lymphoma,IV,Vincristine,Transformed lymphoma
+Vincristine,Classical Hodgkin lymphoma,IV,Vincristine,Classical Hodgkin lymphoma
+Vincristine,CNS lymphoma,IV,Vincristine,CNS lymphoma
+Vincristine,Primary mediastinal B-cell lymphoma,IV,Vincristine,Primary mediastinal B-cell lymphoma
+Vincristine,CNS leukemia,IV,Vincristine,CNS leukemia
+Vincristine,B-cell acute lymphoblastic leukemia,IV,Vincristine,B-cell acute lymphoblastic leukemia
+Vincristine,Breast cancer,IV,Vincristine,Breast cancer
+Vincristine,Neuroblastoma,IV,Vincristine,Neuroblastoma
+Vincristine,Small cell lung cancer,IV,Vincristine,Small cell lung cancer
+Vincristine,Extranodal NK- and T-cell lymphoma nasal type,IV,Vincristine,Extranodal NK- and T-cell lymphoma nasal type
+Vincristine,Acute myeloid leukemia pediatric,IV,Vincristine,Acute myeloid leukemia pediatric
+Vincristine,Multiple myeloma,IV,Vincristine,Multiple myeloma
+Vincristine,Rhabdomyosarcoma,IV,Vincristine,Rhabdomyosarcoma
+Vincristine,B-cell acute lymphoblastic leukemia pediatric,IV,Vincristine,B-cell acute lymphoblastic leukemia pediatric
+Vincristine,Melanoma,IV,Vincristine,Melanoma
+Vincristine,Anaplastic large cell lymphoma pediatric,IV,Vincristine,Anaplastic large cell lymphoma pediatric
+Vincristine,Rhabdomyosarcoma pediatric,IV,Vincristine,Rhabdomyosarcoma pediatric
+Vincristine,Head and neck cancer,IV,Vincristine,Head and neck cancer
+Vincristine,Medulloblastoma,IV,Vincristine,Medulloblastoma
+Vincristine,HIV-associated lymphoma,IV,Vincristine,HIV-associated lymphoma
+Vincristine,Peripheral T-cell lymphoma,IV,Vincristine,Peripheral T-cell lymphoma
+Vincristine,Adult T-cell leukemia-lymphoma,IV,Vincristine,Adult T-cell leukemia-lymphoma
+Vincristine,Indolent lymphoma,IV,Vincristine,Indolent lymphoma
+Fluorouracil,Colon cancer,IV,Fluorouracil,Colon cancer
+Fluorouracil,Diffuse large B-cell lymphoma,IV,Fluorouracil,Diffuse large B-cell lymphoma
+Fluorouracil,Gastric cancer,IV,Fluorouracil,Gastric cancer
+Fluorouracil,Hepatocellular carcinoma,IV,Fluorouracil,Hepatocellular carcinoma
+Fluorouracil,Biliary tract cancer,IV,Fluorouracil,Biliary tract cancer
+Fluorouracil,Breast cancer,IV,Fluorouracil,Breast cancer
+Fluorouracil,Colorectal cancer,IV,Fluorouracil,Colorectal cancer
+Fluorouracil,Neuroendocrine tumor,IV,Fluorouracil,Neuroendocrine tumor
+Fluorouracil,Ovarian cancer,IV,Fluorouracil,Ovarian cancer
+Fluorouracil,Penile cancer,IV,Fluorouracil,Penile cancer
+Fluorouracil,Nasopharyngeal carcinoma,IV,Fluorouracil,Nasopharyngeal carcinoma
+Fluorouracil,Pancreatic NET,IV,Fluorouracil,Pancreatic NET
+Fluorouracil,Esophageal adenocarcinoma,IV,Fluorouracil,Esophageal adenocarcinoma
+Fluorouracil,Head and neck cancer,IV,Fluorouracil,Head and neck cancer
+Fluorouracil,Pancreatic cancer,IV,Fluorouracil,Pancreatic cancer
+Fluorouracil,Hepatoblastoma,IV,Fluorouracil,Hepatoblastoma
+Fluorouracil,Esophageal cancer,IV,Fluorouracil,Esophageal cancer
+Fluorouracil,Esophageal squamous cell carcinoma,IV,Fluorouracil,Esophageal squamous cell carcinoma
+Methotrexate,Non-small cell lung cancer,IV,Methotrexate,Non-small cell lung cancer
+Methotrexate,Urothelial carcinoma,IV,Methotrexate,Urothelial carcinoma
+Methotrexate,Diffuse large B-cell lymphoma,IV,Methotrexate,Diffuse large B-cell lymphoma
+Methotrexate,NK- and T-cell lymphoma,IV,Methotrexate,NK- and T-cell lymphoma
+Methotrexate,CNS lymphoma,IV,Methotrexate,CNS lymphoma
+Methotrexate,Acute promyelocytic leukemia,IV,Methotrexate,Acute promyelocytic leukemia
+Methotrexate,Desmoid tumor,IV,Methotrexate,Desmoid tumor
+Methotrexate,Gastric cancer,IV,Methotrexate,Gastric cancer
+Methotrexate,Classical Hodgkin lymphoma pediatric,IV,Methotrexate,Classical Hodgkin lymphoma pediatric
+Methotrexate,Bladder cancer,IV,Methotrexate,Bladder cancer
+Methotrexate,CNS leukemia,IV,Methotrexate,CNS leukemia
+Methotrexate,B-cell acute lymphoblastic leukemia,IV,Methotrexate,B-cell acute lymphoblastic leukemia
+Methotrexate,Burkitt lymphoma,IV,Methotrexate,Burkitt lymphoma
+Methotrexate,Breast cancer,IV,Methotrexate,Breast cancer
+Methotrexate,Langerhans cell histiocytosis,IV,Methotrexate,Langerhans cell histiocytosis
+Methotrexate,Osteosarcoma,IV,Methotrexate,Osteosarcoma
+Methotrexate,Small cell lung cancer,IV,Methotrexate,Small cell lung cancer
+Methotrexate,Osteosarcoma pediatric,IV,Methotrexate,Osteosarcoma pediatric
+Methotrexate,Graft versus host disease,IV,Methotrexate,Graft versus host disease
+Methotrexate,Ovarian cancer,IV,Methotrexate,Ovarian cancer
+Methotrexate,T-cell acute lymphoblastic leukemia,IV,Methotrexate,T-cell acute lymphoblastic leukemia
+Methotrexate,Penile cancer,IV,Methotrexate,Penile cancer
+Methotrexate,B-cell acute lymphoblastic leukemia pediatric,IV,Methotrexate,B-cell acute lymphoblastic leukemia pediatric
+Methotrexate,Testicular cancer,IV,Methotrexate,Testicular cancer
+Methotrexate,Mantle cell lymphoma,IV,Methotrexate,Mantle cell lymphoma
+Methotrexate,Head and neck cancer,IV,Methotrexate,Head and neck cancer
+Methotrexate,HIV-associated lymphoma,IV,Methotrexate,HIV-associated lymphoma
+Methotrexate,Medulloblastoma,IV,Methotrexate,Medulloblastoma
+Methotrexate,Peripheral T-cell lymphoma,IV,Methotrexate,Peripheral T-cell lymphoma
+Methotrexate,T-cell acute lymphoblastic leukemia pediatric,IV,Methotrexate,T-cell acute lymphoblastic leukemia pediatric
+Pegaspargase,NK- and T-cell lymphoma,IV,Pegaspargase,NK- and T-cell lymphoma
+Pegaspargase,B-cell acute lymphoblastic leukemia,IV,Pegaspargase,B-cell acute lymphoblastic leukemia
+Pegaspargase,B-cell acute lymphoblastic leukemia pediatric,IV,Pegaspargase,B-cell acute lymphoblastic leukemia pediatric
+Pegaspargase,T-cell acute lymphoblastic leukemia pediatric,IV,Pegaspargase,T-cell acute lymphoblastic leukemia pediatric
+Abarelix,Prostate cancer,IV,Abarelix,Prostate cancer
+Bevacizumab,Non-small cell lung cancer,IV,Bevacizumab,Non-small cell lung cancer
+Bevacizumab,Urothelial carcinoma,IV,Bevacizumab,Urothelial carcinoma
+Bevacizumab,Malignant peritoneal mesothelioma,IV,Bevacizumab,Malignant peritoneal mesothelioma
+Bevacizumab,Gastric cancer,IV,Bevacizumab,Gastric cancer
+Bevacizumab,Anaplastic glioma,IV,Bevacizumab,Anaplastic glioma
+Bevacizumab,Hepatocellular carcinoma,IV,Bevacizumab,Hepatocellular carcinoma
+Bevacizumab,Renal cell carcinoma,IV,Bevacizumab,Renal cell carcinoma
+Bevacizumab,Clear cell renal cell carcinoma,IV,Bevacizumab,Clear cell renal cell carcinoma
+Bevacizumab,Biliary tract cancer,IV,Bevacizumab,Biliary tract cancer
+Bevacizumab,Breast cancer,IV,Bevacizumab,Breast cancer
+Bevacizumab,Cervical cancer,IV,Bevacizumab,Cervical cancer
+Bevacizumab,Small cell lung cancer,IV,Bevacizumab,Small cell lung cancer
+Bevacizumab,Endometrial cancer,IV,Bevacizumab,Endometrial cancer
+Bevacizumab,Kaposi sarcoma,IV,Bevacizumab,Kaposi sarcoma
+Bevacizumab,Colorectal cancer,IV,Bevacizumab,Colorectal cancer
+Bevacizumab,Ovarian cancer,IV,Bevacizumab,Ovarian cancer
+Bevacizumab,Carcinoma of unknown primary,IV,Bevacizumab,Carcinoma of unknown primary
+Bevacizumab,Testicular cancer,IV,Bevacizumab,Testicular cancer
+Bevacizumab,Melanoma,IV,Bevacizumab,Melanoma
+Bevacizumab,Non-small cell lung cancer nonsquamous,IV,Bevacizumab,Non-small cell lung cancer nonsquamous
+Bevacizumab,Follicular lymphoma,IV,Bevacizumab,Follicular lymphoma
+Bevacizumab,Glioblastoma,IV,Bevacizumab,Glioblastoma
+Bevacizumab,Malignant pleural mesothelioma,IV,Bevacizumab,Malignant pleural mesothelioma
+Carboplatin,Non-small cell lung cancer,IV,Carboplatin,Non-small cell lung cancer
+Carboplatin,Urothelial carcinoma,IV,Carboplatin,Urothelial carcinoma
+Carboplatin,Diffuse large B-cell lymphoma,IV,Carboplatin,Diffuse large B-cell lymphoma
+Carboplatin,Classical Hodgkin lymphoma,IV,Carboplatin,Classical Hodgkin lymphoma
+Carboplatin,Low-grade glioma pediatric,IV,Carboplatin,Low-grade glioma pediatric
+Carboplatin,Anal cancer,IV,Carboplatin,Anal cancer
+Carboplatin,Anaplastic glioma,IV,Carboplatin,Anaplastic glioma
+Carboplatin,Non-small cell lung cancer squamous,IV,Carboplatin,Non-small cell lung cancer squamous
+Carboplatin,CNS leukemia,IV,Carboplatin,CNS leukemia
+Carboplatin,Breast cancer,IV,Carboplatin,Breast cancer
+Carboplatin,Prostate cancer,IV,Carboplatin,Prostate cancer
+Carboplatin,Cervical cancer,IV,Carboplatin,Cervical cancer
+Carboplatin,Neuroblastoma,IV,Carboplatin,Neuroblastoma
+Carboplatin,Small cell lung cancer,IV,Carboplatin,Small cell lung cancer
+Carboplatin,Endometrial cancer,IV,Carboplatin,Endometrial cancer
+Carboplatin,Ovarian cancer,IV,Carboplatin,Ovarian cancer
+Carboplatin,Testicular cancer,IV,Carboplatin,Testicular cancer
+Carboplatin,Melanoma,IV,Carboplatin,Melanoma
+Carboplatin,Mantle cell lymphoma,IV,Carboplatin,Mantle cell lymphoma
+Carboplatin,Non-small cell lung cancer nonsquamous,IV,Carboplatin,Non-small cell lung cancer nonsquamous
+Carboplatin,Low-grade glioma,IV,Carboplatin,Low-grade glioma
+Carboplatin,Pancreatic cancer,IV,Carboplatin,Pancreatic cancer
+Carboplatin,Head and neck cancer,IV,Carboplatin,Head and neck cancer
+Carboplatin,Medulloblastoma,IV,Carboplatin,Medulloblastoma
+Carboplatin,Adult T-cell leukemia-lymphoma,IV,Carboplatin,Adult T-cell leukemia-lymphoma
+Carboplatin,Glioblastoma,IV,Carboplatin,Glioblastoma
+Carboplatin,Malignant pleural mesothelioma,IV,Carboplatin,Malignant pleural mesothelioma
+Paclitaxel nanoparticle albumin-bound,Non-small cell lung cancer,IV,Paclitaxel nanoparticle albumin-bound,Non-small cell lung cancer
+Paclitaxel nanoparticle albumin-bound,Melanoma,IV,Paclitaxel nanoparticle albumin-bound,Melanoma
+Paclitaxel nanoparticle albumin-bound,Nasopharyngeal carcinoma,IV,Paclitaxel nanoparticle albumin-bound,Nasopharyngeal carcinoma
+Paclitaxel nanoparticle albumin-bound,Non-small cell lung cancer nonsquamous,IV,Paclitaxel nanoparticle albumin-bound,Non-small cell lung cancer nonsquamous
+Paclitaxel nanoparticle albumin-bound,Non-small cell lung cancer squamous,IV,Paclitaxel nanoparticle albumin-bound,Non-small cell lung cancer squamous
+Paclitaxel nanoparticle albumin-bound,Biliary tract cancer,IV,Paclitaxel nanoparticle albumin-bound,Biliary tract cancer
+Paclitaxel nanoparticle albumin-bound,Pancreatic cancer,IV,Paclitaxel nanoparticle albumin-bound,Pancreatic cancer
+Paclitaxel nanoparticle albumin-bound,Breast cancer,IV,Paclitaxel nanoparticle albumin-bound,Breast cancer
+Carmustine,Diffuse large B-cell lymphoma,IV,Carmustine,Diffuse large B-cell lymphoma
+Carmustine,Classical Hodgkin lymphoma,IV,Carmustine,Classical Hodgkin lymphoma
+Carmustine,CNS lymphoma,IV,Carmustine,CNS lymphoma
+Carmustine,Multiple myeloma,IV,Carmustine,Multiple myeloma
+Carmustine,Mantle cell lymphoma,IV,Carmustine,Mantle cell lymphoma
+Carmustine,Melanoma,IV,Carmustine,Melanoma
+Carmustine,Anaplastic glioma,IV,Carmustine,Anaplastic glioma
+Carmustine,Indolent lymphoma,IV,Carmustine,Indolent lymphoma
+Carmustine,Breast cancer,IV,Carmustine,Breast cancer
+Carmustine,Glioblastoma,IV,Carmustine,Glioblastoma
+Atezolizumab,Non-small cell lung cancer,IV,Atezolizumab,Non-small cell lung cancer
+Atezolizumab,Urothelial carcinoma,IV,Atezolizumab,Urothelial carcinoma
+Atezolizumab,Small cell lung cancer,IV,Atezolizumab,Small cell lung cancer
+Atezolizumab,Endometrial cancer,IV,Atezolizumab,Endometrial cancer
+Atezolizumab,Malignant peritoneal mesothelioma,IV,Atezolizumab,Malignant peritoneal mesothelioma
+Atezolizumab,Non-small cell lung cancer nonsquamous,IV,Atezolizumab,Non-small cell lung cancer nonsquamous
+Atezolizumab,Non-small cell lung cancer squamous,IV,Atezolizumab,Non-small cell lung cancer squamous
+Atezolizumab,Renal cell carcinoma,IV,Atezolizumab,Renal cell carcinoma
+Atezolizumab,Breast cancer,IV,Atezolizumab,Breast cancer
+Atezolizumab,Alveolar soft part sarcoma,IV,Atezolizumab,Alveolar soft part sarcoma
+Atezolizumab,Cervical cancer,IV,Atezolizumab,Cervical cancer
+Paclitaxel,Non-small cell lung cancer,IV,Paclitaxel,Non-small cell lung cancer
+Paclitaxel,Diffuse large B-cell lymphoma,IV,Paclitaxel,Diffuse large B-cell lymphoma
+Paclitaxel,Gastric cancer,IV,Paclitaxel,Gastric cancer
+Paclitaxel,Anal cancer,IV,Paclitaxel,Anal cancer
+Paclitaxel,Bladder cancer,IV,Paclitaxel,Bladder cancer
+Paclitaxel,Non-small cell lung cancer squamous,IV,Paclitaxel,Non-small cell lung cancer squamous
+Paclitaxel,Breast cancer,IV,Paclitaxel,Breast cancer
+Paclitaxel,Prostate cancer,IV,Paclitaxel,Prostate cancer
+Paclitaxel,Cervical cancer,IV,Paclitaxel,Cervical cancer
+Paclitaxel,Small cell lung cancer,IV,Paclitaxel,Small cell lung cancer
+Paclitaxel,Endometrial cancer,IV,Paclitaxel,Endometrial cancer
+Paclitaxel,Ovarian cancer,IV,Paclitaxel,Ovarian cancer
+Paclitaxel,Testicular cancer,IV,Paclitaxel,Testicular cancer
+Paclitaxel,Melanoma,IV,Paclitaxel,Melanoma
+Paclitaxel,Penile cancer,IV,Paclitaxel,Penile cancer
+Paclitaxel,Nasopharyngeal carcinoma,IV,Paclitaxel,Nasopharyngeal carcinoma
+Paclitaxel,Non-small cell lung cancer nonsquamous,IV,Paclitaxel,Non-small cell lung cancer nonsquamous
+Paclitaxel,Esophageal adenocarcinoma,IV,Paclitaxel,Esophageal adenocarcinoma
+Paclitaxel,Head and neck cancer,IV,Paclitaxel,Head and neck cancer
+Paclitaxel,Esophageal squamous cell carcinoma,IV,Paclitaxel,Esophageal squamous cell carcinoma
+Bleomycin,Small cell lung cancer,IV,Bleomycin,Small cell lung cancer
+Bleomycin,Diffuse large B-cell lymphoma,IV,Bleomycin,Diffuse large B-cell lymphoma
+Bleomycin,Classical Hodgkin lymphoma,IV,Bleomycin,Classical Hodgkin lymphoma
+Bleomycin,Kaposi sarcoma,IV,Bleomycin,Kaposi sarcoma
+Bleomycin,Testicular cancer,IV,Bleomycin,Testicular cancer
+Bleomycin,Cutaneous basal cell carcinoma,IV,Bleomycin,Cutaneous basal cell carcinoma
+Bleomycin,Post-transplant lymphoproliferative disorder,IV,Bleomycin,Post-transplant lymphoproliferative disorder
+Bleomycin,Penile cancer,IV,Bleomycin,Penile cancer
+Bleomycin,Classical Hodgkin lymphoma pediatric,IV,Bleomycin,Classical Hodgkin lymphoma pediatric
+Bleomycin,Primary mediastinal B-cell lymphoma,IV,Bleomycin,Primary mediastinal B-cell lymphoma
+Bleomycin,Follicular lymphoma,IV,Bleomycin,Follicular lymphoma
+Bleomycin,Cutaneous squamous cell carcinoma,IV,Bleomycin,Cutaneous squamous cell carcinoma
+Bleomycin,Head and neck cancer,IV,Bleomycin,Head and neck cancer
+Bleomycin,HIV-associated lymphoma,IV,Bleomycin,HIV-associated lymphoma
+Bleomycin,Osteosarcoma,IV,Bleomycin,Osteosarcoma
+Fulvestrant,Breast cancer,IV,Fulvestrant,Breast cancer
+Prednisone,Diffuse large B-cell lymphoma,IV,Prednisone,Diffuse large B-cell lymphoma
+Prednisone,Burkitt lymphoma,IV,Prednisone,Burkitt lymphoma
+Prednisone,Classical Hodgkin lymphoma,IV,Prednisone,Classical Hodgkin lymphoma
+Prednisone,B-cell acute lymphoblastic leukemia,IV,Prednisone,B-cell acute lymphoblastic leukemia
+Prednisone,Indolent lymphoma,IV,Prednisone,Indolent lymphoma
+Methylprednisolone,Diffuse large B-cell lymphoma,IV,Methylprednisolone,Diffuse large B-cell lymphoma
+Methylprednisolone,Classical Hodgkin lymphoma,IV,Methylprednisolone,Classical Hodgkin lymphoma
+Methylprednisolone,CNS lymphoma,IV,Methylprednisolone,CNS lymphoma
+Methylprednisolone,Aplastic anemia,IV,Methylprednisolone,Aplastic anemia
+Methylprednisolone,Multiple myeloma,IV,Methylprednisolone,Multiple myeloma
+Methylprednisolone,B-cell acute lymphoblastic leukemia pediatric,IV,Methylprednisolone,B-cell acute lymphoblastic leukemia pediatric
+Methylprednisolone,Post-transplant lymphoproliferative disorder,IV,Methylprednisolone,Post-transplant lymphoproliferative disorder
+Methylprednisolone,Acquired thrombotic thrombocytopenic purpura,IV,Methylprednisolone,Acquired thrombotic thrombocytopenic purpura
+Methylprednisolone,Chronic lymphocytic leukemia,IV,Methylprednisolone,Chronic lymphocytic leukemia
+Methylprednisolone,Langerhans cell histiocytosis,IV,Methylprednisolone,Langerhans cell histiocytosis
+Methylprednisolone,T-cell acute lymphoblastic leukemia pediatric,IV,Methylprednisolone,T-cell acute lymphoblastic leukemia pediatric
+Etoposide,Diffuse large B-cell lymphoma,IV,Etoposide,Diffuse large B-cell lymphoma
+Etoposide,NK- and T-cell lymphoma,IV,Etoposide,NK- and T-cell lymphoma
+Etoposide,Hemophagocytic lymphohistiocytosis,IV,Etoposide,Hemophagocytic lymphohistiocytosis
+Etoposide,Classical Hodgkin lymphoma pediatric,IV,Etoposide,Classical Hodgkin lymphoma pediatric
+Etoposide,Burkitt lymphoma,IV,Etoposide,Burkitt lymphoma
+Etoposide,Adrenocortical carcinoma,IV,Etoposide,Adrenocortical carcinoma
+Etoposide,Acute myeloid leukemia,IV,Etoposide,Acute myeloid leukemia
+Etoposide,Osteosarcoma,IV,Etoposide,Osteosarcoma
+Etoposide,Ewing sarcoma,IV,Etoposide,Ewing sarcoma
+Etoposide,T-cell acute lymphoblastic leukemia,IV,Etoposide,T-cell acute lymphoblastic leukemia
+Etoposide,Testicular cancer,IV,Etoposide,Testicular cancer
+Etoposide,Mantle cell lymphoma,IV,Etoposide,Mantle cell lymphoma
+Etoposide,Follicular lymphoma,IV,Etoposide,Follicular lymphoma
+Etoposide,Anaplastic large cell lymphoma,IV,Etoposide,Anaplastic large cell lymphoma
+Etoposide,Esophageal cancer,IV,Etoposide,Esophageal cancer
+Etoposide,Non-small cell lung cancer,IV,Etoposide,Non-small cell lung cancer
+Etoposide,Transformed lymphoma,IV,Etoposide,Transformed lymphoma
+Etoposide,Thymoma,IV,Etoposide,Thymoma
+Etoposide,Classical Hodgkin lymphoma,IV,Etoposide,Classical Hodgkin lymphoma
+Etoposide,Acute promyelocytic leukemia,IV,Etoposide,Acute promyelocytic leukemia
+Etoposide,CNS lymphoma,IV,Etoposide,CNS lymphoma
+Etoposide,Primary mediastinal B-cell lymphoma,IV,Etoposide,Primary mediastinal B-cell lymphoma
+Etoposide,Biliary tract cancer,IV,Etoposide,Biliary tract cancer
+Etoposide,CNS leukemia,IV,Etoposide,CNS leukemia
+Etoposide,B-cell acute lymphoblastic leukemia,IV,Etoposide,B-cell acute lymphoblastic leukemia
+Etoposide,Langerhans cell histiocytosis,IV,Etoposide,Langerhans cell histiocytosis
+Etoposide,Neuroblastoma,IV,Etoposide,Neuroblastoma
+Etoposide,Small cell lung cancer,IV,Etoposide,Small cell lung cancer
+Etoposide,Acute myeloid leukemia pediatric,IV,Etoposide,Acute myeloid leukemia pediatric
+Etoposide,Multiple myeloma,IV,Etoposide,Multiple myeloma
+Etoposide,Rhabdomyosarcoma,IV,Etoposide,Rhabdomyosarcoma
+Etoposide,B-cell acute lymphoblastic leukemia pediatric,IV,Etoposide,B-cell acute lymphoblastic leukemia pediatric
+Etoposide,Soft tissue sarcoma,IV,Etoposide,Soft tissue sarcoma
+Etoposide,HIV-associated lymphoma,IV,Etoposide,HIV-associated lymphoma
+Etoposide,Medulloblastoma,IV,Etoposide,Medulloblastoma
+Etoposide,Adult T-cell leukemia-lymphoma,IV,Etoposide,Adult T-cell leukemia-lymphoma
+Etoposide,Peripheral T-cell lymphoma,IV,Etoposide,Peripheral T-cell lymphoma
+Etoposide,Indolent lymphoma,IV,Etoposide,Indolent lymphoma
+Docetaxel,Non-small cell lung cancer,IV,Docetaxel,Non-small cell lung cancer
+Docetaxel,Esophageal cancer,IV,Docetaxel,Esophageal cancer
+Docetaxel,Ewing sarcoma,IV,Docetaxel,Ewing sarcoma
+Docetaxel,Ovarian cancer,IV,Docetaxel,Ovarian cancer
+Docetaxel,Gastric cancer,IV,Docetaxel,Gastric cancer
+Docetaxel,Nasopharyngeal carcinoma,IV,Docetaxel,Nasopharyngeal carcinoma
+Docetaxel,Non-small cell lung cancer nonsquamous,IV,Docetaxel,Non-small cell lung cancer nonsquamous
+Docetaxel,Non-small cell lung cancer squamous,IV,Docetaxel,Non-small cell lung cancer squamous
+Docetaxel,Esophageal adenocarcinoma,IV,Docetaxel,Esophageal adenocarcinoma
+Docetaxel,Head and neck cancer,IV,Docetaxel,Head and neck cancer
+Docetaxel,Pancreatic cancer,IV,Docetaxel,Pancreatic cancer
+Docetaxel,Breast cancer,IV,Docetaxel,Breast cancer
+Docetaxel,Prostate cancer,IV,Docetaxel,Prostate cancer
+Docetaxel,Osteosarcoma,IV,Docetaxel,Osteosarcoma
+Trastuzumab,Endometrial cancer,IV,Trastuzumab,Endometrial cancer
+Trastuzumab,Colorectal cancer,IV,Trastuzumab,Colorectal cancer
+Trastuzumab,Breast cancer,IV,Trastuzumab,Breast cancer
+Trastuzumab,Gastric cancer,IV,Trastuzumab,Gastric cancer
+Pertuzumab,Breast cancer,IV,Pertuzumab,Breast cancer
+Pertuzumab,Gastric cancer,IV,Pertuzumab,Gastric cancer
+Obinutuzumab,Diffuse large B-cell lymphoma,IV,Obinutuzumab,Diffuse large B-cell lymphoma
+Obinutuzumab,Mantle cell lymphoma,IV,Obinutuzumab,Mantle cell lymphoma
+Obinutuzumab,Follicular lymphoma,IV,Obinutuzumab,Follicular lymphoma
+Obinutuzumab,Chronic lymphocytic leukemia,IV,Obinutuzumab,Chronic lymphocytic leukemia
+Obinutuzumab,Indolent lymphoma,IV,Obinutuzumab,Indolent lymphoma
+Cisplatin,Urothelial carcinoma,IV,Cisplatin,Urothelial carcinoma
+Cisplatin,Diffuse large B-cell lymphoma,IV,Cisplatin,Diffuse large B-cell lymphoma
+Cisplatin,NK- and T-cell lymphoma,IV,Cisplatin,NK- and T-cell lymphoma
+Cisplatin,Gastric cancer,IV,Cisplatin,Gastric cancer
+Cisplatin,Classical Hodgkin lymphoma pediatric,IV,Cisplatin,Classical Hodgkin lymphoma pediatric
+Cisplatin,Bladder cancer,IV,Cisplatin,Bladder cancer
+Cisplatin,Adrenocortical carcinoma,IV,Cisplatin,Adrenocortical carcinoma
+Cisplatin,Osteosarcoma,IV,Cisplatin,Osteosarcoma
+Cisplatin,Cervical cancer,IV,Cisplatin,Cervical cancer
+Cisplatin,Endometrial cancer,IV,Cisplatin,Endometrial cancer
+Cisplatin,Osteosarcoma pediatric,IV,Cisplatin,Osteosarcoma pediatric
+Cisplatin,Ovarian cancer,IV,Cisplatin,Ovarian cancer
+Cisplatin,Testicular cancer,IV,Cisplatin,Testicular cancer
+Cisplatin,Penile cancer,IV,Cisplatin,Penile cancer
+Cisplatin,Mantle cell lymphoma,IV,Cisplatin,Mantle cell lymphoma
+Cisplatin,Non-small cell lung cancer nonsquamous,IV,Cisplatin,Non-small cell lung cancer nonsquamous
+Cisplatin,Cutaneous squamous cell carcinoma,IV,Cisplatin,Cutaneous squamous cell carcinoma
+Cisplatin,Esophageal adenocarcinoma,IV,Cisplatin,Esophageal adenocarcinoma
+Cisplatin,Anaplastic large cell lymphoma,IV,Cisplatin,Anaplastic large cell lymphoma
+Cisplatin,Hepatoblastoma,IV,Cisplatin,Hepatoblastoma
+Cisplatin,Esophageal cancer,IV,Cisplatin,Esophageal cancer
+Cisplatin,Malignant pleural mesothelioma,IV,Cisplatin,Malignant pleural mesothelioma
+Cisplatin,Non-small cell lung cancer,IV,Cisplatin,Non-small cell lung cancer
+Cisplatin,Thymoma,IV,Cisplatin,Thymoma
+Cisplatin,Transformed lymphoma,IV,Cisplatin,Transformed lymphoma
+Cisplatin,Classical Hodgkin lymphoma,IV,Cisplatin,Classical Hodgkin lymphoma
+Cisplatin,Cutaneous basal cell carcinoma,IV,Cisplatin,Cutaneous basal cell carcinoma
+Cisplatin,Primary mediastinal B-cell lymphoma,IV,Cisplatin,Primary mediastinal B-cell lymphoma
+Cisplatin,Non-small cell lung cancer squamous,IV,Cisplatin,Non-small cell lung cancer squamous
+Cisplatin,Biliary tract cancer,IV,Cisplatin,Biliary tract cancer
+Cisplatin,Breast cancer,IV,Cisplatin,Breast cancer
+Cisplatin,Neuroendocrine carcinoma,IV,Cisplatin,Neuroendocrine carcinoma
+Cisplatin,Neuroblastoma,IV,Cisplatin,Neuroblastoma
+Cisplatin,Small cell lung cancer,IV,Cisplatin,Small cell lung cancer
+Cisplatin,Multiple myeloma,IV,Cisplatin,Multiple myeloma
+Cisplatin,Melanoma,IV,Cisplatin,Melanoma
+Cisplatin,Nasopharyngeal carcinoma,IV,Cisplatin,Nasopharyngeal carcinoma
+Cisplatin,Pancreatic cancer,IV,Cisplatin,Pancreatic cancer
+Cisplatin,Head and neck cancer,IV,Cisplatin,Head and neck cancer
+Cisplatin,Medulloblastoma,IV,Cisplatin,Medulloblastoma
+Cisplatin,Peripheral T-cell lymphoma,IV,Cisplatin,Peripheral T-cell lymphoma
+Cisplatin,Esophageal squamous cell carcinoma,IV,Cisplatin,Esophageal squamous cell carcinoma
+Vindesine,Non-small cell lung cancer,IV,Vindesine,Non-small cell lung cancer
+Vindesine,Neuroblastoma,IV,Vindesine,Neuroblastoma
+Vindesine,Small cell lung cancer,IV,Vindesine,Small cell lung cancer
+Vindesine,Diffuse large B-cell lymphoma,IV,Vindesine,Diffuse large B-cell lymphoma
+Vindesine,CNS lymphoma,IV,Vindesine,CNS lymphoma
+Vindesine,Melanoma,IV,Vindesine,Melanoma
+Vindesine,Post-transplant lymphoproliferative disorder,IV,Vindesine,Post-transplant lymphoproliferative disorder
+Vindesine,Adult T-cell leukemia-lymphoma,IV,Vindesine,Adult T-cell leukemia-lymphoma
+Vindesine,CNS leukemia,IV,Vindesine,CNS leukemia
+Vindesine,Acute myeloid leukemia,IV,Vindesine,Acute myeloid leukemia
+Cetuximab,Non-small cell lung cancer,IV,Cetuximab,Non-small cell lung cancer
+Cetuximab,Colorectal cancer,IV,Cetuximab,Colorectal cancer
+Cetuximab,Gastric cancer,IV,Cetuximab,Gastric cancer
+Cetuximab,Esophageal adenocarcinoma,IV,Cetuximab,Esophageal adenocarcinoma
+Cetuximab,Head and neck cancer,IV,Cetuximab,Head and neck cancer
+Cetuximab,Cutaneous squamous cell carcinoma,IV,Cetuximab,Cutaneous squamous cell carcinoma
+Cetuximab,Esophageal cancer,IV,Cetuximab,Esophageal cancer
+Cetuximab,Esophageal squamous cell carcinoma,IV,Cetuximab,Esophageal squamous cell carcinoma
+Antithymocyte globulin rabbit ATG,Myelodysplastic syndrome,IV,Antithymocyte globulin rabbit ATG,Myelodysplastic syndrome
+Antithymocyte globulin rabbit ATG,Chronic lymphocytic leukemia,IV,Antithymocyte globulin rabbit ATG,Chronic lymphocytic leukemia
+Antithymocyte globulin rabbit ATG,Graft versus host disease,IV,Antithymocyte globulin rabbit ATG,Graft versus host disease
+Antithymocyte globulin rabbit ATG,Aplastic anemia,IV,Antithymocyte globulin rabbit ATG,Aplastic anemia
+Azacitidine,Myelodysplastic syndrome,IV,Azacitidine,Myelodysplastic syndrome
+Azacitidine,Chronic myelomonocytic leukemia,IV,Azacitidine,Chronic myelomonocytic leukemia
+Azacitidine,Acute myeloid leukemia,IV,Azacitidine,Acute myeloid leukemia
+Melphalan,Diffuse large B-cell lymphoma,IV,Melphalan,Diffuse large B-cell lymphoma
+Melphalan,Classical Hodgkin lymphoma,IV,Melphalan,Classical Hodgkin lymphoma
+Melphalan,CNS lymphoma,IV,Melphalan,CNS lymphoma
+Melphalan,Light-chain (AL) amyloidosis,IV,Melphalan,Light-chain (AL) amyloidosis
+Melphalan,Multiple myeloma,IV,Melphalan,Multiple myeloma
+Melphalan,Ewing sarcoma,IV,Melphalan,Ewing sarcoma
+Melphalan,Mantle cell lymphoma,IV,Melphalan,Mantle cell lymphoma
+Melphalan,Follicular lymphoma,IV,Melphalan,Follicular lymphoma
+Melphalan,Indolent lymphoma,IV,Melphalan,Indolent lymphoma
+Gemcitabine,Non-small cell lung cancer,IV,Gemcitabine,Non-small cell lung cancer
+Gemcitabine,Urothelial carcinoma,IV,Gemcitabine,Urothelial carcinoma
+Gemcitabine,Transformed lymphoma,IV,Gemcitabine,Transformed lymphoma
+Gemcitabine,Diffuse large B-cell lymphoma,IV,Gemcitabine,Diffuse large B-cell lymphoma
+Gemcitabine,Classical Hodgkin lymphoma,IV,Gemcitabine,Classical Hodgkin lymphoma
+Gemcitabine,NK- and T-cell lymphoma,IV,Gemcitabine,NK- and T-cell lymphoma
+Gemcitabine,Primary mediastinal B-cell lymphoma,IV,Gemcitabine,Primary mediastinal B-cell lymphoma
+Gemcitabine,Bladder cancer,IV,Gemcitabine,Bladder cancer
+Gemcitabine,Non-small cell lung cancer squamous,IV,Gemcitabine,Non-small cell lung cancer squamous
+Gemcitabine,Biliary tract cancer,IV,Gemcitabine,Biliary tract cancer
+Gemcitabine,Clear cell renal cell carcinoma,IV,Gemcitabine,Clear cell renal cell carcinoma
+Gemcitabine,Hepatocellular carcinoma,IV,Gemcitabine,Hepatocellular carcinoma
+Gemcitabine,Breast cancer,IV,Gemcitabine,Breast cancer
+Gemcitabine,Osteosarcoma,IV,Gemcitabine,Osteosarcoma
+Gemcitabine,Cervical cancer,IV,Gemcitabine,Cervical cancer
+Gemcitabine,Ewing sarcoma,IV,Gemcitabine,Ewing sarcoma
+Gemcitabine,Ovarian cancer,IV,Gemcitabine,Ovarian cancer
+Gemcitabine,Carcinoma of unknown primary,IV,Gemcitabine,Carcinoma of unknown primary
+Gemcitabine,Testicular cancer,IV,Gemcitabine,Testicular cancer
+Gemcitabine,Nasopharyngeal carcinoma,IV,Gemcitabine,Nasopharyngeal carcinoma
+Gemcitabine,Soft tissue sarcoma,IV,Gemcitabine,Soft tissue sarcoma
+Gemcitabine,Non-small cell lung cancer nonsquamous,IV,Gemcitabine,Non-small cell lung cancer nonsquamous
+Gemcitabine,Sarcomatoid renal cell carcinoma,IV,Gemcitabine,Sarcomatoid renal cell carcinoma
+Gemcitabine,Pancreatic cancer,IV,Gemcitabine,Pancreatic cancer
+Gemcitabine,Anaplastic large cell lymphoma,IV,Gemcitabine,Anaplastic large cell lymphoma
+Gemcitabine,Peripheral T-cell lymphoma,IV,Gemcitabine,Peripheral T-cell lymphoma
+Gemcitabine,Esophageal cancer,IV,Gemcitabine,Esophageal cancer
+Gemcitabine,Leiomyosarcoma,IV,Gemcitabine,Leiomyosarcoma
+Gemcitabine,Malignant pleural mesothelioma,IV,Gemcitabine,Malignant pleural mesothelioma
+Afamitresgene autoleucel,Synovial sarcoma,IV,Afamitresgene autoleucel,Synovial sarcoma
+Aminopterin,B-cell acute lymphoblastic leukemia pediatric,IV,Aminopterin,B-cell acute lymphoblastic leukemia pediatric
+Amivantamab,Non-small cell lung cancer,IV,Amivantamab,Non-small cell lung cancer
+Amrubicin,Non-small cell lung cancer,IV,Amrubicin,Non-small cell lung cancer
+Amsacrine,Acute myeloid leukemia,IV,Amsacrine,Acute myeloid leukemia
+Amsacrine,Acute myeloid leukemia pediatric,IV,Amsacrine,Acute myeloid leukemia pediatric
+Anakinra,Castleman disease,IV,Anakinra,Castleman disease
+Goserelin,Breast cancer,IV,Goserelin,Breast cancer
+Goserelin,Prostate cancer,IV,Goserelin,Prostate cancer
+Camrelizumab,Hepatocellular carcinoma,IV,Camrelizumab,Hepatocellular carcinoma
+Camrelizumab,Non-small cell lung cancer squamous,IV,Camrelizumab,Non-small cell lung cancer squamous
+Camrelizumab,Rectal cancer,IV,Camrelizumab,Rectal cancer
+Camrelizumab,Breast cancer,IV,Camrelizumab,Breast cancer
+Camrelizumab,Nasopharyngeal carcinoma,IV,Camrelizumab,Nasopharyngeal carcinoma
+Camrelizumab,Non-small cell lung cancer nonsquamous,IV,Camrelizumab,Non-small cell lung cancer nonsquamous
+Camrelizumab,Esophageal squamous cell carcinoma,IV,Camrelizumab,Esophageal squamous cell carcinoma
+Arsenic trioxide,Acute promyelocytic leukemia,IV,Arsenic trioxide,Acute promyelocytic leukemia
+Asparaginase,Extranodal NK- and T-cell lymphoma nasal type,IV,Asparaginase,Extranodal NK- and T-cell lymphoma nasal type
+Asparaginase,NK- and T-cell lymphoma,IV,Asparaginase,NK- and T-cell lymphoma
+Asparaginase,T-cell acute lymphoblastic leukemia,IV,Asparaginase,T-cell acute lymphoblastic leukemia
+Asparaginase,B-cell acute lymphoblastic leukemia pediatric,IV,Asparaginase,B-cell acute lymphoblastic leukemia pediatric
+Asparaginase,CNS leukemia,IV,Asparaginase,CNS leukemia
+Asparaginase,B-cell acute lymphoblastic leukemia,IV,Asparaginase,B-cell acute lymphoblastic leukemia
+Asparaginase,T-cell acute lymphoblastic leukemia pediatric,IV,Asparaginase,T-cell acute lymphoblastic leukemia pediatric
+Asparaginase Erwinia chrysanthemi,B-cell acute lymphoblastic leukemia pediatric,IV,Asparaginase Erwinia chrysanthemi,B-cell acute lymphoblastic leukemia pediatric
+Asparaginase Erwinia chrysanthemi,NK- and T-cell lymphoma,IV,Asparaginase Erwinia chrysanthemi,NK- and T-cell lymphoma
+Asparaginase Erwinia chrysanthemi,T-cell acute lymphoblastic leukemia pediatric,IV,Asparaginase Erwinia chrysanthemi,T-cell acute lymphoblastic leukemia pediatric
+Antithymocyte globulin horse ATG,Myelodysplastic syndrome,IV,Antithymocyte globulin horse ATG,Myelodysplastic syndrome
+Antithymocyte globulin horse ATG,Aplastic anemia,IV,Antithymocyte globulin horse ATG,Aplastic anemia
+Filgrastim,CNS lymphoma,IV,Filgrastim,CNS lymphoma
+Filgrastim,Aplastic anemia,IV,Filgrastim,Aplastic anemia
+Filgrastim,Breast cancer,IV,Filgrastim,Breast cancer
+Filgrastim,Acute myeloid leukemia,IV,Filgrastim,Acute myeloid leukemia
+Lenograstim,Aplastic anemia,IV,Lenograstim,Aplastic anemia
+Dexamethasone,Burkitt lymphoma,IV,Dexamethasone,Burkitt lymphoma
+Dexamethasone,NK- and T-cell lymphoma,IV,Dexamethasone,NK- and T-cell lymphoma
+Dexamethasone,Light-chain (AL) amyloidosis,IV,Dexamethasone,Light-chain (AL) amyloidosis
+Dexamethasone,Classical Hodgkin lymphoma,IV,Dexamethasone,Classical Hodgkin lymphoma
+Dexamethasone,Multiple myeloma,IV,Dexamethasone,Multiple myeloma
+Dexamethasone,Diffuse large B-cell lymphoma,IV,Dexamethasone,Diffuse large B-cell lymphoma
+Dexamethasone,B-cell acute lymphoblastic leukemia pediatric,IV,Dexamethasone,B-cell acute lymphoblastic leukemia pediatric
+Dexamethasone,Mantle cell lymphoma,IV,Dexamethasone,Mantle cell lymphoma
+Dexamethasone,Classical Hodgkin lymphoma pediatric,IV,Dexamethasone,Classical Hodgkin lymphoma pediatric
+Dexamethasone,B-cell acute lymphoblastic leukemia,IV,Dexamethasone,B-cell acute lymphoblastic leukemia
+Dexamethasone,Waldenstroem macroglobulinemia,IV,Dexamethasone,Waldenstroem macroglobulinemia
+Dexamethasone,Indolent lymphoma,IV,Dexamethasone,Indolent lymphoma
+Avelumab,Urothelial carcinoma,IV,Avelumab,Urothelial carcinoma
+Avelumab,Clear cell renal cell carcinoma,IV,Avelumab,Clear cell renal cell carcinoma
+Axatilimab,Graft versus host disease,IV,Axatilimab,Graft versus host disease
+Axicabtagene ciloleucel,Primary mediastinal B-cell lymphoma,IV,Axicabtagene ciloleucel,Primary mediastinal B-cell lymphoma
+Axicabtagene ciloleucel,Transformed lymphoma,IV,Axicabtagene ciloleucel,Transformed lymphoma
+Axicabtagene ciloleucel,Diffuse large B-cell lymphoma,IV,Axicabtagene ciloleucel,Diffuse large B-cell lymphoma
+Axicabtagene ciloleucel,High-grade B-cell lymphoma,IV,Axicabtagene ciloleucel,High-grade B-cell lymphoma
+Pembrolizumab,Non-small cell lung cancer,IV,Pembrolizumab,Non-small cell lung cancer
+Pembrolizumab,Urothelial carcinoma,IV,Pembrolizumab,Urothelial carcinoma
+Pembrolizumab,Cholangiocarcinoma,IV,Pembrolizumab,Cholangiocarcinoma
+Pembrolizumab,Gastric cancer,IV,Pembrolizumab,Gastric cancer
+Pembrolizumab,Bladder cancer,IV,Pembrolizumab,Bladder cancer
+Pembrolizumab,Non-small cell lung cancer squamous,IV,Pembrolizumab,Non-small cell lung cancer squamous
+Pembrolizumab,Biliary tract cancer,IV,Pembrolizumab,Biliary tract cancer
+Pembrolizumab,Clear cell renal cell carcinoma,IV,Pembrolizumab,Clear cell renal cell carcinoma
+Pembrolizumab,Breast cancer,IV,Pembrolizumab,Breast cancer
+Pembrolizumab,Cervical cancer,IV,Pembrolizumab,Cervical cancer
+Pembrolizumab,Small cell lung cancer,IV,Pembrolizumab,Small cell lung cancer
+Pembrolizumab,Endometrial cancer,IV,Pembrolizumab,Endometrial cancer
+Pembrolizumab,Multiple myeloma,IV,Pembrolizumab,Multiple myeloma
+Pembrolizumab,Melanoma,IV,Pembrolizumab,Melanoma
+Pembrolizumab,Non-small cell lung cancer nonsquamous,IV,Pembrolizumab,Non-small cell lung cancer nonsquamous
+Pembrolizumab,Head and neck cancer,IV,Pembrolizumab,Head and neck cancer
+Pembrolizumab,Esophageal squamous cell carcinoma,IV,Pembrolizumab,Esophageal squamous cell carcinoma
+Toripalimab,Urothelial carcinoma,IV,Toripalimab,Urothelial carcinoma
+Toripalimab,Small cell lung cancer,IV,Toripalimab,Small cell lung cancer
+Toripalimab,Hepatocellular carcinoma,IV,Toripalimab,Hepatocellular carcinoma
+Toripalimab,Melanoma,IV,Toripalimab,Melanoma
+Toripalimab,Clear cell renal cell carcinoma,IV,Toripalimab,Clear cell renal cell carcinoma
+Toripalimab,Breast cancer,IV,Toripalimab,Breast cancer
+Toripalimab,Nasopharyngeal carcinoma,IV,Toripalimab,Nasopharyngeal carcinoma
+Toripalimab,Esophageal squamous cell carcinoma,IV,Toripalimab,Esophageal squamous cell carcinoma
+Bendamustine,Transformed lymphoma,IV,Bendamustine,Transformed lymphoma
+Bendamustine,Diffuse large B-cell lymphoma,IV,Bendamustine,Diffuse large B-cell lymphoma
+Bendamustine,Classical Hodgkin lymphoma,IV,Bendamustine,Classical Hodgkin lymphoma
+Bendamustine,Light-chain (AL) amyloidosis,IV,Bendamustine,Light-chain (AL) amyloidosis
+Bendamustine,Multiple myeloma,IV,Bendamustine,Multiple myeloma
+Bendamustine,Mantle cell lymphoma,IV,Bendamustine,Mantle cell lymphoma
+Bendamustine,T-cell prolymphocytic leukemia,IV,Bendamustine,T-cell prolymphocytic leukemia
+Bendamustine,Follicular lymphoma,IV,Bendamustine,Follicular lymphoma
+Bendamustine,Chronic lymphocytic leukemia,IV,Bendamustine,Chronic lymphocytic leukemia
+Bendamustine,Indolent lymphoma,IV,Bendamustine,Indolent lymphoma
+Bortezomib,Venous thromboembolism,IV,Bortezomib,Venous thromboembolism
+Bortezomib,Plasma cell leukemia,IV,Bortezomib,Plasma cell leukemia
+Bortezomib,Light-chain (AL) amyloidosis,IV,Bortezomib,Light-chain (AL) amyloidosis
+Bortezomib,Multiple myeloma,IV,Bortezomib,Multiple myeloma
+Bortezomib,Mantle cell lymphoma,IV,Bortezomib,Mantle cell lymphoma
+Bortezomib,Peripheral T-cell lymphoma,IV,Bortezomib,Peripheral T-cell lymphoma
+Bortezomib,Follicular lymphoma,IV,Bortezomib,Follicular lymphoma
+Bortezomib,Waldenstroem macroglobulinemia,IV,Bortezomib,Waldenstroem macroglobulinemia
+Bortezomib,Indolent lymphoma,IV,Bortezomib,Indolent lymphoma
+BCG vaccine,Bladder cancer,IV,BCG vaccine,Bladder cancer
+BCG vaccine,Diffuse large B-cell lymphoma,IV,BCG vaccine,Diffuse large B-cell lymphoma
+Nogapendekin alfa inbakicept,Bladder cancer,IV,Nogapendekin alfa inbakicept,Bladder cancer
+Behenoyl cytarabine,Acute myeloid leukemia,IV,Behenoyl cytarabine,Acute myeloid leukemia
+Prednisolone,Acute myeloid leukemia,IV,Prednisolone,Acute myeloid leukemia
+Prednisolone,Diffuse large B-cell lymphoma,IV,Prednisolone,Diffuse large B-cell lymphoma
+Prednisolone,Acute myeloid leukemia pediatric,IV,Prednisolone,Acute myeloid leukemia pediatric
+Prednisolone,B-cell acute lymphoblastic leukemia,IV,Prednisolone,B-cell acute lymphoblastic leukemia
+Aclarubicin,Acute myeloid leukemia,IV,Aclarubicin,Acute myeloid leukemia
+Vinorelbine,Non-small cell lung cancer,IV,Vinorelbine,Non-small cell lung cancer
+Vinorelbine,Non-small cell lung cancer squamous,IV,Vinorelbine,Non-small cell lung cancer squamous
+Vinorelbine,Diffuse large B-cell lymphoma,IV,Vinorelbine,Diffuse large B-cell lymphoma
+Vinorelbine,Classical Hodgkin lymphoma,IV,Vinorelbine,Classical Hodgkin lymphoma
+Vinorelbine,Breast cancer,IV,Vinorelbine,Breast cancer
+Vinorelbine,Non-small cell lung cancer nonsquamous,IV,Vinorelbine,Non-small cell lung cancer nonsquamous
+Vinorelbine,Malignant pleural mesothelioma,IV,Vinorelbine,Malignant pleural mesothelioma
+Belantamab mafodotin,Multiple myeloma,IV,Belantamab mafodotin,Multiple myeloma
+Belinostat,Peripheral T-cell lymphoma,IV,Belinostat,Peripheral T-cell lymphoma
+Belinostat,Cutaneous T-cell lymphoma,IV,Belinostat,Cutaneous T-cell lymphoma
+Belotecan,Small cell lung cancer,IV,Belotecan,Small cell lung cancer
+Ofatumumab,Follicular lymphoma,IV,Ofatumumab,Follicular lymphoma
+Ofatumumab,Chronic lymphocytic leukemia,IV,Ofatumumab,Chronic lymphocytic leukemia
+Ofatumumab,Diffuse large B-cell lymphoma,IV,Ofatumumab,Diffuse large B-cell lymphoma
+Ofatumumab,Classical Hodgkin lymphoma,IV,Ofatumumab,Classical Hodgkin lymphoma
+Ofatumumab,Waldenstroem macroglobulinemia,IV,Ofatumumab,Waldenstroem macroglobulinemia
+Ofatumumab,Indolent lymphoma,IV,Ofatumumab,Indolent lymphoma
+Polatuzumab vedotin,Diffuse large B-cell lymphoma,IV,Polatuzumab vedotin,Diffuse large B-cell lymphoma
+Polatuzumab vedotin,High-grade B-cell lymphoma,IV,Polatuzumab vedotin,High-grade B-cell lymphoma
+Benralizumab,Hypereosinophilic syndrome,IV,Benralizumab,Hypereosinophilic syndrome
+Temsirolimus,Mantle cell lymphoma,IV,Temsirolimus,Mantle cell lymphoma
+Temsirolimus,CNS lymphoma,IV,Temsirolimus,CNS lymphoma
+Betibeglogene autotemcel,Beta thalassemia,IV,Betibeglogene autotemcel,Beta thalassemia
+Interferon alfa-2a,Follicular lymphoma,IV,Interferon alfa-2a,Follicular lymphoma
+Interferon alfa-2a,Cutaneous squamous cell carcinoma,IV,Interferon alfa-2a,Cutaneous squamous cell carcinoma
+Interferon alfa-2a,Clear cell renal cell carcinoma,IV,Interferon alfa-2a,Clear cell renal cell carcinoma
+Interferon alfa-2a,Renal cell carcinoma,IV,Interferon alfa-2a,Renal cell carcinoma
+Interferon alfa-2a,Melanoma,IV,Interferon alfa-2a,Melanoma
+Pralatrexate,Cutaneous T-cell lymphoma,IV,Pralatrexate,Cutaneous T-cell lymphoma
+Leuprolide,Prostate cancer,IV,Leuprolide,Prostate cancer
+Blinatumomab,B-cell acute lymphoblastic leukemia pediatric,IV,Blinatumomab,B-cell acute lymphoblastic leukemia pediatric
+Blinatumomab,B-cell acute lymphoblastic leukemia,IV,Blinatumomab,B-cell acute lymphoblastic leukemia
+Pegylated liposomal doxorubicin,Plasma cell leukemia,IV,Pegylated liposomal doxorubicin,Plasma cell leukemia
+Pegylated liposomal doxorubicin,Diffuse large B-cell lymphoma,IV,Pegylated liposomal doxorubicin,Diffuse large B-cell lymphoma
+Pegylated liposomal doxorubicin,Classical Hodgkin lymphoma,IV,Pegylated liposomal doxorubicin,Classical Hodgkin lymphoma
+Pegylated liposomal doxorubicin,Hemophagocytic lymphohistiocytosis,IV,Pegylated liposomal doxorubicin,Hemophagocytic lymphohistiocytosis
+Pegylated liposomal doxorubicin,Ovarian cancer,IV,Pegylated liposomal doxorubicin,Ovarian cancer
+Pegylated liposomal doxorubicin,Multiple myeloma,IV,Pegylated liposomal doxorubicin,Multiple myeloma
+Pegylated liposomal doxorubicin,Burkitt lymphoma,IV,Pegylated liposomal doxorubicin,Burkitt lymphoma
+Pegylated liposomal doxorubicin,Breast cancer,IV,Pegylated liposomal doxorubicin,Breast cancer
+Pegylated liposomal doxorubicin,Esophageal cancer,IV,Pegylated liposomal doxorubicin,Esophageal cancer
+Nivolumab,Non-small cell lung cancer,IV,Nivolumab,Non-small cell lung cancer
+Nivolumab,Urothelial carcinoma,IV,Nivolumab,Urothelial carcinoma
+Nivolumab,Small cell lung cancer,IV,Nivolumab,Small cell lung cancer
+Nivolumab,Classical Hodgkin lymphoma,IV,Nivolumab,Classical Hodgkin lymphoma
+Nivolumab,Colorectal cancer,IV,Nivolumab,Colorectal cancer
+Nivolumab,Gastric cancer,IV,Nivolumab,Gastric cancer
+Nivolumab,Non-small cell lung cancer nonsquamous,IV,Nivolumab,Non-small cell lung cancer nonsquamous
+Nivolumab,Non-small cell lung cancer squamous,IV,Nivolumab,Non-small cell lung cancer squamous
+Nivolumab,Esophageal adenocarcinoma,IV,Nivolumab,Esophageal adenocarcinoma
+Nivolumab,Clear cell renal cell carcinoma,IV,Nivolumab,Clear cell renal cell carcinoma
+Nivolumab,Head and neck cancer,IV,Nivolumab,Head and neck cancer
+Nivolumab,Esophageal squamous cell carcinoma,IV,Nivolumab,Esophageal squamous cell carcinoma
+Brexucabtagene autoleucel,Mantle cell lymphoma,IV,Brexucabtagene autoleucel,Mantle cell lymphoma
+Thiotepa,Breast cancer,IV,Thiotepa,Breast cancer
+Thiotepa,Follicular lymphoma,IV,Thiotepa,Follicular lymphoma
+Thiotepa,Peripheral T-cell lymphoma,IV,Thiotepa,Peripheral T-cell lymphoma
+Thiotepa,CNS lymphoma,IV,Thiotepa,CNS lymphoma
+Busulfan,Myelodysplastic syndrome,IV,Busulfan,Myelodysplastic syndrome
+Busulfan,Acute myeloid leukemia,IV,Busulfan,Acute myeloid leukemia
+Busulfan,Chronic myeloid leukemia,IV,Busulfan,Chronic myeloid leukemia
+Decitabine,Myelodysplastic syndrome,IV,Decitabine,Myelodysplastic syndrome
+Decitabine,Acute myeloid leukemia,IV,Decitabine,Acute myeloid leukemia
+Streptozocin,Pancreatic NET,IV,Streptozocin,Pancreatic NET
+Streptozocin,Pancreatic cancer,IV,Streptozocin,Pancreatic cancer
+Streptozocin,Classical Hodgkin lymphoma,IV,Streptozocin,Classical Hodgkin lymphoma
+Streptozocin,Neuroendocrine tumor,IV,Streptozocin,Neuroendocrine tumor
+Streptozocin,Adrenocortical carcinoma,IV,Streptozocin,Adrenocortical carcinoma
+Cabazitaxel,Prostate cancer,IV,Cabazitaxel,Prostate cancer
+Ipilimumab,Non-small cell lung cancer,IV,Ipilimumab,Non-small cell lung cancer
+Ipilimumab,Small cell lung cancer,IV,Ipilimumab,Small cell lung cancer
+Ipilimumab,Colorectal cancer,IV,Ipilimumab,Colorectal cancer
+Ipilimumab,Melanoma,IV,Ipilimumab,Melanoma
+Ipilimumab,Non-small cell lung cancer nonsquamous,IV,Ipilimumab,Non-small cell lung cancer nonsquamous
+Ipilimumab,Non-small cell lung cancer squamous,IV,Ipilimumab,Non-small cell lung cancer squamous
+Ipilimumab,Clear cell renal cell carcinoma,IV,Ipilimumab,Clear cell renal cell carcinoma
+Calaspargase,B-cell acute lymphoblastic leukemia pediatric,IV,Calaspargase,B-cell acute lymphoblastic leukemia pediatric
+Ifosfamide,Non-small cell lung cancer,IV,Ifosfamide,Non-small cell lung cancer
+Ifosfamide,Small cell lung cancer,IV,Ifosfamide,Small cell lung cancer
+Ifosfamide,Endometrial cancer,IV,Ifosfamide,Endometrial cancer
+Ifosfamide,Diffuse large B-cell lymphoma,IV,Ifosfamide,Diffuse large B-cell lymphoma
+Ifosfamide,Classical Hodgkin lymphoma,IV,Ifosfamide,Classical Hodgkin lymphoma
+Ifosfamide,CNS lymphoma,IV,Ifosfamide,CNS lymphoma
+Ifosfamide,Ewing sarcoma,IV,Ifosfamide,Ewing sarcoma
+Ifosfamide,NK- and T-cell lymphoma,IV,Ifosfamide,NK- and T-cell lymphoma
+Ifosfamide,Rhabdomyosarcoma,IV,Ifosfamide,Rhabdomyosarcoma
+Ifosfamide,Testicular cancer,IV,Ifosfamide,Testicular cancer
+Ifosfamide,Thymoma,IV,Ifosfamide,Thymoma
+Ifosfamide,Soft tissue sarcoma,IV,Ifosfamide,Soft tissue sarcoma
+Ifosfamide,Burkitt lymphoma,IV,Ifosfamide,Burkitt lymphoma
+Ifosfamide,Osteosarcoma,IV,Ifosfamide,Osteosarcoma
+Ifosfamide,Cervical cancer,IV,Ifosfamide,Cervical cancer
+Tislelizumab,Non-small cell lung cancer,IV,Tislelizumab,Non-small cell lung cancer
+Tislelizumab,Urothelial carcinoma,IV,Tislelizumab,Urothelial carcinoma
+Tislelizumab,Small cell lung cancer,IV,Tislelizumab,Small cell lung cancer
+Tislelizumab,Classical Hodgkin lymphoma,IV,Tislelizumab,Classical Hodgkin lymphoma
+Tislelizumab,Gastric cancer,IV,Tislelizumab,Gastric cancer
+Tislelizumab,Nasopharyngeal carcinoma,IV,Tislelizumab,Nasopharyngeal carcinoma
+Tislelizumab,Non-small cell lung cancer nonsquamous,IV,Tislelizumab,Non-small cell lung cancer nonsquamous
+Tislelizumab,Hepatocellular carcinoma,IV,Tislelizumab,Hepatocellular carcinoma
+Tislelizumab,Non-small cell lung cancer squamous,IV,Tislelizumab,Non-small cell lung cancer squamous
+Tislelizumab,Esophageal squamous cell carcinoma,IV,Tislelizumab,Esophageal squamous cell carcinoma
+Ixabepilone,Breast cancer,IV,Ixabepilone,Breast cancer
+Margetuximab,Breast cancer,IV,Margetuximab,Breast cancer
+Mitomycin,Non-small cell lung cancer,IV,Mitomycin,Non-small cell lung cancer
+Mitomycin,Colorectal cancer,IV,Mitomycin,Colorectal cancer
+Mitomycin,Gastric cancer,IV,Mitomycin,Gastric cancer
+Mitomycin,Biliary tract cancer,IV,Mitomycin,Biliary tract cancer
+Mitomycin,Pancreatic cancer,IV,Mitomycin,Pancreatic cancer
+Mitomycin,Esophageal adenocarcinoma,IV,Mitomycin,Esophageal adenocarcinoma
+Mitomycin,Breast cancer,IV,Mitomycin,Breast cancer
+Mitomycin,Esophageal cancer,IV,Mitomycin,Esophageal cancer
+Mitomycin,Cervical cancer,IV,Mitomycin,Cervical cancer
+Oxaliplatin,Colon cancer,IV,Oxaliplatin,Colon cancer
+Oxaliplatin,Transformed lymphoma,IV,Oxaliplatin,Transformed lymphoma
+Oxaliplatin,Diffuse large B-cell lymphoma,IV,Oxaliplatin,Diffuse large B-cell lymphoma
+Oxaliplatin,Colorectal cancer,IV,Oxaliplatin,Colorectal cancer
+Oxaliplatin,Gastric cancer,IV,Oxaliplatin,Gastric cancer
+Oxaliplatin,Testicular cancer,IV,Oxaliplatin,Testicular cancer
+Oxaliplatin,Mantle cell lymphoma,IV,Oxaliplatin,Mantle cell lymphoma
+Oxaliplatin,Hepatocellular carcinoma,IV,Oxaliplatin,Hepatocellular carcinoma
+Oxaliplatin,Chronic lymphocytic leukemia,IV,Oxaliplatin,Chronic lymphocytic leukemia
+Oxaliplatin,Esophageal adenocarcinoma,IV,Oxaliplatin,Esophageal adenocarcinoma
+Oxaliplatin,Rectal cancer,IV,Oxaliplatin,Rectal cancer
+Oxaliplatin,Pancreatic cancer,IV,Oxaliplatin,Pancreatic cancer
+Oxaliplatin,Biliary tract cancer,IV,Oxaliplatin,Biliary tract cancer
+Oxaliplatin,Marginal zone lymphoma,IV,Oxaliplatin,Marginal zone lymphoma
+Oxaliplatin,Esophageal cancer,IV,Oxaliplatin,Esophageal cancer
+Oxaliplatin,Esophageal squamous cell carcinoma,IV,Oxaliplatin,Esophageal squamous cell carcinoma
+Vinflunine,Breast cancer,IV,Vinflunine,Breast cancer
+Vinflunine,Non-small cell lung cancer,IV,Vinflunine,Non-small cell lung cancer
+Cadonilimab,Gastric cancer,IV,Cadonilimab,Gastric cancer
+Cadonilimab,Endometrial cancer,IV,Cadonilimab,Endometrial cancer
+Panitumumab,Head and neck cancer,IV,Panitumumab,Head and neck cancer
+Panitumumab,Colorectal cancer,IV,Panitumumab,Colorectal cancer
+Sintilimab,Non-small cell lung cancer squamous,IV,Sintilimab,Non-small cell lung cancer squamous
+Sintilimab,Classical Hodgkin lymphoma,IV,Sintilimab,Classical Hodgkin lymphoma
+Sintilimab,Gastric cancer,IV,Sintilimab,Gastric cancer
+Sintilimab,Non-small cell lung cancer nonsquamous,IV,Sintilimab,Non-small cell lung cancer nonsquamous
+Sintilimab,Esophageal squamous cell carcinoma,IV,Sintilimab,Esophageal squamous cell carcinoma
+Zolbetuximab,Gastric cancer,IV,Zolbetuximab,Gastric cancer
+Irinotecan,Neuroblastoma,IV,Irinotecan,Neuroblastoma
+Irinotecan,Small cell lung cancer,IV,Irinotecan,Small cell lung cancer
+Irinotecan,Colorectal cancer,IV,Irinotecan,Colorectal cancer
+Irinotecan,Ewing sarcoma,IV,Irinotecan,Ewing sarcoma
+Irinotecan,Carcinoma of unknown primary,IV,Irinotecan,Carcinoma of unknown primary
+Irinotecan,Gastric cancer,IV,Irinotecan,Gastric cancer
+Irinotecan,Gallbladder cancer,IV,Irinotecan,Gallbladder cancer
+Irinotecan,Anaplastic glioma,IV,Irinotecan,Anaplastic glioma
+Irinotecan,Pancreatic cancer,IV,Irinotecan,Pancreatic cancer
+Irinotecan,Rectal cancer,IV,Irinotecan,Rectal cancer
+Irinotecan,Esophageal adenocarcinoma,IV,Irinotecan,Esophageal adenocarcinoma
+Irinotecan,Hepatoblastoma,IV,Irinotecan,Hepatoblastoma
+Irinotecan,Esophageal cancer,IV,Irinotecan,Esophageal cancer
+Irinotecan,Neuroendocrine carcinoma,IV,Irinotecan,Neuroendocrine carcinoma
+Irinotecan,Glioblastoma,IV,Irinotecan,Glioblastoma
+Durvalumab,Non-small cell lung cancer,IV,Durvalumab,Non-small cell lung cancer
+Durvalumab,Small cell lung cancer,IV,Durvalumab,Small cell lung cancer
+Durvalumab,Endometrial cancer,IV,Durvalumab,Endometrial cancer
+Durvalumab,Bladder cancer,IV,Durvalumab,Bladder cancer
+Durvalumab,Biliary tract cancer,IV,Durvalumab,Biliary tract cancer
+Durvalumab,Hepatocellular carcinoma,IV,Durvalumab,Hepatocellular carcinoma
+Serplulimab,Small cell lung cancer,IV,Serplulimab,Small cell lung cancer
+Serplulimab,Non-small cell lung cancer squamous,IV,Serplulimab,Non-small cell lung cancer squamous
+Serplulimab,Malignant solid neoplasm,IV,Serplulimab,Malignant solid neoplasm
+Serplulimab,Esophageal squamous cell carcinoma,IV,Serplulimab,Esophageal squamous cell carcinoma
+Tremelimumab,Non-small cell lung cancer,IV,Tremelimumab,Non-small cell lung cancer
+Tremelimumab,Hepatocellular carcinoma,IV,Tremelimumab,Hepatocellular carcinoma
+Cemiplimab,Non-small cell lung cancer,IV,Cemiplimab,Non-small cell lung cancer
+Cemiplimab,Cutaneous squamous cell carcinoma,IV,Cemiplimab,Cutaneous squamous cell carcinoma
+Cemiplimab,Non-small cell lung cancer nonsquamous,IV,Cemiplimab,Non-small cell lung cancer nonsquamous
+Dostarlimab,Endometrial cancer,IV,Dostarlimab,Endometrial cancer
+Dostarlimab,Colorectal cancer,IV,Dostarlimab,Colorectal cancer
+Dostarlimab,Malignant solid neoplasm,IV,Dostarlimab,Malignant solid neoplasm
+Penpulimab,Hepatocellular carcinoma,IV,Penpulimab,Hepatocellular carcinoma
+Penpulimab,Non-small cell lung cancer squamous,IV,Penpulimab,Non-small cell lung cancer squamous
+Penpulimab,Classical Hodgkin lymphoma,IV,Penpulimab,Classical Hodgkin lymphoma
+Sugemalimab,Non-small cell lung cancer,IV,Sugemalimab,Non-small cell lung cancer
+Sugemalimab,Non-small cell lung cancer squamous,IV,Sugemalimab,Non-small cell lung cancer squamous
+Sugemalimab,Gastric cancer,IV,Sugemalimab,Gastric cancer
+Sugemalimab,Non-small cell lung cancer nonsquamous,IV,Sugemalimab,Non-small cell lung cancer nonsquamous
+Sugemalimab,Esophageal squamous cell carcinoma,IV,Sugemalimab,Esophageal squamous cell carcinoma
+Pemetrexed,Non-small cell lung cancer,IV,Pemetrexed,Non-small cell lung cancer
+Pemetrexed,Non-small cell lung cancer squamous,IV,Pemetrexed,Non-small cell lung cancer squamous
+Pemetrexed,Cervical cancer,IV,Pemetrexed,Cervical cancer
+Pemetrexed,Non-small cell lung cancer nonsquamous,IV,Pemetrexed,Non-small cell lung cancer nonsquamous
+Pemetrexed,Malignant pleural mesothelioma,IV,Pemetrexed,Malignant pleural mesothelioma
+Teniposide,Non-small cell lung cancer,IV,Teniposide,Non-small cell lung cancer
+Teniposide,Diffuse large B-cell lymphoma,IV,Teniposide,Diffuse large B-cell lymphoma
+Teniposide,CNS lymphoma,IV,Teniposide,CNS lymphoma
+Teniposide,B-cell acute lymphoblastic leukemia pediatric,IV,Teniposide,B-cell acute lymphoblastic leukemia pediatric
+Teniposide,Low-grade glioma,IV,Teniposide,Low-grade glioma
+Teniposide,Follicular lymphoma,IV,Teniposide,Follicular lymphoma
+Teniposide,CNS leukemia,IV,Teniposide,CNS leukemia
+Teniposide,B-cell acute lymphoblastic leukemia,IV,Teniposide,B-cell acute lymphoblastic leukemia
+Cladribine,Chronic lymphocytic leukemia,IV,Cladribine,Chronic lymphocytic leukemia
+Cladribine,Langerhans cell histiocytosis,IV,Cladribine,Langerhans cell histiocytosis
+Cladribine,Indolent lymphoma,IV,Cladribine,Indolent lymphoma
+Cladribine,Acute myeloid leukemia,IV,Cladribine,Acute myeloid leukemia
+Cladribine,Hairy cell leukemia,IV,Cladribine,Hairy cell leukemia
+Cladribine,MALT lymphoma,IV,Cladribine,MALT lymphoma
+Ivonescimab,Non-small cell lung cancer,IV,Ivonescimab,Non-small cell lung cancer
+Carfilzomib,Waldenstroem macroglobulinemia,IV,Carfilzomib,Waldenstroem macroglobulinemia
+Carfilzomib,Multiple myeloma,IV,Carfilzomib,Multiple myeloma
+CART-EGFRvIII,Glioblastoma,IV,CART-EGFRvIII,Glioblastoma
+Clofarabine,B-cell acute lymphoblastic leukemia pediatric,IV,Clofarabine,B-cell acute lymphoblastic leukemia pediatric
+Clofarabine,Acute myeloid leukemia,IV,Clofarabine,Acute myeloid leukemia
+Epirubicin,Small cell lung cancer,IV,Epirubicin,Small cell lung cancer
+Epirubicin,Diffuse large B-cell lymphoma,IV,Epirubicin,Diffuse large B-cell lymphoma
+Epirubicin,Classical Hodgkin lymphoma,IV,Epirubicin,Classical Hodgkin lymphoma
+Epirubicin,Ovarian cancer,IV,Epirubicin,Ovarian cancer
+Epirubicin,Gastric cancer,IV,Epirubicin,Gastric cancer
+Epirubicin,Testicular cancer,IV,Epirubicin,Testicular cancer
+Epirubicin,Soft tissue sarcoma,IV,Epirubicin,Soft tissue sarcoma
+Epirubicin,Bladder cancer,IV,Epirubicin,Bladder cancer
+Epirubicin,Biliary tract cancer,IV,Epirubicin,Biliary tract cancer
+Epirubicin,Esophageal adenocarcinoma,IV,Epirubicin,Esophageal adenocarcinoma
+Epirubicin,Pancreatic cancer,IV,Epirubicin,Pancreatic cancer
+Epirubicin,Breast cancer,IV,Epirubicin,Breast cancer
+Epirubicin,Esophageal cancer,IV,Epirubicin,Esophageal cancer
+Epirubicin,Osteosarcoma,IV,Epirubicin,Osteosarcoma
+Procarbazine,Diffuse large B-cell lymphoma,IV,Procarbazine,Diffuse large B-cell lymphoma
+Dactinomycin,Endometrial cancer,IV,Dactinomycin,Endometrial cancer
+Dactinomycin,Ewing sarcoma,IV,Dactinomycin,Ewing sarcoma
+Dactinomycin,Rhabdomyosarcoma,IV,Dactinomycin,Rhabdomyosarcoma
+Dactinomycin,Testicular cancer,IV,Dactinomycin,Testicular cancer
+Dactinomycin,Wilms tumor,IV,Dactinomycin,Wilms tumor
+Dactinomycin,Rhabdomyosarcoma pediatric,IV,Dactinomycin,Rhabdomyosarcoma pediatric
+Dactinomycin,Osteosarcoma,IV,Dactinomycin,Osteosarcoma
+Mesna,Non-small cell lung cancer,IV,Mesna,Non-small cell lung cancer
+Mesna,Endometrial cancer,IV,Mesna,Endometrial cancer
+Mesna,Diffuse large B-cell lymphoma,IV,Mesna,Diffuse large B-cell lymphoma
+Mesna,Classical Hodgkin lymphoma,IV,Mesna,Classical Hodgkin lymphoma
+Mesna,Ewing sarcoma,IV,Mesna,Ewing sarcoma
+Mesna,Breast cancer,IV,Mesna,Breast cancer
+Interferon alfa-2b,Follicular lymphoma,IV,Interferon alfa-2b,Follicular lymphoma
+Interferon alfa-2b,Adult T-cell leukemia-lymphoma,IV,Interferon alfa-2b,Adult T-cell leukemia-lymphoma
+Interferon alfa-2b,Neuroendocrine tumor,IV,Interferon alfa-2b,Neuroendocrine tumor
+Interferon alfa-2b,Multiple myeloma,IV,Interferon alfa-2b,Multiple myeloma
+Interferon alfa-2b,Melanoma,IV,Interferon alfa-2b,Melanoma
+Interferon alfa-2b,Chronic myeloid leukemia,IV,Interferon alfa-2b,Chronic myeloid leukemia
+Ciltacabtagene autoleucel,Multiple myeloma,IV,Ciltacabtagene autoleucel,Multiple myeloma
+Strontium-89,Prostate cancer,IV,Strontium-89,Prostate cancer
+Necitumumab,Non-small cell lung cancer squamous,IV,Necitumumab,Non-small cell lung cancer squamous
+Raltitrexed,Colorectal cancer,IV,Raltitrexed,Colorectal cancer
+Raltitrexed,Malignant pleural mesothelioma,IV,Raltitrexed,Malignant pleural mesothelioma
+Topotecan,Small cell lung cancer,IV,Topotecan,Small cell lung cancer
+Topotecan,Diffuse large B-cell lymphoma,IV,Topotecan,Diffuse large B-cell lymphoma
+Topotecan,Ewing sarcoma,IV,Topotecan,Ewing sarcoma
+Topotecan,Ovarian cancer,IV,Topotecan,Ovarian cancer
+Topotecan,Cervical cancer,IV,Topotecan,Cervical cancer
+Interferon gamma-1b,Ovarian cancer,IV,Interferon gamma-1b,Ovarian cancer
+Aldesleukin,Melanoma,IV,Aldesleukin,Melanoma
+Aldesleukin,Renal cell carcinoma,IV,Aldesleukin,Renal cell carcinoma
+Leucovorin,Colon cancer,IV,Leucovorin,Colon cancer
+Leucovorin,Colorectal cancer,IV,Leucovorin,Colorectal cancer
+Leucovorin,Gastric cancer,IV,Leucovorin,Gastric cancer
+Leucovorin,Hepatocellular carcinoma,IV,Leucovorin,Hepatocellular carcinoma
+Leucovorin,Pancreatic cancer,IV,Leucovorin,Pancreatic cancer
+Leucovorin,Esophageal adenocarcinoma,IV,Leucovorin,Esophageal adenocarcinoma
+Leucovorin,Biliary tract cancer,IV,Leucovorin,Biliary tract cancer
+Leucovorin,Esophageal cancer,IV,Leucovorin,Esophageal cancer
+Leucovorin,Esophageal squamous cell carcinoma,IV,Leucovorin,Esophageal squamous cell carcinoma
+Copanlisib,Marginal zone lymphoma,IV,Copanlisib,Marginal zone lymphoma
+Copanlisib,Indolent lymphoma,IV,Copanlisib,Indolent lymphoma
+Cosibelimab,Cutaneous squamous cell carcinoma,IV,Cosibelimab,Cutaneous squamous cell carcinoma
+Cytarabine and daunorubicin liposomal,Acute myeloid leukemia,IV,Cytarabine and daunorubicin liposomal,Acute myeloid leukemia
+Cyclosporine,Multiple myeloma,IV,Cyclosporine,Multiple myeloma
+Cyclosporine,Graft versus host disease,IV,Cyclosporine,Graft versus host disease
+Non-pegylated liposomal doxorubicin,Breast cancer,IV,Non-pegylated liposomal doxorubicin,Breast cancer
+Mycophenolate mofetil,Graft versus host disease,IV,Mycophenolate mofetil,Graft versus host disease
+Tacrolimus,Graft versus host disease,IV,Tacrolimus,Graft versus host disease
+Cyproterone acetate,Prostate cancer,IV,Cyproterone acetate,Prostate cancer
+Vosaroxin,Acute myeloid leukemia,IV,Vosaroxin,Acute myeloid leukemia
+Dalteparin,Venous thromboembolism,IV,Dalteparin,Venous thromboembolism
+Danaparoid,Heparin-induced thrombocytopenia,IV,Danaparoid,Heparin-induced thrombocytopenia
+Daratumumab and hyaluronidase,Multiple myeloma,IV,Daratumumab and hyaluronidase,Multiple myeloma
+Daratumumab and hyaluronidase,Light-chain (AL) amyloidosis,IV,Daratumumab and hyaluronidase,Light-chain (AL) amyloidosis
+Daratumumab,Multiple myeloma,IV,Daratumumab,Multiple myeloma
+Daratumumab,Light-chain (AL) amyloidosis,IV,Daratumumab,Light-chain (AL) amyloidosis
+Darbepoetin alfa,Myelodysplastic syndrome,IV,Darbepoetin alfa,Myelodysplastic syndrome
+Darinaparsin,Peripheral T-cell lymphoma,IV,Darinaparsin,Peripheral T-cell lymphoma
+Datopotamab deruxtecan,Breast cancer,IV,Datopotamab deruxtecan,Breast cancer
+Datopotamab deruxtecan,Non-small cell lung cancer,IV,Datopotamab deruxtecan,Non-small cell lung cancer
+Daunorubicin liposomal,Kaposi sarcoma,IV,Daunorubicin liposomal,Kaposi sarcoma
+Daunorubicin liposomal,Acute myeloid leukemia pediatric,IV,Daunorubicin liposomal,Acute myeloid leukemia pediatric
+Denileukin diftitox,Peripheral T-cell lymphoma,IV,Denileukin diftitox,Peripheral T-cell lymphoma
+Denileukin diftitox,Cutaneous T-cell lymphoma,IV,Denileukin diftitox,Cutaneous T-cell lymphoma
+Pegfilgrastim,Breast cancer,IV,Pegfilgrastim,Breast cancer
+Pegfilgrastim,Diffuse large B-cell lymphoma,IV,Pegfilgrastim,Diffuse large B-cell lymphoma
+Degarelix,Prostate cancer,IV,Degarelix,Prostate cancer
+Denosumab,Giant-cell tumor of bone,IV,Denosumab,Giant-cell tumor of bone
+Nedaplatin,Non-small cell lung cancer,IV,Nedaplatin,Non-small cell lung cancer
+Nedaplatin,Non-small cell lung cancer squamous,IV,Nedaplatin,Non-small cell lung cancer squamous
+Ramucirumab,Non-small cell lung cancer,IV,Ramucirumab,Non-small cell lung cancer
+Ramucirumab,Esophageal adenocarcinoma,IV,Ramucirumab,Esophageal adenocarcinoma
+Ramucirumab,Colorectal cancer,IV,Ramucirumab,Colorectal cancer
+Ramucirumab,Gastric cancer,IV,Ramucirumab,Gastric cancer
+Ramucirumab,Malignant pleural mesothelioma,IV,Ramucirumab,Malignant pleural mesothelioma
+Olaratumab,Soft tissue sarcoma,IV,Olaratumab,Soft tissue sarcoma
+Trabectedin,Ovarian cancer,IV,Trabectedin,Ovarian cancer
+Trabectedin,Leiomyosarcoma,IV,Trabectedin,Leiomyosarcoma
+Rituximab and hyaluronidase human,Waldenstroem macroglobulinemia,IV,Rituximab and hyaluronidase human,Waldenstroem macroglobulinemia
+Rituximab and hyaluronidase human,Follicular lymphoma,IV,Rituximab and hyaluronidase human,Follicular lymphoma
+Rituximab and hyaluronidase human,Chronic lymphocytic leukemia,IV,Rituximab and hyaluronidase human,Chronic lymphocytic leukemia
+Rituximab and hyaluronidase human,Diffuse large B-cell lymphoma,IV,Rituximab and hyaluronidase human,Diffuse large B-cell lymphoma
+Eculizumab,Paroxysmal nocturnal hemoglobinuria,IV,Eculizumab,Paroxysmal nocturnal hemoglobinuria
+Edrecolomab,Colon cancer,IV,Edrecolomab,Colon cancer
+Efanesoctocog alfa,Hemophilia A,IV,Efanesoctocog alfa,Hemophilia A
+Eribulin,Breast cancer,IV,Eribulin,Breast cancer
+Eribulin,Liposarcoma,IV,Eribulin,Liposarcoma
+Eribulin,Leiomyosarcoma,IV,Eribulin,Leiomyosarcoma
+Elotuzumab,Multiple myeloma,IV,Elotuzumab,Multiple myeloma
+Elranatamab,Multiple myeloma,IV,Elranatamab,Multiple myeloma
+Emapalumab,Hemophagocytic lymphohistiocytosis,IV,Emapalumab,Hemophagocytic lymphohistiocytosis
+Enfortumab vedotin,Urothelial carcinoma,IV,Enfortumab vedotin,Urothelial carcinoma
+Enoxaparin,Venous thromboembolism,IV,Enoxaparin,Venous thromboembolism
+Envafolimab,Malignant solid neoplasm,IV,Envafolimab,Malignant solid neoplasm
+Epcoritamab,Transformed lymphoma,IV,Epcoritamab,Transformed lymphoma
+Epcoritamab,Diffuse large B-cell lymphoma,IV,Epcoritamab,Diffuse large B-cell lymphoma
+Epcoritamab,Follicular lymphoma,IV,Epcoritamab,Follicular lymphoma
+Epcoritamab,High-grade B-cell lymphoma,IV,Epcoritamab,High-grade B-cell lymphoma
+Epoetin alfa,Myelodysplastic syndrome,IV,Epoetin alfa,Myelodysplastic syndrome
+Epoetin beta,Myelodysplastic syndrome,IV,Epoetin beta,Myelodysplastic syndrome
+Octreotide LAR,Pancreatic NET,IV,Octreotide LAR,Pancreatic NET
+Octreotide LAR,Neuroendocrine tumor,IV,Octreotide LAR,Neuroendocrine tumor
+Exagamglogene autotemcel,Beta thalassemia,IV,Exagamglogene autotemcel,Beta thalassemia
+Exagamglogene autotemcel,Sickle cell disease,IV,Exagamglogene autotemcel,Sickle cell disease
+Triptorelin,Breast cancer,IV,Triptorelin,Breast cancer
+Triptorelin,Prostate cancer,IV,Triptorelin,Prostate cancer
+Fotemustine,Diffuse large B-cell lymphoma,IV,Fotemustine,Diffuse large B-cell lymphoma
+Fotemustine,Uveal melanoma,IV,Fotemustine,Uveal melanoma
+Fotemustine,Classical Hodgkin lymphoma,IV,Fotemustine,Classical Hodgkin lymphoma
+Fotemustine,Melanoma,IV,Fotemustine,Melanoma
+Treosulfan,Ovarian cancer,IV,Treosulfan,Ovarian cancer
+Treosulfan,Myelodysplastic syndrome,IV,Treosulfan,Myelodysplastic syndrome
+Treosulfan,Acute myeloid leukemia,IV,Treosulfan,Acute myeloid leukemia
+Heptaplatin,Gastric cancer,IV,Heptaplatin,Gastric cancer
+Levoleucovorin,Colorectal cancer,IV,Levoleucovorin,Colorectal cancer
+Ziv-aflibercept,Colorectal cancer,IV,Ziv-aflibercept,Colorectal cancer
+Formestane,Breast cancer,IV,Formestane,Breast cancer
+Irinotecan liposome,Gastric cancer,IV,Irinotecan liposome,Gastric cancer
+Irinotecan liposome,Esophageal adenocarcinoma,IV,Irinotecan liposome,Esophageal adenocarcinoma
+Irinotecan liposome,Pancreatic cancer,IV,Irinotecan liposome,Pancreatic cancer
+Nimotuzumab,Pancreatic cancer,IV,Nimotuzumab,Pancreatic cancer
+Glofitamab,Transformed lymphoma,IV,Glofitamab,Transformed lymphoma
+Glofitamab,Diffuse large B-cell lymphoma,IV,Glofitamab,Diffuse large B-cell lymphoma
+Zuberitamab,Diffuse large B-cell lymphoma,IV,Zuberitamab,Diffuse large B-cell lymphoma
+Plicamycin,Testicular cancer,IV,Plicamycin,Testicular cancer
+Plicamycin,Chronic myeloid leukemia,IV,Plicamycin,Chronic myeloid leukemia
+Ublituximab,Chronic lymphocytic leukemia,IV,Ublituximab,Chronic lymphocytic leukemia
+Idecabtagene vicleucel,Multiple myeloma,IV,Idecabtagene vicleucel,Multiple myeloma
+Peginterferon alfa-2a,Essential thrombocythemia,IV,Peginterferon alfa-2a,Essential thrombocythemia
+Peginterferon alfa-2a,Chronic myeloid leukemia,IV,Peginterferon alfa-2a,Chronic myeloid leukemia
+Peginterferon alfa-2a,Polycythemia vera,IV,Peginterferon alfa-2a,Polycythemia vera
+Imetelstat,Myelofibrosis,IV,Imetelstat,Myelofibrosis
+Inotuzumab ozogamicin,Diffuse large B-cell lymphoma,IV,Inotuzumab ozogamicin,Diffuse large B-cell lymphoma
+Inotuzumab ozogamicin,Indolent lymphoma,IV,Inotuzumab ozogamicin,Indolent lymphoma
+Inotuzumab ozogamicin,B-cell acute lymphoblastic leukemia,IV,Inotuzumab ozogamicin,B-cell acute lymphoblastic leukemia
+Inotuzumab ozogamicin,B-cell acute lymphoblastic leukemia pediatric,IV,Inotuzumab ozogamicin,B-cell acute lymphoblastic leukemia pediatric
+Interferon alfa-2c,Renal cell carcinoma,IV,Interferon alfa-2c,Renal cell carcinoma
+Interferon alfa-n1,Chronic myeloid leukemia,IV,Interferon alfa-n1,Chronic myeloid leukemia
+Floxuridine,Colorectal cancer,IV,Floxuridine,Colorectal cancer
+Iobenguane I 131,Pheochromocytoma,IV,Iobenguane I 131,Pheochromocytoma
+Sargramostim,Melanoma,IV,Sargramostim,Melanoma
+Dinutuximab,Neuroblastoma,IV,Dinutuximab,Neuroblastoma
+Isatuximab,Multiple myeloma,IV,Isatuximab,Multiple myeloma
+Dinutuximab beta,Neuroblastoma,IV,Dinutuximab beta,Neuroblastoma
+Cytarabine liposomal,CNS lymphoma,IV,Cytarabine liposomal,CNS lymphoma
+Lanreotide,Pancreatic NET,IV,Lanreotide,Pancreatic NET
+Lanreotide,Neuroendocrine tumor,IV,Lanreotide,Neuroendocrine tumor
+Lanreotide LAR,Neuroendocrine tumor,IV,Lanreotide LAR,Neuroendocrine tumor
+Tafasitamab,Transformed lymphoma,IV,Tafasitamab,Transformed lymphoma
+Tafasitamab,Diffuse large B-cell lymphoma,IV,Tafasitamab,Diffuse large B-cell lymphoma
+Lepirudin,Heparin-induced thrombocytopenia,IV,Lepirudin,Heparin-induced thrombocytopenia
+Lifileucel,Melanoma,IV,Lifileucel,Melanoma
+Lisocabtagene maraleucel,Primary mediastinal B-cell lymphoma,IV,Lisocabtagene maraleucel,Primary mediastinal B-cell lymphoma
+Lisocabtagene maraleucel,Follicular lymphoma,IV,Lisocabtagene maraleucel,Follicular lymphoma
+Lisocabtagene maraleucel,Transformed lymphoma,IV,Lisocabtagene maraleucel,Transformed lymphoma
+Lisocabtagene maraleucel,Diffuse large B-cell lymphoma,IV,Lisocabtagene maraleucel,Diffuse large B-cell lymphoma
+Lisocabtagene maraleucel,Chronic lymphocytic leukemia,IV,Lisocabtagene maraleucel,Chronic lymphocytic leukemia
+Lisocabtagene maraleucel,High-grade B-cell lymphoma,IV,Lisocabtagene maraleucel,High-grade B-cell lymphoma
+Lisocabtagene maraleucel,Mantle cell lymphoma,IV,Lisocabtagene maraleucel,Mantle cell lymphoma
+Lobaplatin,Nasopharyngeal carcinoma,IV,Lobaplatin,Nasopharyngeal carcinoma
+Lomustine,Glioblastoma,IV,Lomustine,Glioblastoma
+Lomustine,Medulloblastoma,IV,Lomustine,Medulloblastoma
+Lomustine,High-grade glioma pediatric,IV,Lomustine,High-grade glioma pediatric
+Loncastuximab tesirine,Transformed lymphoma,IV,Loncastuximab tesirine,Transformed lymphoma
+Loncastuximab tesirine,Diffuse large B-cell lymphoma,IV,Loncastuximab tesirine,Diffuse large B-cell lymphoma
+Loncastuximab tesirine,High-grade B-cell lymphoma,IV,Loncastuximab tesirine,High-grade B-cell lymphoma
+Ranimustine,CNS leukemia,IV,Ranimustine,CNS leukemia
+Ranimustine,Adult T-cell leukemia-lymphoma,IV,Ranimustine,Adult T-cell leukemia-lymphoma
+Lumrotatug,Immune thrombocytopenia,IV,Lumrotatug,Immune thrombocytopenia
+Lurbinectedin,Small cell lung cancer,IV,Lurbinectedin,Small cell lung cancer
+Luspatercept,Beta thalassemia,IV,Luspatercept,Beta thalassemia
+Lutetium Lu 177 dotatate,Pancreatic NET,IV,Lutetium Lu 177 dotatate,Pancreatic NET
+Lutetium Lu 177 dotatate,Neuroendocrine tumor,IV,Lutetium Lu 177 dotatate,Neuroendocrine tumor
+Lutetium Lu 177 vipivotide tetraxetan,Prostate cancer,IV,Lutetium Lu 177 vipivotide tetraxetan,Prostate cancer
+Melphalan flufenamide,Multiple myeloma,IV,Melphalan flufenamide,Multiple myeloma
+Melphalan for Injection-Hepatic Delivery System,Uveal melanoma,IV,Melphalan for Injection-Hepatic Delivery System,Uveal melanoma
+Mepolizumab,Hypereosinophilic syndrome,IV,Mepolizumab,Hypereosinophilic syndrome
+Tocilizumab,Castleman disease,IV,Tocilizumab,Castleman disease
+Tocilizumab,Graft versus host disease,IV,Tocilizumab,Graft versus host disease
+Mirvetuximab soravtansine,Ovarian cancer,IV,Mirvetuximab soravtansine,Ovarian cancer
+Mogamulizumab,Peripheral T-cell lymphoma,IV,Mogamulizumab,Peripheral T-cell lymphoma
+Mogamulizumab,Cutaneous T-cell lymphoma,IV,Mogamulizumab,Cutaneous T-cell lymphoma
+Mechlorethamine,HIV-associated lymphoma,IV,Mechlorethamine,HIV-associated lymphoma
+Mechlorethamine,Diffuse large B-cell lymphoma,IV,Mechlorethamine,Diffuse large B-cell lymphoma
+Mechlorethamine,Classical Hodgkin lymphoma,IV,Mechlorethamine,Classical Hodgkin lymphoma
+Mosunetuzumab,Follicular lymphoma,IV,Mosunetuzumab,Follicular lymphoma
+Motixafortide,,IV,Motixafortide,
+Moxetumomab pasudotox,Hairy cell leukemia,IV,Moxetumomab pasudotox,Hairy cell leukemia
+Sirolimus protein-bound particles,PEComa,IV,Sirolimus protein-bound particles,PEComa
+Naxitamab,Neuroblastoma,IV,Naxitamab,Neuroblastoma
+Nelarabine,T-cell acute lymphoblastic leukemia,IV,Nelarabine,T-cell acute lymphoblastic leukemia
+Nivolumab and hyaluronidase,Clear cell renal cell carcinoma,IV,Nivolumab and hyaluronidase,Clear cell renal cell carcinoma
+Nivolumab and relatlimab,Melanoma,IV,Nivolumab and relatlimab,Melanoma
+Obecabtagene autoleucel,B-cell acute lymphoblastic leukemia,IV,Obecabtagene autoleucel,B-cell acute lymphoblastic leukemia
+Octreotide,Thymoma,IV,Octreotide,Thymoma
+Octreotide,Neuroendocrine tumor,IV,Octreotide,Neuroendocrine tumor
+Omacetaxine,Chronic myeloid leukemia,IV,Omacetaxine,Chronic myeloid leukemia
+Trastuzumab emtansine,Breast cancer,IV,Trastuzumab emtansine,Breast cancer
+Trastuzumab emtansine,Malignant solid neoplasm,IV,Trastuzumab emtansine,Malignant solid neoplasm
+Pentostatin,Hairy cell leukemia,IV,Pentostatin,Hairy cell leukemia
+Pentostatin,Indolent lymphoma,IV,Pentostatin,Indolent lymphoma
+Pentostatin,Chronic lymphocytic leukemia,IV,Pentostatin,Chronic lymphocytic leukemia
+Pentostatin,T-cell prolymphocytic leukemia,IV,Pentostatin,T-cell prolymphocytic leukemia
+Peginterferon alfa-2b,Melanoma,IV,Peginterferon alfa-2b,Melanoma
+Pertuzumab and Trastuzumab hyaluronidase,Breast cancer,IV,Pertuzumab and Trastuzumab hyaluronidase,Breast cancer
+Pixantrone,Diffuse large B-cell lymphoma,IV,Pixantrone,Diffuse large B-cell lymphoma
+Plerixafor,,IV,Plerixafor,
+Vincristine liposomal,Diffuse large B-cell lymphoma,IV,Vincristine liposomal,Diffuse large B-cell lymphoma
+Vincristine liposomal,B-cell acute lymphoblastic leukemia,IV,Vincristine liposomal,B-cell acute lymphoblastic leukemia
+Pirarubicin,Diffuse large B-cell lymphoma,IV,Pirarubicin,Diffuse large B-cell lymphoma
+Radium-223,Prostate cancer,IV,Radium-223,Prostate cancer
+Ravulizumab,Paroxysmal nocturnal hemoglobinuria,IV,Ravulizumab,Paroxysmal nocturnal hemoglobinuria
+Remestemcel-L,Graft versus host disease,IV,Remestemcel-L,Graft versus host disease
+Retifanlimab,Anal cancer,IV,Retifanlimab,Anal cancer
+Romidepsin,Peripheral T-cell lymphoma,IV,Romidepsin,Peripheral T-cell lymphoma
+Romiplostim,Immune thrombocytopenia,IV,Romiplostim,Immune thrombocytopenia
+Ropeginterferon alfa-2b,Polycythemia vera,IV,Ropeginterferon alfa-2b,Polycythemia vera
+Sacituzumab govitecan,Breast cancer,IV,Sacituzumab govitecan,Breast cancer
+Sacituzumab govitecan,Urothelial carcinoma,IV,Sacituzumab govitecan,Urothelial carcinoma
+Samarium-153,Prostate cancer,IV,Samarium-153,Prostate cancer
+Samarium-153,Osteosarcoma,IV,Samarium-153,Osteosarcoma
+Siltuximab,Castleman disease,IV,Siltuximab,Castleman disease
+Sipuleucel-T,Prostate cancer,IV,Sipuleucel-T,Prostate cancer
+Suramin,Prostate cancer,IV,Suramin,Prostate cancer
+Sutimlimab,Cold agglutinin disease,IV,Sutimlimab,Cold agglutinin disease
+Tabelecleucel,Post-transplant lymphoproliferative disorder,IV,Tabelecleucel,Post-transplant lymphoproliferative disorder
+Tagraxofusp,Blastic plasmacytoid dendritic cell neoplasm,IV,Tagraxofusp,Blastic plasmacytoid dendritic cell neoplasm
+Talimogene laherparepvec,Melanoma,IV,Talimogene laherparepvec,Melanoma
+Talquetamab,Multiple myeloma,IV,Talquetamab,Multiple myeloma
+Teclistamab,Multiple myeloma,IV,Teclistamab,Multiple myeloma
+Tarlatamab,Small cell lung cancer,IV,Tarlatamab,Small cell lung cancer
+Trastuzumab and hyaluronidase,Breast cancer,IV,Trastuzumab and hyaluronidase,Breast cancer
+Tebentafusp,Uveal melanoma,IV,Tebentafusp,Uveal melanoma
+Tisagenlecleucel,Chronic lymphocytic leukemia,IV,Tisagenlecleucel,Chronic lymphocytic leukemia
+Tisotumab vedotin,Cervical cancer,IV,Tisotumab vedotin,Cervical cancer
+Trastuzumab deruxtecan,Non-small cell lung cancer,IV,Trastuzumab deruxtecan,Non-small cell lung cancer
+Trastuzumab deruxtecan,Gastric cancer,IV,Trastuzumab deruxtecan,Gastric cancer
+Trastuzumab deruxtecan,Colorectal cancer,IV,Trastuzumab deruxtecan,Colorectal cancer
+Zanidatamab,Biliary tract cancer,IV,Zanidatamab,Biliary tract cancer
+Zenocutuzumab,Non-small cell lung cancer,IV,Zenocutuzumab,Non-small cell lung cancer
+Zenocutuzumab,Pancreatic cancer,IV,Zenocutuzumab,Pancreatic cancer
+Zimberelimab,Classical Hodgkin lymphoma,IV,Zimberelimab,Classical Hodgkin lymphoma
+Crovalimab,Paroxysmal nocturnal hemoglobinuria,IV,Crovalimab,Paroxysmal nocturnal hemoglobinuria
+Efgartigimod alfa,Immune thrombocytopenia,IV,Efgartigimod alfa,Immune thrombocytopenia
+Etranacogene dezaparvovec,Hemophilia B,IV,Etranacogene dezaparvovec,Hemophilia B
+Fidanacogene elaparvovec,Hemophilia B,IV,Fidanacogene elaparvovec,Hemophilia B
+Unfractionated heparin,Venous thromboembolism,IV,Unfractionated heparin,Venous thromboembolism
+Telisotuzumab vedotin,Non-small cell lung cancer,IV,Telisotuzumab vedotin,Non-small cell lung cancer
+Tinzaparin,Sickle cell disease,IV,Tinzaparin,Sickle cell disease
+Linvoseltamab,Multiple myeloma,IV,Linvoseltamab,Multiple myeloma
+Sacituzumab tirumotecan,Breast cancer,IV,Sacituzumab tirumotecan,Breast cancer
+Glasdegib,Acute myeloid leukemia,PO,Glasdegib,Acute myeloid leukemia
+Midostaurin,Acute myeloid leukemia,PO,Midostaurin,Acute myeloid leukemia
+Quizartinib,Acute myeloid leukemia,PO,Quizartinib,Acute myeloid leukemia
+Sorafenib,Hepatocellular carcinoma,PO,Sorafenib,Hepatocellular carcinoma
+Sorafenib,Acute myeloid leukemia,PO,Sorafenib,Acute myeloid leukemia
+Panobinostat,Diffuse large B-cell lymphoma,PO,Panobinostat,Diffuse large B-cell lymphoma
+Panobinostat,Multiple myeloma,PO,Panobinostat,Multiple myeloma
+Panobinostat,Acute myeloid leukemia,PO,Panobinostat,Acute myeloid leukemia
+Panobinostat,Peripheral T-cell lymphoma,PO,Panobinostat,Peripheral T-cell lymphoma
+Vorinostat,Chronic myelomonocytic leukemia,PO,Vorinostat,Chronic myelomonocytic leukemia
+Vorinostat,Graft versus host disease,PO,Vorinostat,Graft versus host disease
+Vorinostat,Diffuse large B-cell lymphoma,PO,Vorinostat,Diffuse large B-cell lymphoma
+Vorinostat,Classical Hodgkin lymphoma,PO,Vorinostat,Classical Hodgkin lymphoma
+Vorinostat,Multiple myeloma,PO,Vorinostat,Multiple myeloma
+Vorinostat,Myelodysplastic syndrome,PO,Vorinostat,Myelodysplastic syndrome
+Vorinostat,Indolent lymphoma,PO,Vorinostat,Indolent lymphoma
+Vorinostat,Acute myeloid leukemia,PO,Vorinostat,Acute myeloid leukemia
+Prednisone,Diffuse large B-cell lymphoma,PO,Prednisone,Diffuse large B-cell lymphoma
+Prednisone,High-grade glioma pediatric,PO,Prednisone,High-grade glioma pediatric
+Prednisone,Classical Hodgkin lymphoma pediatric,PO,Prednisone,Classical Hodgkin lymphoma pediatric
+Prednisone,High-grade B-cell lymphoma,PO,Prednisone,High-grade B-cell lymphoma
+Prednisone,Burkitt lymphoma,PO,Prednisone,Burkitt lymphoma
+Prednisone,Acute myeloid leukemia,PO,Prednisone,Acute myeloid leukemia
+Prednisone,MALT lymphoma,PO,Prednisone,MALT lymphoma
+Prednisone,Warm autoimmune hemolytic anemia,PO,Prednisone,Warm autoimmune hemolytic anemia
+Prednisone,Venous thromboembolism,PO,Prednisone,Venous thromboembolism
+Prednisone,Myelofibrosis,PO,Prednisone,Myelofibrosis
+Prednisone,T-cell acute lymphoblastic leukemia,PO,Prednisone,T-cell acute lymphoblastic leukemia
+Prednisone,Mantle cell lymphoma,PO,Prednisone,Mantle cell lymphoma
+Prednisone,Post-transplant lymphoproliferative disorder,PO,Prednisone,Post-transplant lymphoproliferative disorder
+Prednisone,Follicular lymphoma,PO,Prednisone,Follicular lymphoma
+Prednisone,Chronic lymphocytic leukemia,PO,Prednisone,Chronic lymphocytic leukemia
+Prednisone,Anaplastic large cell lymphoma,PO,Prednisone,Anaplastic large cell lymphoma
+Prednisone,Immune thrombocytopenia,PO,Prednisone,Immune thrombocytopenia
+Prednisone,Thymoma,PO,Prednisone,Thymoma
+Prednisone,Transformed lymphoma,PO,Prednisone,Transformed lymphoma
+Prednisone,Classical Hodgkin lymphoma,PO,Prednisone,Classical Hodgkin lymphoma
+Prednisone,CNS lymphoma,PO,Prednisone,CNS lymphoma
+Prednisone,Large granular lymphocytic leukemia,PO,Prednisone,Large granular lymphocytic leukemia
+Prednisone,CNS leukemia,PO,Prednisone,CNS leukemia
+Prednisone,B-cell acute lymphoblastic leukemia,PO,Prednisone,B-cell acute lymphoblastic leukemia
+Prednisone,Breast cancer,PO,Prednisone,Breast cancer
+Prednisone,Prostate cancer,PO,Prednisone,Prostate cancer
+Prednisone,Langerhans cell histiocytosis,PO,Prednisone,Langerhans cell histiocytosis
+Prednisone,Graft versus host disease,PO,Prednisone,Graft versus host disease
+Prednisone,Multiple myeloma,PO,Prednisone,Multiple myeloma
+Prednisone,B-cell acute lymphoblastic leukemia pediatric,PO,Prednisone,B-cell acute lymphoblastic leukemia pediatric
+Prednisone,Castleman disease,PO,Prednisone,Castleman disease
+Prednisone,Anaplastic large cell lymphoma pediatric,PO,Prednisone,Anaplastic large cell lymphoma pediatric
+Prednisone,HIV-associated lymphoma,PO,Prednisone,HIV-associated lymphoma
+Prednisone,Adult T-cell leukemia-lymphoma,PO,Prednisone,Adult T-cell leukemia-lymphoma
+Prednisone,Medulloblastoma,PO,Prednisone,Medulloblastoma
+Prednisone,Peripheral T-cell lymphoma,PO,Prednisone,Peripheral T-cell lymphoma
+Prednisone,Marginal zone lymphoma,PO,Prednisone,Marginal zone lymphoma
+Prednisone,Indolent lymphoma,PO,Prednisone,Indolent lymphoma
+Cyclophosphamide,Plasma cell leukemia,PO,Cyclophosphamide,Plasma cell leukemia
+Cyclophosphamide,Diffuse large B-cell lymphoma,PO,Cyclophosphamide,Diffuse large B-cell lymphoma
+Cyclophosphamide,Light-chain (AL) amyloidosis,PO,Cyclophosphamide,Light-chain (AL) amyloidosis
+Cyclophosphamide,Multiple myeloma,PO,Cyclophosphamide,Multiple myeloma
+Cyclophosphamide,Ovarian cancer,PO,Cyclophosphamide,Ovarian cancer
+Cyclophosphamide,Mantle cell lymphoma,PO,Cyclophosphamide,Mantle cell lymphoma
+Cyclophosphamide,Castleman disease,PO,Cyclophosphamide,Castleman disease
+Cyclophosphamide,Rhabdomyosarcoma,PO,Cyclophosphamide,Rhabdomyosarcoma
+Cyclophosphamide,Large granular lymphocytic leukemia,PO,Cyclophosphamide,Large granular lymphocytic leukemia
+Cyclophosphamide,Follicular lymphoma,PO,Cyclophosphamide,Follicular lymphoma
+Cyclophosphamide,Chronic lymphocytic leukemia,PO,Cyclophosphamide,Chronic lymphocytic leukemia
+Cyclophosphamide,Rhabdomyosarcoma pediatric,PO,Cyclophosphamide,Rhabdomyosarcoma pediatric
+Cyclophosphamide,Waldenstroem macroglobulinemia,PO,Cyclophosphamide,Waldenstroem macroglobulinemia
+Cyclophosphamide,Prostate cancer,PO,Cyclophosphamide,Prostate cancer
+Cyclophosphamide,Indolent lymphoma,PO,Cyclophosphamide,Indolent lymphoma
+Cyclophosphamide,Breast cancer,PO,Cyclophosphamide,Breast cancer
+Mercaptopurine,Acute promyelocytic leukemia,PO,Mercaptopurine,Acute promyelocytic leukemia
+Mercaptopurine,Acute myeloid leukemia pediatric,PO,Mercaptopurine,Acute myeloid leukemia pediatric
+Mercaptopurine,T-cell acute lymphoblastic leukemia,PO,Mercaptopurine,T-cell acute lymphoblastic leukemia
+Mercaptopurine,B-cell acute lymphoblastic leukemia pediatric,PO,Mercaptopurine,B-cell acute lymphoblastic leukemia pediatric
+Mercaptopurine,CNS leukemia,PO,Mercaptopurine,CNS leukemia
+Mercaptopurine,B-cell acute lymphoblastic leukemia,PO,Mercaptopurine,B-cell acute lymphoblastic leukemia
+Mercaptopurine,Langerhans cell histiocytosis,PO,Mercaptopurine,Langerhans cell histiocytosis
+Mercaptopurine,Acute myeloid leukemia,PO,Mercaptopurine,Acute myeloid leukemia
+Mercaptopurine,T-cell acute lymphoblastic leukemia pediatric,PO,Mercaptopurine,T-cell acute lymphoblastic leukemia pediatric
+Dexamethasone,Immune thrombocytopenia,PO,Dexamethasone,Immune thrombocytopenia
+Dexamethasone,Transformed lymphoma,PO,Dexamethasone,Transformed lymphoma
+Dexamethasone,Diffuse large B-cell lymphoma,PO,Dexamethasone,Diffuse large B-cell lymphoma
+Dexamethasone,NK- and T-cell lymphoma,PO,Dexamethasone,NK- and T-cell lymphoma
+Dexamethasone,Light-chain (AL) amyloidosis,PO,Dexamethasone,Light-chain (AL) amyloidosis
+Dexamethasone,Classical Hodgkin lymphoma,PO,Dexamethasone,Classical Hodgkin lymphoma
+Dexamethasone,CNS lymphoma,PO,Dexamethasone,CNS lymphoma
+Dexamethasone,Smoldering multiple myeloma,PO,Dexamethasone,Smoldering multiple myeloma
+Dexamethasone,Primary mediastinal B-cell lymphoma,PO,Dexamethasone,Primary mediastinal B-cell lymphoma
+Dexamethasone,CNS leukemia,PO,Dexamethasone,CNS leukemia
+Dexamethasone,Burkitt lymphoma,PO,Dexamethasone,Burkitt lymphoma
+Dexamethasone,Waldenstroem macroglobulinemia,PO,Dexamethasone,Waldenstroem macroglobulinemia
+Dexamethasone,B-cell acute lymphoblastic leukemia,PO,Dexamethasone,B-cell acute lymphoblastic leukemia
+Dexamethasone,Prostate cancer,PO,Dexamethasone,Prostate cancer
+Dexamethasone,Plasma cell leukemia,PO,Dexamethasone,Plasma cell leukemia
+Dexamethasone,Multiple myeloma,PO,Dexamethasone,Multiple myeloma
+Dexamethasone,T-cell acute lymphoblastic leukemia,PO,Dexamethasone,T-cell acute lymphoblastic leukemia
+Dexamethasone,Mantle cell lymphoma,PO,Dexamethasone,Mantle cell lymphoma
+Dexamethasone,B-cell acute lymphoblastic leukemia pediatric,PO,Dexamethasone,B-cell acute lymphoblastic leukemia pediatric
+Dexamethasone,Anaplastic large cell lymphoma,PO,Dexamethasone,Anaplastic large cell lymphoma
+Dexamethasone,Peripheral T-cell lymphoma,PO,Dexamethasone,Peripheral T-cell lymphoma
+Dexamethasone,Indolent lymphoma,PO,Dexamethasone,Indolent lymphoma
+Dexamethasone,T-cell acute lymphoblastic leukemia pediatric,PO,Dexamethasone,T-cell acute lymphoblastic leukemia pediatric
+Thioguanine,Acute promyelocytic leukemia,PO,Thioguanine,Acute promyelocytic leukemia
+Thioguanine,Acute myeloid leukemia pediatric,PO,Thioguanine,Acute myeloid leukemia pediatric
+Thioguanine,T-cell acute lymphoblastic leukemia,PO,Thioguanine,T-cell acute lymphoblastic leukemia
+Thioguanine,B-cell acute lymphoblastic leukemia pediatric,PO,Thioguanine,B-cell acute lymphoblastic leukemia pediatric
+Thioguanine,CNS leukemia,PO,Thioguanine,CNS leukemia
+Thioguanine,B-cell acute lymphoblastic leukemia,PO,Thioguanine,B-cell acute lymphoblastic leukemia
+Thioguanine,Waldenstroem macroglobulinemia,PO,Thioguanine,Waldenstroem macroglobulinemia
+Thioguanine,Acute myeloid leukemia,PO,Thioguanine,Acute myeloid leukemia
+Melphalan,Venous thromboembolism,PO,Melphalan,Venous thromboembolism
+Melphalan,Light-chain (AL) amyloidosis,PO,Melphalan,Light-chain (AL) amyloidosis
+Melphalan,Multiple myeloma,PO,Melphalan,Multiple myeloma
+Melphalan,Breast cancer,PO,Melphalan,Breast cancer
+Lomustine,Non-small cell lung cancer,PO,Lomustine,Non-small cell lung cancer
+Lomustine,Small cell lung cancer,PO,Lomustine,Small cell lung cancer
+Lomustine,Classical Hodgkin lymphoma,PO,Lomustine,Classical Hodgkin lymphoma
+Lomustine,Medulloblastoma,PO,Lomustine,Medulloblastoma
+Lomustine,CNS lymphoma,PO,Lomustine,CNS lymphoma
+Lomustine,Glioblastoma,PO,Lomustine,Glioblastoma
+Lomustine,Acute myeloid leukemia,PO,Lomustine,Acute myeloid leukemia
+Abemaciclib,Breast cancer,PO,Abemaciclib,Breast cancer
+Anastrozole,Breast cancer,PO,Anastrozole,Breast cancer
+Letrozole,Breast cancer,PO,Letrozole,Breast cancer
+Abiraterone,Prostate cancer,PO,Abiraterone,Prostate cancer
+Apalutamide,Prostate cancer,PO,Apalutamide,Prostate cancer
+Niraparib,Ovarian cancer,PO,Niraparib,Ovarian cancer
+Niraparib,Prostate cancer,PO,Niraparib,Prostate cancer
+Niraparib and abiraterone,Prostate cancer,PO,Niraparib and abiraterone,Prostate cancer
+Olaparib,Ovarian cancer,PO,Olaparib,Ovarian cancer
+Olaparib,Prostate cancer,PO,Olaparib,Prostate cancer
+Olaparib,Endometrial cancer,PO,Olaparib,Endometrial cancer
+Olaparib,Breast cancer,PO,Olaparib,Breast cancer
+Lapatinib,Breast cancer,PO,Lapatinib,Breast cancer
+Lapatinib,Colorectal cancer,PO,Lapatinib,Colorectal cancer
+Acalabrutinib,Mantle cell lymphoma,PO,Acalabrutinib,Mantle cell lymphoma
+Acalabrutinib,Chronic lymphocytic leukemia,PO,Acalabrutinib,Chronic lymphocytic leukemia
+Venetoclax,Chronic lymphocytic leukemia,PO,Venetoclax,Chronic lymphocytic leukemia
+Venetoclax,Diffuse large B-cell lymphoma,PO,Venetoclax,Diffuse large B-cell lymphoma
+Venetoclax,Multiple myeloma,PO,Venetoclax,Multiple myeloma
+Venetoclax,Acute myeloid leukemia,PO,Venetoclax,Acute myeloid leukemia
+Venetoclax,T-cell prolymphocytic leukemia,PO,Venetoclax,T-cell prolymphocytic leukemia
+Tamoxifen,Breast cancer,PO,Tamoxifen,Breast cancer
+Tamoxifen,Melanoma,PO,Tamoxifen,Melanoma
+Tamoxifen,Endometrial cancer,PO,Tamoxifen,Endometrial cancer
+Adagrasib,Non-small cell lung cancer,PO,Adagrasib,Non-small cell lung cancer
+Adagrasib,Colorectal cancer,PO,Adagrasib,Colorectal cancer
+All-trans retinoic acid,Immune thrombocytopenia,PO,All-trans retinoic acid,Immune thrombocytopenia
+All-trans retinoic acid,Acute myeloid leukemia pediatric,PO,All-trans retinoic acid,Acute myeloid leukemia pediatric
+All-trans retinoic acid,Acute promyelocytic leukemia,PO,All-trans retinoic acid,Acute promyelocytic leukemia
+All-trans retinoic acid,CNS leukemia,PO,All-trans retinoic acid,CNS leukemia
+All-trans retinoic acid,Acute myeloid leukemia,PO,All-trans retinoic acid,Acute myeloid leukemia
+Bicalutamide,Prostate cancer,PO,Bicalutamide,Prostate cancer
+Darolutamide,Prostate cancer,PO,Darolutamide,Prostate cancer
+Etoposide,Small cell lung cancer,PO,Etoposide,Small cell lung cancer
+Etoposide,Diffuse large B-cell lymphoma,PO,Etoposide,Diffuse large B-cell lymphoma
+Etoposide,Classical Hodgkin lymphoma,PO,Etoposide,Classical Hodgkin lymphoma
+Etoposide,Mantle cell lymphoma,PO,Etoposide,Mantle cell lymphoma
+Etoposide,Indolent lymphoma,PO,Etoposide,Indolent lymphoma
+Etoposide,Acute myeloid leukemia,PO,Etoposide,Acute myeloid leukemia
+Enzalutamide,Prostate cancer,PO,Enzalutamide,Prostate cancer
+Flutamide,Prostate cancer,PO,Flutamide,Prostate cancer
+Nilutamide,Prostate cancer,PO,Nilutamide,Prostate cancer
+Rezvilutamide,Prostate cancer,PO,Rezvilutamide,Prostate cancer
+Talazoparib,Breast cancer,PO,Talazoparib,Breast cancer
+Talazoparib,Prostate cancer,PO,Talazoparib,Prostate cancer
+Afatinib,Non-small cell lung cancer,PO,Afatinib,Non-small cell lung cancer
+Afatinib,Non-small cell lung cancer squamous,PO,Afatinib,Non-small cell lung cancer squamous
+Afatinib,Head and neck cancer,PO,Afatinib,Head and neck cancer
+Alectinib,Non-small cell lung cancer,PO,Alectinib,Non-small cell lung cancer
+Alitretinoin,Kaposi sarcoma,PO,Alitretinoin,Kaposi sarcoma
+Alpelisib,Breast cancer,PO,Alpelisib,Breast cancer
+Altretamine,Ovarian cancer,PO,Altretamine,Ovarian cancer
+Aminoglutethimide,Breast cancer,PO,Aminoglutethimide,Breast cancer
+Amoxicillin,Diffuse large B-cell lymphoma,PO,Amoxicillin,Diffuse large B-cell lymphoma
+Amoxicillin,MALT lymphoma,PO,Amoxicillin,MALT lymphoma
+Omeprazole,Diffuse large B-cell lymphoma,PO,Omeprazole,Diffuse large B-cell lymphoma
+Omeprazole,MALT lymphoma,PO,Omeprazole,MALT lymphoma
+Clarithromycin,Multiple myeloma,PO,Clarithromycin,Multiple myeloma
+Clarithromycin,MALT lymphoma,PO,Clarithromycin,MALT lymphoma
+Anagrelide,Essential thrombocythemia,PO,Anagrelide,Essential thrombocythemia
+Palbociclib,Breast cancer,PO,Palbociclib,Breast cancer
+Ribociclib,Breast cancer,PO,Ribociclib,Breast cancer
+Anlotinib,Non-small cell lung cancer,PO,Anlotinib,Non-small cell lung cancer
+Anlotinib,Hepatocellular carcinoma,PO,Anlotinib,Hepatocellular carcinoma
+Gefitinib,Non-small cell lung cancer,PO,Gefitinib,Non-small cell lung cancer
+Apatinib,Non-small cell lung cancer,PO,Apatinib,Non-small cell lung cancer
+Apatinib,Gastric cancer,PO,Apatinib,Gastric cancer
+Apatinib,Hepatocellular carcinoma,PO,Apatinib,Hepatocellular carcinoma
+Apixaban,Venous thromboembolism,PO,Apixaban,Venous thromboembolism
+Arsenic trioxide,Mantle cell lymphoma,PO,Arsenic trioxide,Mantle cell lymphoma
+Chlorambucil,Classical Hodgkin lymphoma,PO,Chlorambucil,Classical Hodgkin lymphoma
+Chlorambucil,Ovarian cancer,PO,Chlorambucil,Ovarian cancer
+Chlorambucil,Testicular cancer,PO,Chlorambucil,Testicular cancer
+Chlorambucil,Mantle cell lymphoma,PO,Chlorambucil,Mantle cell lymphoma
+Chlorambucil,Follicular lymphoma,PO,Chlorambucil,Follicular lymphoma
+Chlorambucil,Chronic lymphocytic leukemia,PO,Chlorambucil,Chronic lymphocytic leukemia
+Chlorambucil,Breast cancer,PO,Chlorambucil,Breast cancer
+Chlorambucil,MALT lymphoma,PO,Chlorambucil,MALT lymphoma
+Asciminib,Chronic myeloid leukemia,PO,Asciminib,Chronic myeloid leukemia
+Aspirin,Essential thrombocythemia,PO,Aspirin,Essential thrombocythemia
+Aspirin,Venous thromboembolism,PO,Aspirin,Venous thromboembolism
+Aspirin,Antiphospholipid antibody syndrome,PO,Aspirin,Antiphospholipid antibody syndrome
+Hydroxyurea,Essential thrombocythemia,PO,Hydroxyurea,Essential thrombocythemia
+Hydroxyurea,Chronic myelomonocytic leukemia,PO,Hydroxyurea,Chronic myelomonocytic leukemia
+Hydroxyurea,Hypereosinophilic syndrome,PO,Hydroxyurea,Hypereosinophilic syndrome
+Hydroxyurea,Glioblastoma,PO,Hydroxyurea,Glioblastoma
+Hydroxyurea,Melanoma,PO,Hydroxyurea,Melanoma
+Hydroxyurea,Chronic myeloid leukemia,PO,Hydroxyurea,Chronic myeloid leukemia
+Warfarin,Venous thromboembolism,PO,Warfarin,Venous thromboembolism
+Warfarin,Antiphospholipid antibody syndrome,PO,Warfarin,Antiphospholipid antibody syndrome
+Cyclosporine,Immune thrombocytopenia,PO,Cyclosporine,Immune thrombocytopenia
+Cyclosporine,Graft versus host disease,PO,Cyclosporine,Graft versus host disease
+Cyclosporine,Aplastic anemia,PO,Cyclosporine,Aplastic anemia
+Methylprednisolone,Multiple myeloma,PO,Methylprednisolone,Multiple myeloma
+Methylprednisolone,Graft versus host disease,PO,Methylprednisolone,Graft versus host disease
+Methylprednisolone,Aplastic anemia,PO,Methylprednisolone,Aplastic anemia
+Sirolimus,Graft versus host disease,PO,Sirolimus,Graft versus host disease
+Sirolimus,Classical Hodgkin lymphoma,PO,Sirolimus,Classical Hodgkin lymphoma
+Sirolimus,Aplastic anemia,PO,Sirolimus,Aplastic anemia
+Danazol,Breast cancer,PO,Danazol,Breast cancer
+Danazol,Immune thrombocytopenia,PO,Danazol,Immune thrombocytopenia
+Methotrexate,Acute promyelocytic leukemia,PO,Methotrexate,Acute promyelocytic leukemia
+Methotrexate,Testicular cancer,PO,Methotrexate,Testicular cancer
+Methotrexate,Penile cancer,PO,Methotrexate,Penile cancer
+Methotrexate,Acute myeloid leukemia,PO,Methotrexate,Acute myeloid leukemia
+Methotrexate,Large granular lymphocytic leukemia,PO,Methotrexate,Large granular lymphocytic leukemia
+Methotrexate,Head and neck cancer,PO,Methotrexate,Head and neck cancer
+Methotrexate,CNS leukemia,PO,Methotrexate,CNS leukemia
+Methotrexate,B-cell acute lymphoblastic leukemia,PO,Methotrexate,B-cell acute lymphoblastic leukemia
+Methotrexate,Breast cancer,PO,Methotrexate,Breast cancer
+Methotrexate,Langerhans cell histiocytosis,PO,Methotrexate,Langerhans cell histiocytosis
+Aumolertinib,Non-small cell lung cancer,PO,Aumolertinib,Non-small cell lung cancer
+Avapritinib,Gastrointestinal stromal tumor,PO,Avapritinib,Gastrointestinal stromal tumor
+Avatrombopag,Thrombocytopenia in liver disease,PO,Avatrombopag,Thrombocytopenia in liver disease
+Axitinib,Clear cell renal cell carcinoma,PO,Axitinib,Clear cell renal cell carcinoma
+Axitinib,Thyroid cancer,PO,Axitinib,Thyroid cancer
+Axitinib,Thyroid cancer differentiated,PO,Axitinib,Thyroid cancer differentiated
+Axitinib,Thyroid cancer medullary,PO,Axitinib,Thyroid cancer medullary
+Ivosidenib,Cholangiocarcinoma,PO,Ivosidenib,Cholangiocarcinoma
+Ivosidenib,Myelodysplastic syndrome,PO,Ivosidenib,Myelodysplastic syndrome
+Ivosidenib,Acute myeloid leukemia,PO,Ivosidenib,Acute myeloid leukemia
+Lenalidomide,Transformed lymphoma,PO,Lenalidomide,Transformed lymphoma
+Lenalidomide,Chronic myelomonocytic leukemia,PO,Lenalidomide,Chronic myelomonocytic leukemia
+Lenalidomide,Diffuse large B-cell lymphoma,PO,Lenalidomide,Diffuse large B-cell lymphoma
+Lenalidomide,Light-chain (AL) amyloidosis,PO,Lenalidomide,Light-chain (AL) amyloidosis
+Lenalidomide,Multiple myeloma,PO,Lenalidomide,Multiple myeloma
+Lenalidomide,Mantle cell lymphoma,PO,Lenalidomide,Mantle cell lymphoma
+Lenalidomide,Myelodysplastic syndrome,PO,Lenalidomide,Myelodysplastic syndrome
+Lenalidomide,Follicular lymphoma,PO,Lenalidomide,Follicular lymphoma
+Lenalidomide,Chronic lymphocytic leukemia,PO,Lenalidomide,Chronic lymphocytic leukemia
+Lenalidomide,Indolent lymphoma,PO,Lenalidomide,Indolent lymphoma
+Azacitidine oral,Myelodysplastic syndrome,PO,Azacitidine oral,Myelodysplastic syndrome
+BCG vaccine,Breast cancer,PO,BCG vaccine,Breast cancer
+BCG vaccine,Melanoma,PO,BCG vaccine,Melanoma
+Prednisolone,Extranodal NK- and T-cell lymphoma nasal type,PO,Prednisolone,Extranodal NK- and T-cell lymphoma nasal type
+Prednisolone,Diffuse large B-cell lymphoma,PO,Prednisolone,Diffuse large B-cell lymphoma
+Prednisolone,Classical Hodgkin lymphoma,PO,Prednisolone,Classical Hodgkin lymphoma
+Prednisolone,Burkitt lymphoma,PO,Prednisolone,Burkitt lymphoma
+Prednisolone,Multiple myeloma,PO,Prednisolone,Multiple myeloma
+Prednisolone,Hodgkin lymphoma nodular lymphocyte-predominant,PO,Prednisolone,Hodgkin lymphoma nodular lymphocyte-predominant
+Prednisolone,Mantle cell lymphoma,PO,Prednisolone,Mantle cell lymphoma
+Prednisolone,B-cell acute lymphoblastic leukemia pediatric,PO,Prednisolone,B-cell acute lymphoblastic leukemia pediatric
+Prednisolone,Peripheral T-cell lymphoma,PO,Prednisolone,Peripheral T-cell lymphoma
+Prednisolone,Primary mediastinal B-cell lymphoma,PO,Prednisolone,Primary mediastinal B-cell lymphoma
+Prednisolone,Follicular lymphoma,PO,Prednisolone,Follicular lymphoma
+Prednisolone,CNS leukemia,PO,Prednisolone,CNS leukemia
+Prednisolone,B-cell acute lymphoblastic leukemia,PO,Prednisolone,B-cell acute lymphoblastic leukemia
+Prednisolone,Breast cancer,PO,Prednisolone,Breast cancer
+Prednisolone,Prostate cancer,PO,Prednisolone,Prostate cancer
+Prednisolone,Langerhans cell histiocytosis,PO,Prednisolone,Langerhans cell histiocytosis
+Prednisolone,Warm autoimmune hemolytic anemia,PO,Prednisolone,Warm autoimmune hemolytic anemia
+Procarbazine,Non-small cell lung cancer,PO,Procarbazine,Non-small cell lung cancer
+Procarbazine,Small cell lung cancer,PO,Procarbazine,Small cell lung cancer
+Procarbazine,Diffuse large B-cell lymphoma,PO,Procarbazine,Diffuse large B-cell lymphoma
+Procarbazine,Classical Hodgkin lymphoma,PO,Procarbazine,Classical Hodgkin lymphoma
+Procarbazine,CNS lymphoma,PO,Procarbazine,CNS lymphoma
+Procarbazine,Mantle cell lymphoma,PO,Procarbazine,Mantle cell lymphoma
+Procarbazine,Classical Hodgkin lymphoma pediatric,PO,Procarbazine,Classical Hodgkin lymphoma pediatric
+Procarbazine,Indolent lymphoma,PO,Procarbazine,Indolent lymphoma
+Procarbazine,Glioblastoma,PO,Procarbazine,Glioblastoma
+Belumosudil,Graft versus host disease,PO,Belumosudil,Graft versus host disease
+Belzutifan,Renal cell carcinoma,PO,Belzutifan,Renal cell carcinoma
+Belzutifan,Clear cell renal cell carcinoma,PO,Belzutifan,Clear cell renal cell carcinoma
+Ibrutinib,Chronic lymphocytic leukemia,PO,Ibrutinib,Chronic lymphocytic leukemia
+Ibrutinib,Graft versus host disease,PO,Ibrutinib,Graft versus host disease
+Ibrutinib,Diffuse large B-cell lymphoma,PO,Ibrutinib,Diffuse large B-cell lymphoma
+Ibrutinib,Mantle cell lymphoma,PO,Ibrutinib,Mantle cell lymphoma
+Ibrutinib,T-cell prolymphocytic leukemia,PO,Ibrutinib,T-cell prolymphocytic leukemia
+Idelalisib,Indolent lymphoma,PO,Idelalisib,Indolent lymphoma
+Idelalisib,Chronic lymphocytic leukemia,PO,Idelalisib,Chronic lymphocytic leukemia
+Betrixaban,Venous thromboembolism,PO,Betrixaban,Venous thromboembolism
+Bexarotene,Cutaneous T-cell lymphoma,PO,Bexarotene,Cutaneous T-cell lymphoma
+Ixazomib,Multiple myeloma,PO,Ixazomib,Multiple myeloma
+Ixazomib,Light-chain (AL) amyloidosis,PO,Ixazomib,Light-chain (AL) amyloidosis
+Ixazomib,Waldenstroem macroglobulinemia,PO,Ixazomib,Waldenstroem macroglobulinemia
+Binimetinib,Non-small cell lung cancer,PO,Binimetinib,Non-small cell lung cancer
+Binimetinib,Melanoma,PO,Binimetinib,Melanoma
+Binimetinib,Colorectal cancer,PO,Binimetinib,Colorectal cancer
+Encorafenib,Non-small cell lung cancer,PO,Encorafenib,Non-small cell lung cancer
+Encorafenib,Melanoma,PO,Encorafenib,Melanoma
+Encorafenib,Colorectal cancer,PO,Encorafenib,Colorectal cancer
+Thalidomide,Venous thromboembolism,PO,Thalidomide,Venous thromboembolism
+Thalidomide,Light-chain (AL) amyloidosis,PO,Thalidomide,Light-chain (AL) amyloidosis
+Thalidomide,Multiple myeloma,PO,Thalidomide,Multiple myeloma
+Thalidomide,Castleman disease,PO,Thalidomide,Castleman disease
+Thalidomide,Smoldering multiple myeloma,PO,Thalidomide,Smoldering multiple myeloma
+Thalidomide,Peripheral T-cell lymphoma,PO,Thalidomide,Peripheral T-cell lymphoma
+Thalidomide,Pancreatic NET,PO,Thalidomide,Pancreatic NET
+Thalidomide,Waldenstroem macroglobulinemia,PO,Thalidomide,Waldenstroem macroglobulinemia
+Bosutinib,Chronic myeloid leukemia pediatric,PO,Bosutinib,Chronic myeloid leukemia pediatric
+Pomalidomide,Myelofibrosis,PO,Pomalidomide,Myelofibrosis
+Pomalidomide,Light-chain (AL) amyloidosis,PO,Pomalidomide,Light-chain (AL) amyloidosis
+Pomalidomide,Multiple myeloma,PO,Pomalidomide,Multiple myeloma
+Pomalidomide,Hereditary hemorrhagic telangiectasia,PO,Pomalidomide,Hereditary hemorrhagic telangiectasia
+Brigatinib,Non-small cell lung cancer,PO,Brigatinib,Non-small cell lung cancer
+Busulfan,Chronic lymphocytic leukemia,PO,Busulfan,Chronic lymphocytic leukemia
+Busulfan,Chronic myeloid leukemia,PO,Busulfan,Chronic myeloid leukemia
+Busulfan,CNS lymphoma,PO,Busulfan,CNS lymphoma
+Busulfan,Ewing sarcoma,PO,Busulfan,Ewing sarcoma
+Cabozantinib,Non-small cell lung cancer,PO,Cabozantinib,Non-small cell lung cancer
+Cabozantinib,Neuroendocrine tumor,PO,Cabozantinib,Neuroendocrine tumor
+Cabozantinib,Gastrointestinal stromal tumor,PO,Cabozantinib,Gastrointestinal stromal tumor
+Cabozantinib,Papillary renal cell carcinoma,PO,Cabozantinib,Papillary renal cell carcinoma
+Cabozantinib,Pancreatic NET,PO,Cabozantinib,Pancreatic NET
+Cabozantinib,Hepatocellular carcinoma,PO,Cabozantinib,Hepatocellular carcinoma
+Cabozantinib,Renal cell carcinoma,PO,Cabozantinib,Renal cell carcinoma
+Cabozantinib,Clear cell renal cell carcinoma,PO,Cabozantinib,Clear cell renal cell carcinoma
+Cabozantinib,Prostate cancer,PO,Cabozantinib,Prostate cancer
+Cabozantinib,Thyroid cancer differentiated,PO,Cabozantinib,Thyroid cancer differentiated
+Cabozantinib,Osteosarcoma,PO,Cabozantinib,Osteosarcoma
+Erlotinib,Non-small cell lung cancer,PO,Erlotinib,Non-small cell lung cancer
+Erlotinib,Hepatocellular carcinoma,PO,Erlotinib,Hepatocellular carcinoma
+Erlotinib,Pancreatic cancer,PO,Erlotinib,Pancreatic cancer
+Erlotinib,Head and neck cancer,PO,Erlotinib,Head and neck cancer
+Erlotinib,Colorectal cancer,PO,Erlotinib,Colorectal cancer
+Erlotinib,Carcinoma of unknown primary,PO,Erlotinib,Carcinoma of unknown primary
+Medroxyprogesterone acetate,Breast cancer,PO,Medroxyprogesterone acetate,Breast cancer
+Medroxyprogesterone acetate,Endometrial cancer,PO,Medroxyprogesterone acetate,Endometrial cancer
+Capecitabine,Colorectal cancer,PO,Capecitabine,Colorectal cancer
+Capecitabine,Neuroendocrine tumor,PO,Capecitabine,Neuroendocrine tumor
+Capecitabine,Gastric cancer,PO,Capecitabine,Gastric cancer
+Capecitabine,Nasopharyngeal carcinoma,PO,Capecitabine,Nasopharyngeal carcinoma
+Capecitabine,Gallbladder cancer,PO,Capecitabine,Gallbladder cancer
+Capecitabine,Pancreatic NET,PO,Capecitabine,Pancreatic NET
+Capecitabine,Esophageal adenocarcinoma,PO,Capecitabine,Esophageal adenocarcinoma
+Capecitabine,Pancreatic cancer,PO,Capecitabine,Pancreatic cancer
+Capecitabine,Biliary tract cancer,PO,Capecitabine,Biliary tract cancer
+Capecitabine,Rectal cancer,PO,Capecitabine,Rectal cancer
+Capecitabine,Breast cancer,PO,Capecitabine,Breast cancer
+Capecitabine,Esophageal cancer,PO,Capecitabine,Esophageal cancer
+Capecitabine,Esophageal squamous cell carcinoma,PO,Capecitabine,Esophageal squamous cell carcinoma
+Neratinib,Breast cancer,PO,Neratinib,Breast cancer
+Pyrotinib,Breast cancer,PO,Pyrotinib,Breast cancer
+Temozolomide,Neuroblastoma,PO,Temozolomide,Neuroblastoma
+Temozolomide,Neuroendocrine tumor,PO,Temozolomide,Neuroendocrine tumor
+Temozolomide,Ewing sarcoma,PO,Temozolomide,Ewing sarcoma
+Temozolomide,CNS lymphoma,PO,Temozolomide,CNS lymphoma
+Temozolomide,Melanoma,PO,Temozolomide,Melanoma
+Temozolomide,Anaplastic glioma,PO,Temozolomide,Anaplastic glioma
+Temozolomide,Pancreatic NET,PO,Temozolomide,Pancreatic NET
+Temozolomide,Myelodysplastic syndrome,PO,Temozolomide,Myelodysplastic syndrome
+Temozolomide,Acute myeloid leukemia,PO,Temozolomide,Acute myeloid leukemia
+Tucatinib,Breast cancer,PO,Tucatinib,Breast cancer
+Tucatinib,Colorectal cancer,PO,Tucatinib,Colorectal cancer
+Capivasertib,Breast cancer,PO,Capivasertib,Breast cancer
+Capmatinib,Non-small cell lung cancer,PO,Capmatinib,Non-small cell lung cancer
+Nintedanib,Ovarian cancer,PO,Nintedanib,Ovarian cancer
+Nintedanib,Non-small cell lung cancer,PO,Nintedanib,Non-small cell lung cancer
+Nintedanib,Non-small cell lung cancer nonsquamous,PO,Nintedanib,Non-small cell lung cancer nonsquamous
+Tegafur gimeracil oteracil,Non-small cell lung cancer,PO,Tegafur gimeracil oteracil,Non-small cell lung cancer
+Tegafur gimeracil oteracil,Biliary tract cancer,PO,Tegafur gimeracil oteracil,Biliary tract cancer
+Tegafur gimeracil oteracil,Colorectal cancer,PO,Tegafur gimeracil oteracil,Colorectal cancer
+Tegafur gimeracil oteracil,Gastric cancer,PO,Tegafur gimeracil oteracil,Gastric cancer
+Lazertinib,Non-small cell lung cancer,PO,Lazertinib,Non-small cell lung cancer
+Osimertinib,Non-small cell lung cancer,PO,Osimertinib,Non-small cell lung cancer
+Celecoxib,Head and neck cancer,PO,Celecoxib,Head and neck cancer
+Ceritinib,Non-small cell lung cancer,PO,Ceritinib,Non-small cell lung cancer
+Chidamide,Peripheral T-cell lymphoma,PO,Chidamide,Peripheral T-cell lymphoma
+Chidamide,Breast cancer,PO,Chidamide,Breast cancer
+Everolimus,Diffuse large B-cell lymphoma,PO,Everolimus,Diffuse large B-cell lymphoma
+Everolimus,Neuroendocrine tumor,PO,Everolimus,Neuroendocrine tumor
+Everolimus,Pancreatic NET,PO,Everolimus,Pancreatic NET
+Everolimus,Clear cell renal cell carcinoma,PO,Everolimus,Clear cell renal cell carcinoma
+Everolimus,Waldenstroem macroglobulinemia,PO,Everolimus,Waldenstroem macroglobulinemia
+Everolimus,Subependymal giant cell astrocytoma,PO,Everolimus,Subependymal giant cell astrocytoma
+Everolimus,Peripheral T-cell lymphoma,PO,Everolimus,Peripheral T-cell lymphoma
+Everolimus,Breast cancer,PO,Everolimus,Breast cancer
+Mitotane,Adrenocortical carcinoma,PO,Mitotane,Adrenocortical carcinoma
+Isotretinoin,Neuroblastoma,PO,Isotretinoin,Neuroblastoma
+Isotretinoin,Cutaneous squamous cell carcinoma,PO,Isotretinoin,Cutaneous squamous cell carcinoma
+Isotretinoin,Renal cell carcinoma,PO,Isotretinoin,Renal cell carcinoma
+Metronidazole,Diffuse large B-cell lymphoma,PO,Metronidazole,Diffuse large B-cell lymphoma
+Metronidazole,MALT lymphoma,PO,Metronidazole,MALT lymphoma
+Tetracycline,MALT lymphoma,PO,Tetracycline,MALT lymphoma
+Clofarabine,Myelodysplastic syndrome,PO,Clofarabine,Myelodysplastic syndrome
+Clofarabine,Acute myeloid leukemia,PO,Clofarabine,Acute myeloid leukemia
+Cobimetinib,Craniopharyngioma,PO,Cobimetinib,Craniopharyngioma
+Cobimetinib,Langerhans cell histiocytosis,PO,Cobimetinib,Langerhans cell histiocytosis
+Cobimetinib,Rosai-Dorfman-Destombes disease,PO,Cobimetinib,Rosai-Dorfman-Destombes disease
+Cobimetinib,Melanoma,PO,Cobimetinib,Melanoma
+Cobimetinib,Erdheim-Chester disease,PO,Cobimetinib,Erdheim-Chester disease
+Vemurafenib,Melanoma,PO,Vemurafenib,Melanoma
+Vemurafenib,Hairy cell leukemia,PO,Vemurafenib,Hairy cell leukemia
+Vemurafenib,Craniopharyngioma,PO,Vemurafenib,Craniopharyngioma
+Vemurafenib,Colorectal cancer,PO,Vemurafenib,Colorectal cancer
+Colchicine,Light-chain (AL) amyloidosis,PO,Colchicine,Light-chain (AL) amyloidosis
+Crizotinib,Non-small cell lung cancer,PO,Crizotinib,Non-small cell lung cancer
+Diethylstilbestrol,Breast cancer,PO,Diethylstilbestrol,Breast cancer
+Diethylstilbestrol,Prostate cancer,PO,Diethylstilbestrol,Prostate cancer
+Mycophenolate mofetil,Immune thrombocytopenia,PO,Mycophenolate mofetil,Immune thrombocytopenia
+Mycophenolate mofetil,Graft versus host disease,PO,Mycophenolate mofetil,Graft versus host disease
+Imatinib,Chronic myeloid leukemia pediatric,PO,Imatinib,Chronic myeloid leukemia pediatric
+Imatinib,T-cell acute lymphoblastic leukemia,PO,Imatinib,T-cell acute lymphoblastic leukemia
+Imatinib,B-cell acute lymphoblastic leukemia pediatric,PO,Imatinib,B-cell acute lymphoblastic leukemia pediatric
+Imatinib,Chronic myeloid leukemia,PO,Imatinib,Chronic myeloid leukemia
+Imatinib,Systemic mastocytosis,PO,Imatinib,Systemic mastocytosis
+Imatinib,CNS leukemia,PO,Imatinib,CNS leukemia
+Imatinib,B-cell acute lymphoblastic leukemia,PO,Imatinib,B-cell acute lymphoblastic leukemia
+Imatinib,Glioblastoma,PO,Imatinib,Glioblastoma
+Dabigatran,Venous thromboembolism,PO,Dabigatran,Venous thromboembolism
+Dabrafenib,Colorectal cancer,PO,Dabrafenib,Colorectal cancer
+Dabrafenib,Melanoma,PO,Dabrafenib,Melanoma
+Dabrafenib,CNS melanoma,PO,Dabrafenib,CNS melanoma
+Dabrafenib,Low-grade glioma pediatric,PO,Dabrafenib,Low-grade glioma pediatric
+Trametinib,Melanoma,PO,Trametinib,Melanoma
+Trametinib,Colorectal cancer,PO,Trametinib,Colorectal cancer
+Trametinib,Low-grade serous ovarian cancer,PO,Trametinib,Low-grade serous ovarian cancer
+Trametinib,Low-grade glioma pediatric,PO,Trametinib,Low-grade glioma pediatric
+Dacomitinib,Non-small cell lung cancer,PO,Dacomitinib,Non-small cell lung cancer
+Danicopan,Paroxysmal nocturnal hemoglobinuria,PO,Danicopan,Paroxysmal nocturnal hemoglobinuria
+Dasatinib,CNS leukemia,PO,Dasatinib,CNS leukemia
+Dasatinib,B-cell acute lymphoblastic leukemia,PO,Dasatinib,B-cell acute lymphoblastic leukemia
+Dasatinib,B-cell acute lymphoblastic leukemia pediatric,PO,Dasatinib,B-cell acute lymphoblastic leukemia pediatric
+Dasatinib,Chronic myeloid leukemia,PO,Dasatinib,Chronic myeloid leukemia
+Nilotinib,Chronic myeloid leukemia,PO,Nilotinib,Chronic myeloid leukemia
+Nilotinib,CNS leukemia,PO,Nilotinib,CNS leukemia
+Nilotinib,B-cell acute lymphoblastic leukemia,PO,Nilotinib,B-cell acute lymphoblastic leukemia
+Decitabine and cedazuridine,Myelodysplastic syndrome,PO,Decitabine and cedazuridine,Myelodysplastic syndrome
+Decitabine and cedazuridine,Chronic myelomonocytic leukemia,PO,Decitabine and cedazuridine,Chronic myelomonocytic leukemia
+Valproate,Myelodysplastic syndrome,PO,Valproate,Myelodysplastic syndrome
+Valproate,Acute myeloid leukemia,PO,Valproate,Acute myeloid leukemia
+Eltrombopag,Immune thrombocytopenia,PO,Eltrombopag,Immune thrombocytopenia
+Duvelisib,Indolent lymphoma,PO,Duvelisib,Indolent lymphoma
+Duvelisib,Chronic lymphocytic leukemia,PO,Duvelisib,Chronic lymphocytic leukemia
+Estramustine,Prostate cancer,PO,Estramustine,Prostate cancer
+Vandetanib,Non-small cell lung cancer,PO,Vandetanib,Non-small cell lung cancer
+Vandetanib,Thyroid cancer differentiated,PO,Vandetanib,Thyroid cancer differentiated
+Vandetanib,Thyroid cancer medullary,PO,Vandetanib,Thyroid cancer medullary
+Donafenib,Hepatocellular carcinoma,PO,Donafenib,Hepatocellular carcinoma
+Doxifluridine,Gastric cancer,PO,Doxifluridine,Gastric cancer
+Doxycycline,MALT lymphoma,PO,Doxycycline,MALT lymphoma
+Doxycycline,Light-chain (AL) amyloidosis,PO,Doxycycline,Light-chain (AL) amyloidosis
+Edoxaban,Venous thromboembolism,PO,Edoxaban,Venous thromboembolism
+Eflornithine,Neuroblastoma,PO,Eflornithine,Neuroblastoma
+Elacestrant,Breast cancer,PO,Elacestrant,Breast cancer
+Enasidenib,Acute myeloid leukemia,PO,Enasidenib,Acute myeloid leukemia
+Ensartinib,Non-small cell lung cancer,PO,Ensartinib,Non-small cell lung cancer
+Entrectinib,Malignant solid neoplasm,PO,Entrectinib,Malignant solid neoplasm
+Erdafitinib,Urothelial carcinoma,PO,Erdafitinib,Urothelial carcinoma
+Estradiol,Breast cancer,PO,Estradiol,Breast cancer
+Exemestane,Breast cancer,PO,Exemestane,Breast cancer
+Lenvatinib,Cholangiocarcinoma,PO,Lenvatinib,Cholangiocarcinoma
+Lenvatinib,Hepatocellular carcinoma,PO,Lenvatinib,Hepatocellular carcinoma
+Lenvatinib,Endometrial cancer,PO,Lenvatinib,Endometrial cancer
+Lenvatinib,Clear cell renal cell carcinoma,PO,Lenvatinib,Clear cell renal cell carcinoma
+Fludarabine,Follicular lymphoma,PO,Fludarabine,Follicular lymphoma
+Fludarabine,Chronic lymphocytic leukemia,PO,Fludarabine,Chronic lymphocytic leukemia
+Fludarabine,Waldenstroem macroglobulinemia,PO,Fludarabine,Waldenstroem macroglobulinemia
+Fludarabine,Marginal zone lymphoma,PO,Fludarabine,Marginal zone lymphoma
+Fedratinib,Myelofibrosis,PO,Fedratinib,Myelofibrosis
+Levamisole,Breast cancer,PO,Levamisole,Breast cancer
+Levamisole,Colon cancer,PO,Levamisole,Colon cancer
+Semustine,Colon cancer,PO,Semustine,Colon cancer
+Semustine,Colorectal cancer,PO,Semustine,Colorectal cancer
+Fluoxymesterone,Breast cancer,PO,Fluoxymesterone,Breast cancer
+Forodesine,Peripheral T-cell lymphoma,PO,Forodesine,Peripheral T-cell lymphoma
+Fostamatinib,Immune thrombocytopenia,PO,Fostamatinib,Immune thrombocytopenia
+Fruquintinib,Gastric cancer,PO,Fruquintinib,Gastric cancer
+Fruquintinib,Colorectal cancer,PO,Fruquintinib,Colorectal cancer
+Inavolisib,Breast cancer,PO,Inavolisib,Breast cancer
+Furmonertinib,Non-small cell lung cancer,PO,Furmonertinib,Non-small cell lung cancer
+Futibatinib,Cholangiocarcinoma,PO,Futibatinib,Cholangiocarcinoma
+Sunitinib,Hepatocellular carcinoma,PO,Sunitinib,Hepatocellular carcinoma
+Sunitinib,Clear cell renal cell carcinoma,PO,Sunitinib,Clear cell renal cell carcinoma
+Sunitinib,Small cell lung cancer,PO,Sunitinib,Small cell lung cancer
+Gilteritinib,Acute myeloid leukemia,PO,Gilteritinib,Acute myeloid leukemia
+Bismuth subcitrate,Diffuse large B-cell lymphoma,PO,Bismuth subcitrate,Diffuse large B-cell lymphoma
+Hydrocortisone,Prostate cancer,PO,Hydrocortisone,Prostate cancer
+Voxelotor,Sickle cell disease,PO,Voxelotor,Sickle cell disease
+Ponatinib,Chronic myeloid leukemia,PO,Ponatinib,Chronic myeloid leukemia
+Ponatinib,B-cell acute lymphoblastic leukemia,PO,Ponatinib,B-cell acute lymphoblastic leukemia
+Pravastatin,Acute myeloid leukemia,PO,Pravastatin,Acute myeloid leukemia
+Icotinib,Non-small cell lung cancer,PO,Icotinib,Non-small cell lung cancer
+Infigratinib,Cholangiocarcinoma,PO,Infigratinib,Cholangiocarcinoma
+Zidovudine,Adult T-cell leukemia-lymphoma,PO,Zidovudine,Adult T-cell leukemia-lymphoma
+Iptacopan,Paroxysmal nocturnal hemoglobinuria,PO,Iptacopan,Paroxysmal nocturnal hemoglobinuria
+Ketoconazole,Prostate cancer,PO,Ketoconazole,Prostate cancer
+Dutasteride,Prostate cancer,PO,Dutasteride,Prostate cancer
+Larotrectinib,Malignant solid neoplasm,PO,Larotrectinib,Malignant solid neoplasm
+Linsitinib,Gastrointestinal stromal tumor,PO,Linsitinib,Gastrointestinal stromal tumor
+Lorlatinib,Non-small cell lung cancer,PO,Lorlatinib,Non-small cell lung cancer
+Lusutrombopag,Thrombocytopenia in liver disease,PO,Lusutrombopag,Thrombocytopenia in liver disease
+Mavorixafor,WHIM syndrome,PO,Mavorixafor,WHIM syndrome
+Megestrol,Endometrial cancer,PO,Megestrol,Endometrial cancer
+Mobocertinib,Non-small cell lung cancer,PO,Mobocertinib,Non-small cell lung cancer
+Momelotinib,Myelofibrosis,PO,Momelotinib,Myelofibrosis
+Nirogacestat,Desmoid tumor,PO,Nirogacestat,Desmoid tumor
+Olutasidenib,Acute myeloid leukemia,PO,Olutasidenib,Acute myeloid leukemia
+Olverembatinib,Chronic myeloid leukemia,PO,Olverembatinib,Chronic myeloid leukemia
+Pazopanib,Ovarian cancer,PO,Pazopanib,Ovarian cancer
+Pazopanib,Desmoid tumor,PO,Pazopanib,Desmoid tumor
+Pacritinib,Myelofibrosis,PO,Pacritinib,Myelofibrosis
+Pemigatinib,Cholangiocarcinoma,PO,Pemigatinib,Cholangiocarcinoma
+Pexidartinib,Tenosynovial giant cell tumor,PO,Pexidartinib,Tenosynovial giant cell tumor
+Pimitespib,Gastrointestinal stromal tumor,PO,Pimitespib,Gastrointestinal stromal tumor
+Pirtobrutinib,Mantle cell lymphoma,PO,Pirtobrutinib,Mantle cell lymphoma
+Pirtobrutinib,Chronic lymphocytic leukemia,PO,Pirtobrutinib,Chronic lymphocytic leukemia
+Pralsetinib,Non-small cell lung cancer,PO,Pralsetinib,Non-small cell lung cancer
+Pralsetinib,Thyroid cancer,PO,Pralsetinib,Thyroid cancer
+Methoxsalen,Cutaneous T-cell lymphoma,PO,Methoxsalen,Cutaneous T-cell lymphoma
+Selumetinib,Thyroid cancer differentiated,PO,Selumetinib,Thyroid cancer differentiated
+Selumetinib,Uveal melanoma,PO,Selumetinib,Uveal melanoma
+Radotinib,Chronic myeloid leukemia,PO,Radotinib,Chronic myeloid leukemia
+Regorafenib,Colorectal cancer,PO,Regorafenib,Colorectal cancer
+Relugolix,Prostate cancer,PO,Relugolix,Prostate cancer
+Repotrectinib,Non-small cell lung cancer,PO,Repotrectinib,Non-small cell lung cancer
+Ripretinib,Gastrointestinal stromal tumor,PO,Ripretinib,Gastrointestinal stromal tumor
+Rivaroxaban,Venous thromboembolism,PO,Rivaroxaban,Venous thromboembolism
+Rucaparib,Ovarian cancer,PO,Rucaparib,Ovarian cancer
+Rucaparib,Prostate cancer,PO,Rucaparib,Prostate cancer
+Ruxolitinib,Essential thrombocythemia,PO,Ruxolitinib,Essential thrombocythemia
+Selinexor,Multiple myeloma,PO,Selinexor,Multiple myeloma
+Selinexor,Transformed lymphoma,PO,Selinexor,Transformed lymphoma
+Selinexor,Diffuse large B-cell lymphoma,PO,Selinexor,Diffuse large B-cell lymphoma
+Selpercatinib,Non-small cell lung cancer,PO,Selpercatinib,Non-small cell lung cancer
+Selpercatinib,Thyroid cancer,PO,Selpercatinib,Thyroid cancer
+Sitagliptin,Graft versus host disease,PO,Sitagliptin,Graft versus host disease
+Tacrolimus,Graft versus host disease,PO,Tacrolimus,Graft versus host disease
+Sonidegib,Cutaneous basal cell carcinoma,PO,Sonidegib,Cutaneous basal cell carcinoma
+Sotorasib,Non-small cell lung cancer,PO,Sotorasib,Non-small cell lung cancer
+Sotorasib,Pancreatic cancer,PO,Sotorasib,Pancreatic cancer
+Sotorasib,Colorectal cancer,PO,Sotorasib,Colorectal cancer
+Tazemetostat,Follicular lymphoma,PO,Tazemetostat,Follicular lymphoma
+Tazemetostat,Epithelioid sarcoma,PO,Tazemetostat,Epithelioid sarcoma
+Leucovorin,Colon cancer,PO,Leucovorin,Colon cancer
+Tegafur and uracil,Non-small cell lung cancer,PO,Tegafur and uracil,Non-small cell lung cancer
+Tegafur and uracil,Colon cancer,PO,Tegafur and uracil,Colon cancer
+Tegafur and uracil,Gastric cancer,PO,Tegafur and uracil,Gastric cancer
+Tepotinib,Non-small cell lung cancer,PO,Tepotinib,Non-small cell lung cancer
+Tivozanib,Clear cell renal cell carcinoma,PO,Tivozanib,Clear cell renal cell carcinoma
+Toremifene,Breast cancer,PO,Toremifene,Breast cancer
+Tovorafenib,Low-grade glioma pediatric,PO,Tovorafenib,Low-grade glioma pediatric
+Trifluridine and tipiracil,Colorectal cancer,PO,Trifluridine and tipiracil,Colorectal cancer
+Umbralisib,Indolent lymphoma,PO,Umbralisib,Indolent lymphoma
+Quinine,Multiple myeloma,PO,Quinine,Multiple myeloma
+Valemetostat,Adult T-cell leukemia-lymphoma,PO,Valemetostat,Adult T-cell leukemia-lymphoma
+Vimseltinib,Tenosynovial giant cell tumor,PO,Vimseltinib,Tenosynovial giant cell tumor
+Vinorelbine,Breast cancer,PO,Vinorelbine,Breast cancer
+Vismodegib,Cutaneous basal cell carcinoma,PO,Vismodegib,Cutaneous basal cell carcinoma
+Vismodegib,Malignant solid neoplasm,PO,Vismodegib,Malignant solid neoplasm
+Vorasidenib,Low-grade glioma,PO,Vorasidenib,Low-grade glioma
+Zanubrutinib,Follicular lymphoma,PO,Zanubrutinib,Follicular lymphoma
+Zanubrutinib,Chronic lymphocytic leukemia,PO,Zanubrutinib,Chronic lymphocytic leukemia
+Zanubrutinib,Waldenstroem macroglobulinemia,PO,Zanubrutinib,Waldenstroem macroglobulinemia
+Zanubrutinib,Marginal zone lymphoma,PO,Zanubrutinib,Marginal zone lymphoma
+Zanubrutinib,Mantle cell lymphoma,PO,Zanubrutinib,Mantle cell lymphoma
+Flumatinib,Chronic myeloid leukemia,PO,Flumatinib,Chronic myeloid leukemia
+Gumarontinib,Non-small cell lung cancer,PO,Gumarontinib,Non-small cell lung cancer
+Revumenib,Acute leukemia,PO,Revumenib,Acute leukemia
+Rezivertinib,Non-small cell lung cancer,PO,Rezivertinib,Non-small cell lung cancer
+Tirabrutinib,Waldenstroem macroglobulinemia,PO,Tirabrutinib,Waldenstroem macroglobulinemia
+Tirabrutinib,CNS lymphoma,PO,Tirabrutinib,CNS lymphoma
+Tunlametinib,Melanoma,PO,Tunlametinib,Melanoma
+Dordaviprone,,PO,Dordaviprone,
+Mitapivat,Pyruvate kinase deficiency,PO,Mitapivat,Pyruvate kinase deficiency
+Sunvozertinib,Non-small cell lung cancer,PO,Sunvozertinib,Non-small cell lung cancer
+Taletrectinib,Non-small cell lung cancer,PO,Taletrectinib,Non-small cell lung cancer
+Zongertinib,Non-small cell lung cancer,PO,Zongertinib,Non-small cell lung cancer

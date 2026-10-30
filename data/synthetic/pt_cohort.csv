@@ -1,0 +1,4 @@
+person_id,Diagnoses
+SYN_FOLFOX,['Colorectal cancer']
+SYN_CAPE,['Colorectal cancer']
+SYN_NODRUGS,['Pancreatic cancer']

@@ -1,0 +1,477 @@
+HemOnc_component_name,Diseases,ROA
+Cyclophosphamide,"['B-cell acute lymphoblastic leukemia pediatric', 'Rhabdomyosarcoma pediatric', 'Renal cell carcinoma', 'Post-transplant lymphoproliferative disorder', 'Acute myeloid leukemia', 'Testicular cancer', 'Breast cancer', 'Non-small cell lung cancer', 'HIV-associated lymphoma', 'B-cell acute lymphoblastic leukemia', 'Thymoma', 'Graft versus host disease', 'Ovarian cancer', 'Pheochromocytoma', 'High-grade B-cell lymphoma', 'Acute myeloid leukemia pediatric', 'Medulloblastoma', 'Classical Hodgkin lymphoma pediatric', 'Chronic lymphocytic leukemia', 'Ewing sarcoma', 'Chronic myeloid leukemia', 'Anaplastic large cell lymphoma', 'Mantle cell lymphoma', 'Primary mediastinal B-cell lymphoma', 'Mediastinal gray-zone lymphoma', 'Diffuse large B-cell lymphoma', 'Light-chain (AL) amyloidosis', 'Follicular lymphoma', 'Multiple myeloma', 'Prostate cancer', 'T-cell acute lymphoblastic leukemia', 'Waldenstroem macroglobulinemia', 'Small cell lung cancer', 'Adult T-cell leukemia-lymphoma', 'Indolent lymphoma', 'Urothelial carcinoma', 'Peripheral T-cell lymphoma', 'Non-Hodgkin lymphoma pediatric', 'Classical Hodgkin lymphoma', 'Glioblastoma', 'CNS leukemia', 'Neuroblastoma', 'Anaplastic glioma', 'Osteosarcoma', 'CNS lymphoma', 'Non-small cell lung cancer nonsquamous', 'Myelodysplastic syndrome', 'Transformed lymphoma', 'Hodgkin lymphoma nodular lymphocyte-predominant', 'Burkitt lymphoma']",IV
+Fludarabine,"['B-cell acute lymphoblastic leukemia pediatric', 'Waldenstroem macroglobulinemia', 'Renal cell carcinoma', 'Acute myeloid leukemia', 'B-cell acute lymphoblastic leukemia', 'Indolent lymphoma', 'Peripheral T-cell lymphoma', 'Classical Hodgkin lymphoma', 'High-grade B-cell lymphoma', 'Acute myeloid leukemia pediatric', 'Chronic lymphocytic leukemia', 'MALT lymphoma', 'Acute promyelocytic leukemia', 'Primary mediastinal B-cell lymphoma', 'Mantle cell lymphoma', 'Myelodysplastic syndrome', 'Transformed lymphoma', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma']",IV
+Ibritumomab tiuxetan,"['Indolent lymphoma', 'Marginal zone lymphoma', 'Mantle cell lymphoma', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma']",IV
+Rituximab,"['Post-transplant lymphoproliferative disorder', 'HIV-associated lymphoma', 'B-cell acute lymphoblastic leukemia', 'Immune thrombocytopenia', 'Graft versus host disease', 'Warm autoimmune hemolytic anemia', 'Hemophilia A', 'Cold agglutinin disease', 'Marginal zone lymphoma', 'High-grade B-cell lymphoma', 'Chronic lymphocytic leukemia', 'MALT lymphoma', 'Primary mediastinal B-cell lymphoma', 'Mantle cell lymphoma', 'Anaplastic large cell lymphoma', 'Mediastinal gray-zone lymphoma', 'Hairy cell leukemia', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma', 'Waldenstroem macroglobulinemia', 'Castleman disease', 'Indolent lymphoma', 'Peripheral T-cell lymphoma', 'Non-Hodgkin lymphoma pediatric', 'Classical Hodgkin lymphoma', 'Antiphospholipid antibody syndrome', 'Acquired thrombotic thrombocytopenic purpura', 'CNS lymphoma', 'Acquired hemophilia A', 'Transformed lymphoma', 'Hodgkin lymphoma nodular lymphocyte-predominant', 'Burkitt lymphoma']",IV
+Cytarabine,"['B-cell acute lymphoblastic leukemia pediatric', 'Acute myeloid leukemia', 'HIV-associated lymphoma', 'B-cell acute lymphoblastic leukemia', 'Indolent lymphoma', 'Follicular lymphoma', 'Peripheral T-cell lymphoma', 'Transformed lymphoma', 'Classical Hodgkin lymphoma', 'CNS leukemia', 'Acute myeloid leukemia pediatric', 'Classical Hodgkin lymphoma pediatric', 'Chronic lymphocytic leukemia', 'Multiple myeloma', 'Acute promyelocytic leukemia', 'CNS lymphoma', 'Chronic myeloid leukemia', 'Anaplastic large cell lymphoma', 'Mantle cell lymphoma', 'Primary mediastinal B-cell lymphoma', 'Myelodysplastic syndrome', 'Langerhans cell histiocytosis', 'Diffuse large B-cell lymphoma', 'Hypereosinophilic syndrome', 'T-cell acute lymphoblastic leukemia', 'Burkitt lymphoma']",IV
+Daunorubicin,"['B-cell acute lymphoblastic leukemia pediatric', 'Acute myeloid leukemia', 'CNS leukemia', 'T-cell acute lymphoblastic leukemia pediatric', 'Acute myeloid leukemia pediatric', 'Acute promyelocytic leukemia', 'B-cell acute lymphoblastic leukemia', 'T-cell acute lymphoblastic leukemia']",IV
+Idarubicin,"['B-cell acute lymphoblastic leukemia', 'Acute myeloid leukemia', 'CNS leukemia', 'Acute myeloid leukemia pediatric', 'Acute promyelocytic leukemia']",IV
+Gemtuzumab ozogamicin,"['Acute myeloid leukemia', 'Acute myeloid leukemia pediatric', 'Acute promyelocytic leukemia']",IV
+Mitoxantrone,"['B-cell acute lymphoblastic leukemia pediatric', 'Acute myeloid leukemia', 'T-cell acute lymphoblastic leukemia pediatric', 'Breast cancer', 'B-cell acute lymphoblastic leukemia', 'Indolent lymphoma', 'Classical Hodgkin lymphoma', 'CNS leukemia', 'Acute myeloid leukemia pediatric', 'Chronic lymphocytic leukemia', 'MALT lymphoma', 'Acute promyelocytic leukemia', 'Primary mediastinal B-cell lymphoma', 'Mantle cell lymphoma', 'Diffuse large B-cell lymphoma', 'Prostate cancer', 'Follicular lymphoma']",IV
+Brentuximab vedotin,"['Classical Hodgkin lymphoma', 'Classical Hodgkin lymphoma pediatric', 'Anaplastic large cell lymphoma', 'Mediastinal gray-zone lymphoma', 'Cutaneous T-cell lymphoma', 'Peripheral T-cell lymphoma', 'Diffuse large B-cell lymphoma']",IV
+Dacarbazine,"['Classical Hodgkin lymphoma', 'Pheochromocytoma', 'Soft tissue sarcoma', 'Classical Hodgkin lymphoma pediatric', 'Neuroblastoma', 'Liposarcoma', 'Hodgkin lymphoma nodular lymphocyte-predominant', 'Melanoma', 'Uveal melanoma', 'Leiomyosarcoma']",IV
+Doxorubicin,"['B-cell acute lymphoblastic leukemia pediatric', 'Post-transplant lymphoproliferative disorder', 'Acute myeloid leukemia', 'T-cell acute lymphoblastic leukemia pediatric', 'Breast cancer', 'Bladder cancer', 'Osteosarcoma pediatric', 'Non-small cell lung cancer', 'HIV-associated lymphoma', 'B-cell acute lymphoblastic leukemia', 'Thymoma', 'Thyroid cancer', 'Hepatocellular carcinoma', 'Sarcomatoid renal cell carcinoma', 'Ovarian cancer', 'High-grade B-cell lymphoma', 'Acute myeloid leukemia pediatric', 'Classical Hodgkin lymphoma pediatric', 'Chronic lymphocytic leukemia', 'Ewing sarcoma', 'Adrenocortical carcinoma', 'Anaplastic large cell lymphoma', 'Mantle cell lymphoma', 'Primary mediastinal B-cell lymphoma', 'Prostate cancer', 'Diffuse large B-cell lymphoma', 'Multiple myeloma', 'Follicular lymphoma', 'Cutaneous basal cell carcinoma', 'Leiomyosarcoma', 'Pancreatic NET', 'Waldenstroem macroglobulinemia', 'Pancreatic cancer', 'Gastric cancer', 'Soft tissue sarcoma', 'Neuroendocrine tumor', 'Small cell lung cancer', 'Hepatoblastoma', 'Adult T-cell leukemia-lymphoma', 'Indolent lymphoma', 'Endometrial cancer', 'Urothelial carcinoma', 'Peripheral T-cell lymphoma', 'Non-Hodgkin lymphoma pediatric', 'Classical Hodgkin lymphoma', 'CNS leukemia', 'Neuroblastoma', 'Anaplastic large cell lymphoma pediatric', 'Osteosarcoma', 'Malignant pleural mesothelioma', 'Kaposi sarcoma', 'CNS lymphoma', 'Non-small cell lung cancer nonsquamous', 'Cutaneous squamous cell carcinoma', 'Mediastinal gray-zone lymphoma', 'Transformed lymphoma', 'Hodgkin lymphoma nodular lymphocyte-predominant', 'Burkitt lymphoma']",IV
+Vinblastine,"['Classical Hodgkin lymphoma', 'Renal cell carcinoma', 'Bladder cancer', 'Breast cancer', 'Desmoid tumor', 'Classical Hodgkin lymphoma pediatric', 'Non-small cell lung cancer', 'HIV-associated lymphoma', 'Prostate cancer', 'Kaposi sarcoma', 'Head and neck cancer', 'Urothelial carcinoma', 'Melanoma', 'Langerhans cell histiocytosis', 'Diffuse large B-cell lymphoma', 'Hodgkin lymphoma nodular lymphocyte-predominant', 'Testicular cancer']",IV
+Alemtuzumab,"['T-cell prolymphocytic leukemia', 'Chronic lymphocytic leukemia', 'Adult T-cell leukemia-lymphoma', 'Autoimmune cytopenia', 'Myelodysplastic syndrome', 'Cutaneous T-cell lymphoma', 'Peripheral T-cell lymphoma', 'Hypereosinophilic syndrome']",IV
+Vincristine,"['B-cell acute lymphoblastic leukemia pediatric', 'Rhabdomyosarcoma pediatric', 'Post-transplant lymphoproliferative disorder', 'Acute myeloid leukemia', 'T-cell acute lymphoblastic leukemia pediatric', 'Breast cancer', 'HIV-associated lymphoma', 'B-cell acute lymphoblastic leukemia', 'Extranodal NK- and T-cell lymphoma nasal type', 'Thymoma', 'Burkitt lymphoma', 'Low-grade glioma', 'Pheochromocytoma', 'Acute myeloid leukemia pediatric', 'Medulloblastoma', 'Classical Hodgkin lymphoma pediatric', 'Chronic lymphocytic leukemia', 'Ewing sarcoma', 'Rhabdomyosarcoma', 'Low-grade glioma pediatric', 'Chronic myeloid leukemia', 'Anaplastic large cell lymphoma', 'Mantle cell lymphoma', 'Primary mediastinal B-cell lymphoma', 'Penile cancer', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma', 'Multiple myeloma', 'T-cell acute lymphoblastic leukemia', 'Waldenstroem macroglobulinemia', 'Small cell lung cancer', 'Hepatoblastoma', 'High-grade glioma pediatric', 'Adult T-cell leukemia-lymphoma', 'Indolent lymphoma', 'Head and neck cancer', 'Peripheral T-cell lymphoma', 'Non-Hodgkin lymphoma pediatric', 'Classical Hodgkin lymphoma', 'Glioblastoma', 'CNS leukemia', 'Neuroblastoma', 'Melanoma', 'Anaplastic glioma', 'Anaplastic large cell lymphoma pediatric', 'Osteosarcoma', 'Kaposi sarcoma', 'Retinoblastoma', 'CNS lymphoma', 'Acquired thrombotic thrombocytopenic purpura', 'Colon cancer', 'Mediastinal gray-zone lymphoma', 'Transformed lymphoma', 'Wilms tumor', 'Hodgkin lymphoma nodular lymphocyte-predominant', 'Testicular cancer']",IV
+Fluorouracil,"['Esophageal adenocarcinoma', 'Pancreatic NET', 'Cervical cancer', 'Esophageal squamous cell carcinoma', 'Pancreatic cancer', 'Gastric cancer', 'Breast cancer', 'Nasopharyngeal carcinoma', 'Neuroendocrine tumor', 'Non-small cell lung cancer', 'Colorectal cancer', 'Hepatoblastoma', 'Head and neck cancer', 'Hepatocellular carcinoma', 'Ovarian cancer', 'Biliary tract cancer', 'Rectal cancer', 'Anal cancer', 'Penile cancer', 'Colon cancer', 'Diffuse large B-cell lymphoma', 'Esophageal cancer', 'Prostate cancer']",IV
+Methotrexate,"['B-cell acute lymphoblastic leukemia pediatric', 'Bladder cancer', 'T-cell acute lymphoblastic leukemia pediatric', 'Breast cancer', 'Gastric cancer', 'Testicular cancer', 'Osteosarcoma pediatric', 'Desmoid tumor', 'Non-small cell lung cancer', 'HIV-associated lymphoma', 'Colorectal cancer', 'B-cell acute lymphoblastic leukemia', 'Small cell lung cancer', 'Extranodal NK- and T-cell lymphoma nasal type', 'Head and neck cancer', 'NK- and T-cell lymphoma', 'Urothelial carcinoma', 'Graft versus host disease', 'Peripheral T-cell lymphoma', 'Non-Hodgkin lymphoma pediatric', 'Classical Hodgkin lymphoma', 'Ovarian cancer', 'CNS leukemia', 'Medulloblastoma', 'Classical Hodgkin lymphoma pediatric', 'Acute promyelocytic leukemia', 'Osteosarcoma', 'CNS lymphoma', 'Mantle cell lymphoma', 'Penile cancer', 'Gestational trophoblastic neoplasia', 'Langerhans cell histiocytosis', 'Diffuse large B-cell lymphoma', 'Prostate cancer', 'T-cell acute lymphoblastic leukemia', 'Burkitt lymphoma']",IV
+Pegaspargase,"['B-cell acute lymphoblastic leukemia', 'B-cell acute lymphoblastic leukemia pediatric', 'NK- and T-cell lymphoma', 'T-cell acute lymphoblastic leukemia pediatric', 'T-cell acute lymphoblastic leukemia']",IV
+Abarelix,['Prostate cancer'],IV
+Bevacizumab,"['Cervical cancer', 'Renal cell carcinoma', 'Pancreatic NET', 'Breast cancer', 'Gastric cancer', 'Malignant peritoneal mesothelioma', 'Non-small cell lung cancer', 'Colorectal cancer', 'Small cell lung cancer', 'Clear cell renal cell carcinoma', 'Endometrial cancer', 'Angiosarcoma', 'Urothelial carcinoma', 'Carcinoma of unknown primary', 'Ovarian cancer', 'Glioblastoma', 'Biliary tract cancer', 'Anaplastic glioma', 'Malignant pleural mesothelioma', 'Kaposi sarcoma', 'Non-small cell lung cancer nonsquamous', 'Hepatocellular carcinoma', 'Colon cancer', 'Melanoma', 'Follicular lymphoma', 'Testicular cancer']",IV
+Carboplatin,"['Cervical cancer', 'Esophageal squamous cell carcinoma', 'Pancreatic cancer', 'Breast cancer', 'Gastric cancer', 'Non-small cell lung cancer', 'Small cell lung cancer', 'Adult T-cell leukemia-lymphoma', 'Head and neck cancer', 'Thymoma', 'Endometrial cancer', 'Urothelial carcinoma', 'Carcinoma of unknown primary', 'Low-grade glioma', 'Ovarian cancer', 'Upper tract urothelial carcinoma', 'Glioblastoma', 'Classical Hodgkin lymphoma', 'CNS leukemia', 'Anaplastic glioma', 'Neuroblastoma', 'Medulloblastoma', 'Prostate cancer', 'Malignant pleural mesothelioma', 'Low-grade glioma pediatric', 'Retinoblastoma', 'Non-small cell lung cancer nonsquamous', 'Anal cancer', 'Non-small cell lung cancer squamous', 'Mantle cell lymphoma', 'Melanoma', 'Diffuse large B-cell lymphoma', 'Esophageal cancer', 'Nasopharyngeal carcinoma', 'Testicular cancer']",IV
+Paclitaxel nanoparticle albumin-bound,"['Cholangiocarcinoma', 'Ovarian cancer', 'Biliary tract cancer', 'Pancreatic cancer', 'Breast cancer', 'Gastric cancer', 'Non-small cell lung cancer', 'Non-small cell lung cancer nonsquamous', 'Non-small cell lung cancer squamous', 'Urothelial carcinoma', 'Melanoma', 'Nasopharyngeal carcinoma']",IV
+Carmustine,"['Classical Hodgkin lymphoma', 'Glioblastoma', 'Breast cancer', 'Anaplastic glioma', 'HIV-associated lymphoma', 'CNS lymphoma', 'Indolent lymphoma', 'Mantle cell lymphoma', 'Melanoma', 'Peripheral T-cell lymphoma', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma', 'Multiple myeloma']",IV
+Atezolizumab,"['Cervical cancer', 'Renal cell carcinoma', 'Breast cancer', 'Malignant peritoneal mesothelioma', 'Endometrial cancer', 'Non-small cell lung cancer', 'Small cell lung cancer', 'Urothelial carcinoma', 'Non-small cell lung cancer nonsquamous', 'Non-small cell lung cancer squamous', 'Hepatocellular carcinoma', 'Alveolar soft part sarcoma']",IV
+Paclitaxel,"['Cutaneous basal cell carcinoma', 'Esophageal adenocarcinoma', 'Cervical cancer', 'Esophageal squamous cell carcinoma', 'Bladder cancer', 'Nasopharyngeal carcinoma', 'Gastric cancer', 'Breast cancer', 'Non-small cell lung cancer', 'Small cell lung cancer', 'Thymoma', 'Head and neck cancer', 'Urothelial carcinoma', 'Endometrial cancer', 'Angiosarcoma', 'Carcinoma of unknown primary', 'Low-grade serous ovarian cancer', 'Ovarian cancer', 'Vulvar cancer', 'Kaposi sarcoma', 'Non-small cell lung cancer nonsquamous', 'Anal cancer', 'Non-small cell lung cancer squamous', 'Penile cancer', 'Melanoma', 'Diffuse large B-cell lymphoma', 'Esophageal cancer', 'Prostate cancer', 'Testicular cancer']",IV
+Bleomycin,"['Cutaneous basal cell carcinoma', 'Post-transplant lymphoproliferative disorder', 'Small cell lung cancer', 'HIV-associated lymphoma', 'Head and neck cancer', 'Carcinoma of unknown primary', 'Classical Hodgkin lymphoma', 'Classical Hodgkin lymphoma pediatric', 'Osteosarcoma', 'Kaposi sarcoma', 'Primary mediastinal B-cell lymphoma', 'Cutaneous squamous cell carcinoma', 'Penile cancer', 'Diffuse large B-cell lymphoma', 'Hodgkin lymphoma nodular lymphocyte-predominant', 'Follicular lymphoma', 'Testicular cancer']",IV
+Fulvestrant,['Breast cancer'],IV
+Prednisone,"['B-cell acute lymphoblastic leukemia pediatric', 'Non-Hodgkin lymphoma pediatric', 'Classical Hodgkin lymphoma', 'Multiple myeloma', 'HIV-associated lymphoma', 'B-cell acute lymphoblastic leukemia', 'Indolent lymphoma', 'Diffuse large B-cell lymphoma', 'Burkitt lymphoma']",IV
+Methylprednisolone,"['B-cell acute lymphoblastic leukemia pediatric', 'Classical Hodgkin lymphoma', 'Post-transplant lymphoproliferative disorder', 'T-cell acute lymphoblastic leukemia pediatric', 'Chronic lymphocytic leukemia', 'Acquired thrombotic thrombocytopenic purpura', 'CNS lymphoma', 'Aplastic anemia', 'Langerhans cell histiocytosis', 'Diffuse large B-cell lymphoma', 'Multiple myeloma']",IV
+Etoposide,"['B-cell acute lymphoblastic leukemia pediatric', 'Acute myeloid leukemia', 'Esophageal squamous cell carcinoma', 'T-cell acute lymphoblastic leukemia pediatric', 'Non-small cell lung cancer', 'HIV-associated lymphoma', 'Neuroendocrine carcinoma', 'B-cell acute lymphoblastic leukemia', 'Extranodal NK- and T-cell lymphoma nasal type', 'Thymoma', 'Burkitt lymphoma', 'Acute myeloid leukemia pediatric', 'Medulloblastoma', 'Classical Hodgkin lymphoma pediatric', 'Ewing sarcoma', 'Rhabdomyosarcoma', 'Adrenocortical carcinoma', 'Low-grade glioma pediatric', 'Anaplastic large cell lymphoma', 'Mantle cell lymphoma', 'Primary mediastinal B-cell lymphoma', 'Hemophagocytic lymphohistiocytosis', 'Langerhans cell histiocytosis', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma', 'Multiple myeloma', 'T-cell acute lymphoblastic leukemia', 'Soft tissue sarcoma', 'Small cell lung cancer', 'Adult T-cell leukemia-lymphoma', 'Indolent lymphoma', 'NK- and T-cell lymphoma', 'Peripheral T-cell lymphoma', 'Carcinoma of unknown primary', 'Classical Hodgkin lymphoma', 'Biliary tract cancer', 'CNS leukemia', 'Neuroblastoma', 'Acute promyelocytic leukemia', 'Osteosarcoma', 'Retinoblastoma', 'CNS lymphoma', 'Non-small cell lung cancer nonsquamous', 'Mediastinal gray-zone lymphoma', 'Transformed lymphoma', 'Esophageal cancer', 'Testicular cancer']",IV
+Docetaxel,"['Esophageal adenocarcinoma', 'Cervical cancer', 'Esophageal squamous cell carcinoma', 'Pancreatic cancer', 'Breast cancer', 'Gastric cancer', 'Soft tissue sarcoma', 'Non-small cell lung cancer', 'Small cell lung cancer', 'Head and neck cancer', 'Urothelial carcinoma', 'Carcinoma of unknown primary', 'Ovarian cancer', 'Ewing sarcoma', 'Leiomyosarcoma', 'Osteosarcoma', 'Prostate cancer', 'Non-small cell lung cancer nonsquamous', 'Anal cancer', 'Non-small cell lung cancer squamous', 'Penile cancer', 'Melanoma', 'Esophageal cancer', 'Nasopharyngeal carcinoma']",IV
+Trastuzumab,"['Gastric cancer', 'Breast cancer', 'Endometrial cancer', 'Colorectal cancer']",IV
+Pertuzumab,"['Breast cancer', 'Gastric cancer']",IV
+Obinutuzumab,"['Chronic lymphocytic leukemia', 'Indolent lymphoma', 'Mantle cell lymphoma', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma']",IV
+Cisplatin,"['Esophageal adenocarcinoma', 'Cervical cancer', 'Esophageal squamous cell carcinoma', 'Bladder cancer', 'Testicular cancer', 'Breast cancer', 'Osteosarcoma pediatric', 'Non-small cell lung cancer', 'Gallbladder cancer', 'Extranodal NK- and T-cell lymphoma nasal type', 'Thymoma', 'Ovarian cancer', 'Medulloblastoma', 'Classical Hodgkin lymphoma pediatric', 'Adrenocortical carcinoma', 'Low-grade glioma pediatric', 'Anal cancer', 'Anaplastic large cell lymphoma', 'Primary mediastinal B-cell lymphoma', 'Penile cancer', 'Mantle cell lymphoma', 'Nasopharyngeal carcinoma', 'Diffuse large B-cell lymphoma', 'Multiple myeloma', 'Cutaneous basal cell carcinoma', 'Pancreatic cancer', 'Gastric cancer', 'Soft tissue sarcoma', 'Small cell lung cancer', 'Hepatoblastoma', 'Head and neck cancer', 'NK- and T-cell lymphoma', 'Urothelial carcinoma', 'Endometrial cancer', 'Peripheral T-cell lymphoma', 'Carcinoma of unknown primary', 'Upper tract urothelial carcinoma', 'Classical Hodgkin lymphoma', 'Biliary tract cancer', 'Neuroblastoma', 'Osteosarcoma', 'Malignant pleural mesothelioma', 'Non-small cell lung cancer nonsquamous', 'Non-small cell lung cancer squamous', 'Cutaneous squamous cell carcinoma', 'Melanoma', 'Transformed lymphoma', 'Esophageal cancer', 'Neuroendocrine carcinoma']",IV
+Vindesine,"['Acute myeloid leukemia', 'Post-transplant lymphoproliferative disorder', 'CNS leukemia', 'Neuroblastoma', 'Non-small cell lung cancer', 'Small cell lung cancer', 'Adult T-cell leukemia-lymphoma', 'CNS lymphoma', 'Melanoma', 'Diffuse large B-cell lymphoma']",IV
+Cetuximab,"['Esophageal adenocarcinoma', 'Esophageal squamous cell carcinoma', 'Gastric cancer', 'Non-small cell lung cancer', 'Colorectal cancer', 'Head and neck cancer', 'Cutaneous squamous cell carcinoma', 'Esophageal cancer']",IV
+Azacitidine,"['Chronic myelomonocytic leukemia', 'Acute myeloid leukemia', 'Juvenile myelomonocytic leukemia', 'Myelodysplastic syndrome']",IV
+Melphalan,"['Classical Hodgkin lymphoma', 'Breast cancer', 'Neuroblastoma', 'Ewing sarcoma', 'HIV-associated lymphoma', 'Acute promyelocytic leukemia', 'Light-chain (AL) amyloidosis', 'CNS lymphoma', 'Indolent lymphoma', 'Mantle cell lymphoma', 'Peripheral T-cell lymphoma', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma', 'Multiple myeloma']",IV
+Gemcitabine,"['Cervical cancer', 'Renal cell carcinoma', 'Bladder cancer', 'Breast cancer', 'Non-small cell lung cancer', 'Gallbladder cancer', 'Thymoma', 'Clear cell renal cell carcinoma', 'Hepatocellular carcinoma', 'Ovarian cancer', 'Ewing sarcoma', 'Anaplastic large cell lymphoma', 'Primary mediastinal B-cell lymphoma', 'Mantle cell lymphoma', 'Leiomyosarcoma', 'Diffuse large B-cell lymphoma', 'Nasopharyngeal carcinoma', 'Cutaneous T-cell lymphoma', 'Pancreatic cancer', 'Soft tissue sarcoma', 'Small cell lung cancer', 'NK- and T-cell lymphoma', 'Urothelial carcinoma', 'Peripheral T-cell lymphoma', 'Carcinoma of unknown primary', 'Cholangiocarcinoma', 'Classical Hodgkin lymphoma', 'Upper tract urothelial carcinoma', 'Biliary tract cancer', 'Osteosarcoma', 'Malignant pleural mesothelioma', 'Non-small cell lung cancer nonsquamous', 'Non-small cell lung cancer squamous', 'Sarcomatoid renal cell carcinoma', 'Transformed lymphoma', 'Esophageal cancer', 'Testicular cancer']",IV
+Afamitresgene autoleucel,['Synovial sarcoma'],IV
+Aminopterin,['B-cell acute lymphoblastic leukemia pediatric'],IV
+Amivantamab,['Non-small cell lung cancer'],IV
+Amrubicin,"['Non-small cell lung cancer', 'Small cell lung cancer']",IV
+Amsacrine,"['Acute myeloid leukemia pediatric', 'Acute myeloid leukemia']",IV
+Anakinra,['Castleman disease'],IV
+Goserelin,"['Breast cancer', 'Prostate cancer']",IV
+Camrelizumab,"['Classical Hodgkin lymphoma', 'Esophageal squamous cell carcinoma', 'Breast cancer', 'Rectal cancer', 'Non-small cell lung cancer nonsquamous', 'Non-small cell lung cancer squamous', 'Hepatocellular carcinoma', 'Nasopharyngeal carcinoma']",IV
+Arsenic trioxide,['Acute promyelocytic leukemia'],IV
+Antithymocyte globulin horse ATG,"['Aplastic anemia', 'Myelodysplastic syndrome']",IV
+Antithymocyte globulin rabbit ATG,"['Aplastic anemia', 'Myelodysplastic syndrome', 'Chronic lymphocytic leukemia', 'Graft versus host disease']",IV
+Asparaginase,"['B-cell acute lymphoblastic leukemia pediatric', 'B-cell acute lymphoblastic leukemia', 'Extranodal NK- and T-cell lymphoma nasal type', 'NK- and T-cell lymphoma', 'CNS leukemia', 'T-cell acute lymphoblastic leukemia pediatric', 'T-cell acute lymphoblastic leukemia']",IV
+Dexamethasone,"['Waldenstroem macroglobulinemia', 'B-cell acute lymphoblastic leukemia pediatric', 'Classical Hodgkin lymphoma', 'T-cell acute lymphoblastic leukemia pediatric', 'Classical Hodgkin lymphoma pediatric', 'B-cell acute lymphoblastic leukemia', 'Light-chain (AL) amyloidosis', 'Indolent lymphoma', 'Extranodal NK- and T-cell lymphoma nasal type', 'Burkitt lymphoma', 'NK- and T-cell lymphoma', 'Immune thrombocytopenia', 'Mantle cell lymphoma', 'Diffuse large B-cell lymphoma', 'T-cell acute lymphoblastic leukemia', 'Multiple myeloma']",IV
+Avelumab,"['Urothelial carcinoma', 'Clear cell renal cell carcinoma', 'Merkel cell carcinoma']",IV
+Axatilimab,['Graft versus host disease'],IV
+Axicabtagene ciloleucel,"['High-grade B-cell lymphoma', 'Indolent lymphoma', 'Primary mediastinal B-cell lymphoma', 'Transformed lymphoma', 'Diffuse large B-cell lymphoma']",IV
+Pembrolizumab,"['Cervical cancer', 'Esophageal squamous cell carcinoma', 'Bladder cancer', 'Breast cancer', 'Non-small cell lung cancer', 'Clear cell renal cell carcinoma', 'Hepatocellular carcinoma', 'Merkel cell carcinoma', 'Small bowel adenocarcinoma', 'Anal cancer', 'Primary mediastinal B-cell lymphoma', 'Multiple myeloma', 'Non-clear cell renal cell carcinoma', 'Gastric cancer', 'Small cell lung cancer', 'Colorectal cancer', 'Head and neck cancer', 'Malignant solid neoplasm', 'NK- and T-cell lymphoma', 'Endometrial cancer', 'Urothelial carcinoma', 'Uveal melanoma', 'Cholangiocarcinoma', 'Classical Hodgkin lymphoma', 'Biliary tract cancer', 'Non-small cell lung cancer nonsquamous', 'Non-small cell lung cancer squamous', 'Cutaneous squamous cell carcinoma', 'Melanoma', 'Transformed lymphoma', 'Esophageal cancer']",IV
+Toripalimab,"['Esophageal squamous cell carcinoma', 'Clear cell renal cell carcinoma', 'Hepatocellular carcinoma', 'Breast cancer', 'Melanoma', 'Nasopharyngeal carcinoma', 'Small cell lung cancer', 'Urothelial carcinoma']",IV
+Bendamustine,"['T-cell prolymphocytic leukemia', 'Hairy cell leukemia', 'Small cell lung cancer', 'Indolent lymphoma', 'Follicular lymphoma', 'Peripheral T-cell lymphoma', 'Cold agglutinin disease', 'Transformed lymphoma', 'Classical Hodgkin lymphoma', 'High-grade B-cell lymphoma', 'Chronic lymphocytic leukemia', 'MALT lymphoma', 'Mantle cell lymphoma', 'Cutaneous T-cell lymphoma', 'Diffuse large B-cell lymphoma', 'Light-chain (AL) amyloidosis', 'Multiple myeloma']",IV
+Bortezomib,"['Waldenstroem macroglobulinemia', 'Castleman disease', 'Plasma cell leukemia', 'MALT lymphoma', 'Light-chain (AL) amyloidosis', 'Indolent lymphoma', 'Mantle cell lymphoma', 'Venous thromboembolism', 'Peripheral T-cell lymphoma', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma', 'Multiple myeloma']",IV
+BCG vaccine,"['Diffuse large B-cell lymphoma', 'Bladder cancer']",IV
+Nogapendekin alfa inbakicept,['Bladder cancer'],IV
+Behenoyl cytarabine,['Acute myeloid leukemia'],IV
+Prednisolone,"['B-cell acute lymphoblastic leukemia', 'Acute myeloid leukemia', 'Acute myeloid leukemia pediatric', 'Diffuse large B-cell lymphoma', 'Burkitt lymphoma']",IV
+Aclarubicin,['Acute myeloid leukemia'],IV
+Vinorelbine,"['Classical Hodgkin lymphoma', 'Cervical cancer', 'Ovarian cancer', 'Breast cancer', 'Soft tissue sarcoma', 'Non-small cell lung cancer', 'Small cell lung cancer', 'Malignant pleural mesothelioma', 'Non-small cell lung cancer nonsquamous', 'Non-small cell lung cancer squamous', 'Diffuse large B-cell lymphoma']",IV
+Belantamab mafodotin,['Multiple myeloma'],IV
+Belinostat,"['Cutaneous T-cell lymphoma', 'Peripheral T-cell lymphoma']",IV
+Belotecan,['Small cell lung cancer'],IV
+Ofatumumab,"['Waldenstroem macroglobulinemia', 'Classical Hodgkin lymphoma', 'Chronic lymphocytic leukemia', 'Indolent lymphoma', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma']",IV
+Polatuzumab vedotin,"['Diffuse large B-cell lymphoma', 'High-grade B-cell lymphoma']",IV
+Benralizumab,['Hypereosinophilic syndrome'],IV
+Temsirolimus,"['Indolent lymphoma', 'Renal cell carcinoma', 'CNS lymphoma', 'Mantle cell lymphoma', 'Endometrial cancer', 'Diffuse large B-cell lymphoma']",IV
+Betibeglogene autotemcel,['Beta thalassemia'],IV
+Interferon alfa-2a,"['Kaposi sarcoma', 'Renal cell carcinoma', 'Clear cell renal cell carcinoma', 'Cutaneous squamous cell carcinoma', 'Melanoma', 'Hairy cell leukemia', 'Follicular lymphoma', 'Multiple myeloma']",IV
+Pralatrexate,"['Cutaneous T-cell lymphoma', 'Peripheral T-cell lymphoma']",IV
+Leuprolide,"['Breast cancer', 'Prostate cancer']",IV
+Blinatumomab,"['B-cell acute lymphoblastic leukemia', 'B-cell acute lymphoblastic leukemia pediatric', 'Diffuse large B-cell lymphoma']",IV
+Pegylated liposomal doxorubicin,"['Low-grade serous ovarian cancer', 'Plasma cell leukemia', 'Ovarian cancer', 'Classical Hodgkin lymphoma', 'Breast cancer', 'Desmoid tumor', 'HIV-associated lymphoma', 'Kaposi sarcoma', 'Burkitt lymphoma', 'Hemophagocytic lymphohistiocytosis', 'Endometrial cancer', 'Esophageal cancer', 'Diffuse large B-cell lymphoma', 'Multiple myeloma']",IV
+Nivolumab,"['Esophageal adenocarcinoma', 'Esophageal squamous cell carcinoma', 'Gastric cancer', 'Non-small cell lung cancer', 'Colorectal cancer', 'Small cell lung cancer', 'Head and neck cancer', 'Clear cell renal cell carcinoma', 'Urothelial carcinoma', 'Carcinoma of unknown primary', 'Classical Hodgkin lymphoma', 'Malignant pleural mesothelioma', 'Non-small cell lung cancer nonsquamous', 'Anal cancer', 'Non-small cell lung cancer squamous', 'Hepatocellular carcinoma', 'Melanoma']",IV
+Brexucabtagene autoleucel,"['B-cell acute lymphoblastic leukemia', 'Mantle cell lymphoma']",IV
+Thiotepa,"['Breast cancer', 'CNS lymphoma', 'Peripheral T-cell lymphoma', 'Follicular lymphoma']",IV
+Busulfan,"['Acute myeloid leukemia', 'Neuroblastoma', 'Ewing sarcoma', 'B-cell acute lymphoblastic leukemia', 'CNS lymphoma', 'Chronic myeloid leukemia', 'Myelodysplastic syndrome']",IV
+Decitabine,"['Chronic myelomonocytic leukemia', 'Acute myeloid leukemia', 'Myelodysplastic syndrome']",IV
+Streptozocin,"['Classical Hodgkin lymphoma', 'Pancreatic NET', 'Pancreatic cancer', 'Neuroendocrine tumor', 'Adrenocortical carcinoma']",IV
+Cabazitaxel,['Prostate cancer'],IV
+Ipilimumab,"['Esophageal squamous cell carcinoma', 'Non-small cell lung cancer', 'Colorectal cancer', 'Small cell lung cancer', 'Malignant pleural mesothelioma', 'Non-small cell lung cancer nonsquamous', 'Non-small cell lung cancer squamous', 'Clear cell renal cell carcinoma', 'Melanoma', 'Uveal melanoma']",IV
+Calaspargase,['B-cell acute lymphoblastic leukemia pediatric'],IV
+Ifosfamide,"['Cervical cancer', 'Soft tissue sarcoma', 'Non-small cell lung cancer', 'Small cell lung cancer', 'Extranodal NK- and T-cell lymphoma nasal type', 'Thymoma', 'NK- and T-cell lymphoma', 'Burkitt lymphoma', 'Endometrial cancer', 'Classical Hodgkin lymphoma', 'Rhabdomyosarcoma', 'Ewing sarcoma', 'Osteosarcoma', 'CNS lymphoma', 'Penile cancer', 'Diffuse large B-cell lymphoma', 'Testicular cancer']",IV
+Tislelizumab,"['Classical Hodgkin lymphoma', 'Esophageal squamous cell carcinoma', 'Gastric cancer', 'Non-small cell lung cancer', 'Small cell lung cancer', 'Non-small cell lung cancer nonsquamous', 'Non-small cell lung cancer squamous', 'Hepatocellular carcinoma', 'Urothelial carcinoma', 'Nasopharyngeal carcinoma']",IV
+Ixabepilone,['Breast cancer'],IV
+Margetuximab,['Breast cancer'],IV
+Mitomycin,"['Esophageal adenocarcinoma', 'Cervical cancer', 'Biliary tract cancer', 'Pancreatic cancer', 'Gastric cancer', 'Breast cancer', 'Non-small cell lung cancer', 'Colorectal cancer', 'Esophageal cancer']",IV
+Oxaliplatin,"['Esophageal adenocarcinoma', 'Marginal zone lymphoma', 'Esophageal squamous cell carcinoma', 'Biliary tract cancer', 'Pancreatic cancer', 'Gastric cancer', 'Chronic lymphocytic leukemia', 'Colorectal cancer', 'Gallbladder cancer', 'Rectal cancer', 'Mantle cell lymphoma', 'Hepatocellular carcinoma', 'Colon cancer', 'Transformed lymphoma', 'Esophageal cancer', 'Diffuse large B-cell lymphoma', 'Testicular cancer']",IV
+Vinflunine,"['Breast cancer', 'Non-small cell lung cancer', 'Urothelial carcinoma']",IV
+Cadonilimab,"['Gastric cancer', 'Endometrial cancer']",IV
+Panitumumab,"['Head and neck cancer', 'Colorectal cancer', 'Penile cancer']",IV
+Sintilimab,"['Non-small cell lung cancer nonsquamous', 'Classical Hodgkin lymphoma', 'Esophageal squamous cell carcinoma', 'Non-small cell lung cancer squamous', 'Gastric cancer']",IV
+Zolbetuximab,['Gastric cancer'],IV
+Irinotecan,"['Esophageal adenocarcinoma', 'Cervical cancer', 'Esophageal squamous cell carcinoma', 'Pancreatic cancer', 'Gastric cancer', 'Non-small cell lung cancer', 'Small cell lung cancer', 'Colorectal cancer', 'Gallbladder cancer', 'Hepatoblastoma', 'Carcinoma of unknown primary', 'Glioblastoma', 'Anaplastic glioma', 'Ewing sarcoma', 'Neuroblastoma', 'Rectal cancer', 'Penile cancer', 'Esophageal cancer', 'Neuroendocrine carcinoma']",IV
+Durvalumab,"['Bladder cancer', 'Biliary tract cancer', 'Hepatocellular carcinoma', 'Endometrial cancer', 'Non-small cell lung cancer', 'Small cell lung cancer', 'Urothelial carcinoma']",IV
+Serplulimab,"['Esophageal squamous cell carcinoma', 'Malignant solid neoplasm', 'Non-small cell lung cancer squamous', 'Small cell lung cancer']",IV
+Tremelimumab,"['Non-small cell lung cancer', 'Hepatocellular carcinoma']",IV
+Cemiplimab,"['Cutaneous basal cell carcinoma', 'Cervical cancer', 'Non-small cell lung cancer nonsquamous', 'Cutaneous squamous cell carcinoma', 'Non-small cell lung cancer']",IV
+Dostarlimab,"['Endometrial cancer', 'Malignant solid neoplasm', 'Colorectal cancer']",IV
+Penpulimab,"['Classical Hodgkin lymphoma', 'Non-small cell lung cancer squamous', 'Hepatocellular carcinoma']",IV
+Sugemalimab,"['Non-small cell lung cancer nonsquamous', 'Esophageal squamous cell carcinoma', 'Non-small cell lung cancer squamous', 'Gastric cancer', 'Non-small cell lung cancer']",IV
+Pemetrexed,"['Ovarian cancer', 'Cervical cancer', 'Breast cancer', 'Non-small cell lung cancer', 'Malignant pleural mesothelioma', 'Non-small cell lung cancer nonsquamous', 'Non-small cell lung cancer squamous', 'Urothelial carcinoma']",IV
+Teniposide,"['B-cell acute lymphoblastic leukemia pediatric', 'Low-grade glioma', 'Classical Hodgkin lymphoma', 'CNS leukemia', 'Non-small cell lung cancer', 'Small cell lung cancer', 'B-cell acute lymphoblastic leukemia', 'CNS lymphoma', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma']",IV
+Cladribine,"['Waldenstroem macroglobulinemia', 'Acute myeloid leukemia', 'Systemic mastocytosis', 'Chronic lymphocytic leukemia', 'MALT lymphoma', 'Indolent lymphoma', 'Mantle cell lymphoma', 'Hairy cell leukemia', 'Langerhans cell histiocytosis', 'Hypereosinophilic syndrome']",IV
+Ivonescimab,['Non-small cell lung cancer'],IV
+Carfilzomib,"['Waldenstroem macroglobulinemia', 'Multiple myeloma']",IV
+CART-EGFRvIII,['Glioblastoma'],IV
+Clofarabine,"['B-cell acute lymphoblastic leukemia pediatric', 'B-cell acute lymphoblastic leukemia', 'Acute myeloid leukemia', 'Myelodysplastic syndrome']",IV
+Epirubicin,"['Esophageal adenocarcinoma', 'Ovarian cancer', 'Classical Hodgkin lymphoma', 'Biliary tract cancer', 'Bladder cancer', 'Pancreatic cancer', 'Breast cancer', 'Gastric cancer', 'Soft tissue sarcoma', 'Osteosarcoma', 'Small cell lung cancer', 'Endometrial cancer', 'Diffuse large B-cell lymphoma', 'Esophageal cancer', 'Nasopharyngeal carcinoma', 'Testicular cancer']",IV
+Dactinomycin,"['Rhabdomyosarcoma pediatric', 'Rhabdomyosarcoma', 'Ewing sarcoma', 'Osteosarcoma', 'Endometrial cancer', 'Gestational trophoblastic neoplasia', 'Wilms tumor', 'Testicular cancer']",IV
+Mesna,"['Cervical cancer', 'Classical Hodgkin lymphoma', 'Breast cancer', 'Soft tissue sarcoma', 'Ewing sarcoma', 'Endometrial cancer', 'Non-small cell lung cancer', 'Diffuse large B-cell lymphoma']",IV
+Interferon alfa-2b,"['Neuroendocrine tumor', 'Kaposi sarcoma', 'Adult T-cell leukemia-lymphoma', 'Chronic myeloid leukemia', 'Melanoma', 'Hairy cell leukemia', 'Follicular lymphoma', 'Multiple myeloma']",IV
+Ciltacabtagene autoleucel,['Multiple myeloma'],IV
+Strontium-89,['Prostate cancer'],IV
+Necitumumab,['Non-small cell lung cancer squamous'],IV
+Raltitrexed,"['Malignant pleural mesothelioma', 'Colorectal cancer']",IV
+Topotecan,"['Low-grade serous ovarian cancer', 'Cervical cancer', 'Ovarian cancer', 'Ewing sarcoma', 'Osteosarcoma', 'Small cell lung cancer', 'CNS lymphoma', 'Endometrial cancer', 'Diffuse large B-cell lymphoma']",IV
+Interferon gamma-1b,['Ovarian cancer'],IV
+Aldesleukin,"['Melanoma', 'Renal cell carcinoma']",IV
+Filgrastim,"['CNS lymphoma', 'Acute myeloid leukemia', 'Bladder cancer', 'Breast cancer']",IV
+Leucovorin,"['Esophageal adenocarcinoma', 'Cervical cancer', 'Biliary tract cancer', 'Esophageal squamous cell carcinoma', 'Pancreatic cancer', 'Gastric cancer', 'Non-small cell lung cancer', 'Colorectal cancer', 'Rectal cancer', 'Hepatocellular carcinoma', 'Colon cancer', 'Esophageal cancer']",IV
+Copanlisib,"['Indolent lymphoma', 'Marginal zone lymphoma']",IV
+Cosibelimab,['Cutaneous squamous cell carcinoma'],IV
+Cytarabine and daunorubicin liposomal,['Acute myeloid leukemia'],IV
+Cyclosporine,"['Graft versus host disease', 'Multiple myeloma']",IV
+Non-pegylated liposomal doxorubicin,['Breast cancer'],IV
+Mycophenolate mofetil,['Graft versus host disease'],IV
+Tacrolimus,['Graft versus host disease'],IV
+Cyproterone acetate,['Prostate cancer'],IV
+Vosaroxin,['Acute myeloid leukemia'],IV
+Danaparoid,['Heparin-induced thrombocytopenia'],IV
+Daratumumab and hyaluronidase,"['Smoldering multiple myeloma', 'Light-chain (AL) amyloidosis', 'Multiple myeloma']",IV
+Daratumumab,"['Light-chain (AL) amyloidosis', 'Multiple myeloma']",IV
+Darbepoetin alfa,['Myelodysplastic syndrome'],IV
+Darinaparsin,['Peripheral T-cell lymphoma'],IV
+Datopotamab deruxtecan,"['Breast cancer', 'Non-small cell lung cancer']",IV
+Daunorubicin liposomal,"['Acute myeloid leukemia pediatric', 'Kaposi sarcoma']",IV
+Denileukin diftitox,"['Cutaneous T-cell lymphoma', 'Peripheral T-cell lymphoma']",IV
+Pegfilgrastim,"['Breast cancer', 'Diffuse large B-cell lymphoma', 'Bladder cancer']",IV
+Degarelix,['Prostate cancer'],IV
+Denosumab,['Giant-cell tumor of bone'],IV
+Nedaplatin,"['Non-small cell lung cancer squamous', 'Non-small cell lung cancer']",IV
+Ramucirumab,"['Malignant pleural mesothelioma', 'Esophageal adenocarcinoma', 'Gastric cancer', 'Urothelial carcinoma', 'Hepatocellular carcinoma', 'Non-small cell lung cancer', 'Colorectal cancer']",IV
+Olaratumab,['Soft tissue sarcoma'],IV
+Trabectedin,"['Ovarian cancer', 'Soft tissue sarcoma', 'Liposarcoma', 'Leiomyosarcoma']",IV
+Rituximab and hyaluronidase human,"['Waldenstroem macroglobulinemia', 'Chronic lymphocytic leukemia', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma']",IV
+Eculizumab,['Paroxysmal nocturnal hemoglobinuria'],IV
+Edrecolomab,['Colon cancer'],IV
+Efanesoctocog alfa,['Hemophilia A'],IV
+Eribulin,"['Breast cancer', 'Liposarcoma', 'Leiomyosarcoma']",IV
+Elotuzumab,['Multiple myeloma'],IV
+Elranatamab,['Multiple myeloma'],IV
+Emapalumab,['Hemophagocytic lymphohistiocytosis'],IV
+Enfortumab vedotin,['Urothelial carcinoma'],IV
+Envafolimab,['Malignant solid neoplasm'],IV
+Epcoritamab,"['High-grade B-cell lymphoma', 'Transformed lymphoma', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma']",IV
+Epoetin alfa,['Myelodysplastic syndrome'],IV
+Epoetin beta,['Myelodysplastic syndrome'],IV
+Octreotide LAR,"['Neuroendocrine tumor', 'Pancreatic NET']",IV
+Exagamglogene autotemcel,"['Beta thalassemia', 'Sickle cell disease']",IV
+Triptorelin,"['Breast cancer', 'Prostate cancer']",IV
+Fotemustine,"['Classical Hodgkin lymphoma', 'Melanoma', 'Diffuse large B-cell lymphoma', 'Uveal melanoma']",IV
+Lenograstim,"['Acute myeloid leukemia pediatric', 'Acute myeloid leukemia', 'Acute promyelocytic leukemia']",IV
+Treosulfan,"['Myelodysplastic syndrome', 'Ovarian cancer', 'Acute myeloid leukemia']",IV
+Heptaplatin,['Gastric cancer'],IV
+Levoleucovorin,"['Colon cancer', 'Esophageal adenocarcinoma', 'Biliary tract cancer', 'Gastric cancer', 'Colorectal cancer']",IV
+Ziv-aflibercept,['Colorectal cancer'],IV
+Formestane,['Breast cancer'],IV
+Irinotecan liposome,"['Esophageal adenocarcinoma', 'Biliary tract cancer', 'Pancreatic cancer', 'Gastric cancer']",IV
+Nimotuzumab,['Pancreatic cancer'],IV
+Glofitamab,"['Transformed lymphoma', 'Diffuse large B-cell lymphoma']",IV
+Zuberitamab,['Diffuse large B-cell lymphoma'],IV
+Plicamycin,"['Chronic myeloid leukemia', 'Testicular cancer']",IV
+Ublituximab,['Chronic lymphocytic leukemia'],IV
+Idecabtagene vicleucel,['Multiple myeloma'],IV
+Peginterferon alfa-2a,"['Polycythemia vera', 'Chronic myeloid leukemia', 'Essential thrombocythemia']",IV
+Imetelstat,"['Myelodysplastic syndrome', 'Myelofibrosis', 'Essential thrombocythemia']",IV
+Inotuzumab ozogamicin,"['B-cell acute lymphoblastic leukemia', 'B-cell acute lymphoblastic leukemia pediatric', 'Indolent lymphoma', 'Diffuse large B-cell lymphoma']",IV
+Interferon alfa-2c,['Renal cell carcinoma'],IV
+Interferon alfa-n1,['Chronic myeloid leukemia'],IV
+Iobenguane I 131,['Pheochromocytoma'],IV
+Sargramostim,['Melanoma'],IV
+Dinutuximab,['Neuroblastoma'],IV
+Isatuximab,['Multiple myeloma'],IV
+Dinutuximab beta,['Neuroblastoma'],IV
+Cytarabine liposomal,['CNS lymphoma'],IV
+Lanreotide,"['Neuroendocrine tumor', 'Pancreatic NET']",IV
+Lanreotide LAR,['Neuroendocrine tumor'],IV
+Tafasitamab,"['Transformed lymphoma', 'Diffuse large B-cell lymphoma']",IV
+Lepirudin,['Heparin-induced thrombocytopenia'],IV
+Lisocabtagene maraleucel,"['High-grade B-cell lymphoma', 'Chronic lymphocytic leukemia', 'Primary mediastinal B-cell lymphoma', 'Mantle cell lymphoma', 'Transformed lymphoma', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma']",IV
+Lobaplatin,['Nasopharyngeal carcinoma'],IV
+Lomustine,"['Medulloblastoma', 'High-grade glioma pediatric', 'Glioblastoma']",IV
+Loncastuximab tesirine,"['Transformed lymphoma', 'Diffuse large B-cell lymphoma', 'High-grade B-cell lymphoma']",IV
+Ranimustine,"['Adult T-cell leukemia-lymphoma', 'CNS leukemia']",IV
+Lumrotatug,['Immune thrombocytopenia'],IV
+Lurbinectedin,['Small cell lung cancer'],IV
+Luspatercept,"['Myelodysplastic syndrome', 'Beta thalassemia']",IV
+Lutetium Lu 177 dotatate,"['Neuroendocrine tumor', 'Pancreatic NET']",IV
+Lutetium Lu 177 vipivotide tetraxetan,['Prostate cancer'],IV
+Melphalan flufenamide,['Multiple myeloma'],IV
+Melphalan for Injection-Hepatic Delivery System,['Uveal melanoma'],IV
+Mepolizumab,['Hypereosinophilic syndrome'],IV
+Mercaptopurine,"['B-cell acute lymphoblastic leukemia pediatric', 'B-cell acute lymphoblastic leukemia']",IV
+Tocilizumab,"['Graft versus host disease', 'Castleman disease']",IV
+Mirvetuximab soravtansine,['Ovarian cancer'],IV
+Asparaginase Erwinia chrysanthemi,"['B-cell acute lymphoblastic leukemia pediatric', 'T-cell acute lymphoblastic leukemia pediatric']",IV
+Mogamulizumab,"['Cutaneous T-cell lymphoma', 'Peripheral T-cell lymphoma']",IV
+Mechlorethamine,"['Classical Hodgkin lymphoma', 'Classical Hodgkin lymphoma pediatric', 'Diffuse large B-cell lymphoma', 'HIV-associated lymphoma']",IV
+Mosunetuzumab,['Follicular lymphoma'],IV
+Motixafortide,,IV
+Moxetumomab pasudotox,['Hairy cell leukemia'],IV
+Sirolimus protein-bound particles,['PEComa'],IV
+Naxitamab,['Neuroblastoma'],IV
+Nelarabine,"['T-cell acute lymphoblastic leukemia', 'T-cell acute lymphoblastic leukemia pediatric']",IV
+Nivolumab and hyaluronidase,['Clear cell renal cell carcinoma'],IV
+Nivolumab and relatlimab,['Melanoma'],IV
+Obecabtagene autoleucel,['B-cell acute lymphoblastic leukemia'],IV
+Octreotide,"['Pancreatic NET', 'Thymoma', 'Neuroendocrine tumor']",IV
+Omacetaxine,['Chronic myeloid leukemia'],IV
+Trastuzumab emtansine,"['Breast cancer', 'Malignant solid neoplasm']",IV
+Pentostatin,"['B-cell acute lymphoblastic leukemia', 'Indolent lymphoma', 'T-cell prolymphocytic leukemia', 'Hairy cell leukemia', 'Chronic lymphocytic leukemia']",IV
+Peginterferon alfa-2b,['Melanoma'],IV
+Pertuzumab and Trastuzumab hyaluronidase,['Breast cancer'],IV
+Pixantrone,['Diffuse large B-cell lymphoma'],IV
+Plerixafor,,IV
+Vincristine liposomal,"['B-cell acute lymphoblastic leukemia', 'Diffuse large B-cell lymphoma']",IV
+Pirarubicin,['Diffuse large B-cell lymphoma'],IV
+Radium-223,['Prostate cancer'],IV
+Ravulizumab,['Paroxysmal nocturnal hemoglobinuria'],IV
+Remestemcel-L,['Graft versus host disease'],IV
+Retifanlimab,"['Anal cancer', 'Merkel cell carcinoma']",IV
+Romidepsin,"['Cutaneous T-cell lymphoma', 'Peripheral T-cell lymphoma']",IV
+Romiplostim,['Immune thrombocytopenia'],IV
+Ropeginterferon alfa-2b,['Polycythemia vera'],IV
+Sacituzumab govitecan,"['Breast cancer', 'Urothelial carcinoma']",IV
+Samarium-153,"['Prostate cancer', 'Osteosarcoma']",IV
+Siltuximab,['Castleman disease'],IV
+Sipuleucel-T,['Prostate cancer'],IV
+Suramin,['Prostate cancer'],IV
+Sutimlimab,['Cold agglutinin disease'],IV
+Tabelecleucel,['Post-transplant lymphoproliferative disorder'],IV
+Tagraxofusp,['Blastic plasmacytoid dendritic cell neoplasm'],IV
+Talimogene laherparepvec,['Melanoma'],IV
+Talquetamab,['Multiple myeloma'],IV
+Teclistamab,['Multiple myeloma'],IV
+Tarlatamab,['Small cell lung cancer'],IV
+Trastuzumab and hyaluronidase,['Breast cancer'],IV
+Tebentafusp,['Uveal melanoma'],IV
+Tisagenlecleucel,"['B-cell acute lymphoblastic leukemia', 'B-cell acute lymphoblastic leukemia pediatric', 'High-grade B-cell lymphoma', 'Transformed lymphoma', 'Chronic lymphocytic leukemia', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma']",IV
+Tisotumab vedotin,['Cervical cancer'],IV
+Trastuzumab deruxtecan,"['Malignant solid neoplasm', 'Gastric cancer', 'Breast cancer', 'Non-small cell lung cancer', 'Colorectal cancer']",IV
+Zanidatamab,['Biliary tract cancer'],IV
+Zenocutuzumab,"['Non-small cell lung cancer', 'Pancreatic cancer']",IV
+Zimberelimab,['Classical Hodgkin lymphoma'],IV
+Crovalimab,['Paroxysmal nocturnal hemoglobinuria'],IV
+Efgartigimod alfa,['Immune thrombocytopenia'],IV
+Etranacogene dezaparvovec,['Hemophilia B'],IV
+Fidanacogene elaparvovec,['Hemophilia B'],IV
+Telisotuzumab vedotin,['Non-small cell lung cancer'],IV
+Tinzaparin,['Sickle cell disease'],IV
+Linvoseltamab,['Multiple myeloma'],IV
+Sacituzumab tirumotecan,['Breast cancer'],IV
+Glasdegib,['Acute myeloid leukemia'],PO
+Midostaurin,"['Acute myeloid leukemia', 'Myelodysplastic syndrome', 'Systemic mastocytosis']",PO
+Quizartinib,['Acute myeloid leukemia'],PO
+Sorafenib,"['Renal cell carcinoma', 'Acute myeloid leukemia', 'Gastrointestinal stromal tumor', 'Desmoid tumor', 'Thyroid cancer medullary', 'Non-small cell lung cancer', 'Osteosarcoma', 'Non-small cell lung cancer nonsquamous', 'Clear cell renal cell carcinoma', 'Hepatocellular carcinoma', 'Thyroid cancer', 'Thyroid cancer differentiated']",PO
+Panobinostat,"['Waldenstroem macroglobulinemia', 'Classical Hodgkin lymphoma', 'Acute myeloid leukemia', 'Peripheral T-cell lymphoma', 'Diffuse large B-cell lymphoma', 'Multiple myeloma']",PO
+Vorinostat,"['Chronic myelomonocytic leukemia', 'Classical Hodgkin lymphoma', 'Acute myeloid leukemia', 'Graft versus host disease', 'Indolent lymphoma', 'Myelodysplastic syndrome', 'Cutaneous T-cell lymphoma', 'Diffuse large B-cell lymphoma', 'Multiple myeloma']",PO
+Prednisone,"['B-cell acute lymphoblastic leukemia pediatric', 'Post-transplant lymphoproliferative disorder', 'Acquired hemophilia A', 'T-cell acute lymphoblastic leukemia pediatric', 'Breast cancer', 'Acute myeloid leukemia', 'Myelofibrosis', 'HIV-associated lymphoma', 'B-cell acute lymphoblastic leukemia', 'Thymoma', 'Immune thrombocytopenia', 'Graft versus host disease', 'Warm autoimmune hemolytic anemia', 'Marginal zone lymphoma', 'High-grade B-cell lymphoma', 'Medulloblastoma', 'Classical Hodgkin lymphoma pediatric', 'Chronic lymphocytic leukemia', 'MALT lymphoma', 'Chronic myeloid leukemia', 'Anaplastic large cell lymphoma', 'Mantle cell lymphoma', 'Primary mediastinal B-cell lymphoma', 'Langerhans cell histiocytosis', 'Prostate cancer', 'T-cell acute lymphoblastic leukemia', 'Light-chain (AL) amyloidosis', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma', 'Multiple myeloma', 'Waldenstroem macroglobulinemia', 'Castleman disease', 'High-grade glioma pediatric', 'Adult T-cell leukemia-lymphoma', 'Indolent lymphoma', 'Smoldering multiple myeloma', 'Venous thromboembolism', 'Peripheral T-cell lymphoma', 'Non-Hodgkin lymphoma pediatric', 'Classical Hodgkin lymphoma', 'CNS leukemia', 'Anaplastic large cell lymphoma pediatric', 'CNS lymphoma', 'Large granular lymphocytic leukemia', 'Mediastinal gray-zone lymphoma', 'Transformed lymphoma', 'Hodgkin lymphoma nodular lymphocyte-predominant', 'Burkitt lymphoma']",PO
+Cyclophosphamide,"['B-cell acute lymphoblastic leukemia pediatric', 'Waldenstroem macroglobulinemia', 'Plasma cell leukemia', 'Castleman disease', 'Rhabdomyosarcoma pediatric', 'Breast cancer', 'Indolent lymphoma', 'Ovarian cancer', 'Rhabdomyosarcoma', 'Chronic lymphocytic leukemia', 'Prostate cancer', 'Light-chain (AL) amyloidosis', 'Large granular lymphocytic leukemia', 'Mantle cell lymphoma', 'Acquired hemophilia A', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma', 'Multiple myeloma']",PO
+Mercaptopurine,"['B-cell acute lymphoblastic leukemia pediatric', 'Acute myeloid leukemia', 'CNS leukemia', 'T-cell acute lymphoblastic leukemia pediatric', 'Acute myeloid leukemia pediatric', 'Acute promyelocytic leukemia', 'B-cell acute lymphoblastic leukemia', 'Gestational trophoblastic neoplasia', 'Langerhans cell histiocytosis', 'T-cell acute lymphoblastic leukemia']",PO
+Dexamethasone,"['B-cell acute lymphoblastic leukemia pediatric', 'Waldenstroem macroglobulinemia', 'Plasma cell leukemia', 'T-cell acute lymphoblastic leukemia pediatric', 'HIV-associated lymphoma', 'B-cell acute lymphoblastic leukemia', 'Indolent lymphoma', 'Extranodal NK- and T-cell lymphoma nasal type', 'Burkitt lymphoma', 'Immune thrombocytopenia', 'Smoldering multiple myeloma', 'NK- and T-cell lymphoma', 'Peripheral T-cell lymphoma', 'POEMS syndrome', 'Classical Hodgkin lymphoma', 'CNS leukemia', 'Prostate cancer', 'Light-chain (AL) amyloidosis', 'CNS lymphoma', 'Anaplastic large cell lymphoma', 'Mantle cell lymphoma', 'Primary mediastinal B-cell lymphoma', 'Transformed lymphoma', 'Diffuse large B-cell lymphoma', 'T-cell acute lymphoblastic leukemia', 'Multiple myeloma']",PO
+Thioguanine,"['B-cell acute lymphoblastic leukemia pediatric', 'Waldenstroem macroglobulinemia', 'Acute myeloid leukemia', 'CNS leukemia', 'Acute myeloid leukemia pediatric', 'Acute promyelocytic leukemia', 'B-cell acute lymphoblastic leukemia', 'T-cell acute lymphoblastic leukemia']",PO
+Melphalan,"['Ovarian cancer', 'Smoldering multiple myeloma', 'Breast cancer', 'Venous thromboembolism', 'Light-chain (AL) amyloidosis', 'Multiple myeloma']",PO
+Lomustine,"['Low-grade glioma', 'Classical Hodgkin lymphoma', 'Acute myeloid leukemia', 'Glioblastoma', 'Anaplastic glioma', 'Medulloblastoma', 'Non-small cell lung cancer', 'Small cell lung cancer', 'CNS lymphoma']",PO
+Abemaciclib,['Breast cancer'],PO
+Anastrozole,"['Breast cancer', 'Endometrial cancer']",PO
+Letrozole,"['Breast cancer', 'Low-grade serous ovarian cancer']",PO
+Abiraterone,['Prostate cancer'],PO
+Apalutamide,['Prostate cancer'],PO
+Niraparib,"['Ovarian cancer', 'Prostate cancer']",PO
+Niraparib and abiraterone,['Prostate cancer'],PO
+Olaparib,"['Ovarian cancer', 'Pancreatic cancer', 'Breast cancer', 'Endometrial cancer', 'Prostate cancer']",PO
+Prednisolone,"['B-cell acute lymphoblastic leukemia pediatric', 'Classical Hodgkin lymphoma', 'CNS leukemia', 'Breast cancer', 'Diffuse large B-cell lymphoma', 'Prostate cancer', 'B-cell acute lymphoblastic leukemia', 'Extranodal NK- and T-cell lymphoma nasal type', 'Primary mediastinal B-cell lymphoma', 'Mantle cell lymphoma', 'Burkitt lymphoma', 'Warm autoimmune hemolytic anemia', 'Langerhans cell histiocytosis', 'Peripheral T-cell lymphoma', 'Hodgkin lymphoma nodular lymphocyte-predominant', 'Follicular lymphoma', 'Multiple myeloma']",PO
+Lapatinib,"['Breast cancer', 'Colorectal cancer']",PO
+Acalabrutinib,"['Chronic lymphocytic leukemia', 'Mantle cell lymphoma']",PO
+Venetoclax,"['T-cell prolymphocytic leukemia', 'Acute myeloid leukemia', 'Chronic lymphocytic leukemia', 'Diffuse large B-cell lymphoma', 'Multiple myeloma']",PO
+Tamoxifen,"['Low-grade serous ovarian cancer', 'Ovarian cancer', 'Hereditary hemorrhagic telangiectasia', 'Hepatocellular carcinoma', 'Breast cancer', 'Melanoma', 'Endometrial cancer']",PO
+Adagrasib,"['Non-small cell lung cancer', 'Colorectal cancer']",PO
+All-trans retinoic acid,"['Immune thrombocytopenia', 'Acute myeloid leukemia', 'CNS leukemia', 'Acute myeloid leukemia pediatric', 'Acute promyelocytic leukemia']",PO
+Bicalutamide,['Prostate cancer'],PO
+Darolutamide,['Prostate cancer'],PO
+Etoposide,"['Carcinoma of unknown primary', 'Classical Hodgkin lymphoma', 'Ovarian cancer', 'Acute myeloid leukemia', 'Esophageal squamous cell carcinoma', 'Anaplastic glioma', 'Small cell lung cancer', 'Kaposi sarcoma', 'Indolent lymphoma', 'Mantle cell lymphoma', 'Diffuse large B-cell lymphoma', 'Testicular cancer']",PO
+Enzalutamide,"['Breast cancer', 'Prostate cancer']",PO
+Flutamide,['Prostate cancer'],PO
+Nilutamide,['Prostate cancer'],PO
+Rezvilutamide,['Prostate cancer'],PO
+Talazoparib,"['Breast cancer', 'Prostate cancer']",PO
+Afatinib,"['Head and neck cancer', 'Non-small cell lung cancer squamous', 'Non-small cell lung cancer']",PO
+Alectinib,['Non-small cell lung cancer'],PO
+Alitretinoin,['Kaposi sarcoma'],PO
+Alpelisib,['Breast cancer'],PO
+Altretamine,['Ovarian cancer'],PO
+Aminoglutethimide,['Breast cancer'],PO
+Anagrelide,['Essential thrombocythemia'],PO
+Palbociclib,['Breast cancer'],PO
+Ribociclib,['Breast cancer'],PO
+Anlotinib,"['Non-small cell lung cancer', 'Hepatocellular carcinoma']",PO
+Gefitinib,"['Non-small cell lung cancer nonsquamous', 'Esophageal cancer', 'Non-small cell lung cancer']",PO
+Apatinib,"['Esophageal adenocarcinoma', 'Hepatocellular carcinoma', 'Gastric cancer', 'Thyroid cancer differentiated', 'Non-small cell lung cancer']",PO
+Arsenic trioxide,['Mantle cell lymphoma'],PO
+Chlorambucil,"['Waldenstroem macroglobulinemia', 'Ovarian cancer', 'Marginal zone lymphoma', 'Classical Hodgkin lymphoma', 'Breast cancer', 'Chronic lymphocytic leukemia', 'MALT lymphoma', 'Indolent lymphoma', 'Mantle cell lymphoma', 'Follicular lymphoma', 'Testicular cancer']",PO
+Asciminib,['Chronic myeloid leukemia'],PO
+Hydroxyurea,"['Chronic myelomonocytic leukemia', 'Glioblastoma', 'Polycythemia vera', 'Sickle cell disease', 'Chronic myeloid leukemia', 'Essential thrombocythemia', 'Melanoma', 'Hypereosinophilic syndrome']",PO
+Cyclosporine,"['Aplastic anemia', 'Graft versus host disease', 'Immune thrombocytopenia']",PO
+Methylprednisolone,"['CNS lymphoma', 'Aplastic anemia', 'Graft versus host disease', 'Multiple myeloma']",PO
+Danazol,"['Breast cancer', 'Myelofibrosis', 'Immune thrombocytopenia']",PO
+Methotrexate,"['B-cell acute lymphoblastic leukemia pediatric', 'Cutaneous T-cell lymphoma', 'Acute myeloid leukemia', 'CNS leukemia', 'Breast cancer', 'Acute promyelocytic leukemia', 'B-cell acute lymphoblastic leukemia', 'Head and neck cancer', 'Large granular lymphocytic leukemia', 'Penile cancer', 'Gestational trophoblastic neoplasia', 'Langerhans cell histiocytosis', 'T-cell acute lymphoblastic leukemia', 'Testicular cancer']",PO
+Aumolertinib,['Non-small cell lung cancer'],PO
+Avapritinib,"['Systemic mastocytosis', 'Gastrointestinal stromal tumor']",PO
+Avatrombopag,"['Immune thrombocytopenia', 'Thrombocytopenia in liver disease']",PO
+Axitinib,"['Clear cell renal cell carcinoma', 'Thyroid cancer', 'Thyroid cancer differentiated', 'Thyroid cancer medullary']",PO
+Ivosidenib,"['Myelodysplastic syndrome', 'Cholangiocarcinoma', 'Acute myeloid leukemia']",PO
+Lenalidomide,"['Waldenstroem macroglobulinemia', 'Plasma cell leukemia', 'Myelofibrosis', 'Indolent lymphoma', 'Adult T-cell leukemia-lymphoma', 'Smoldering multiple myeloma', 'Peripheral T-cell lymphoma', 'POEMS syndrome', 'Chronic myelomonocytic leukemia', 'Classical Hodgkin lymphoma', 'Chronic lymphocytic leukemia', 'MALT lymphoma', 'Light-chain (AL) amyloidosis', 'Mantle cell lymphoma', 'Myelodysplastic syndrome', 'Transformed lymphoma', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma', 'Multiple myeloma']",PO
+Azacitidine oral,"['Myelodysplastic syndrome', 'Acute myeloid leukemia']",PO
+BCG vaccine,"['Breast cancer', 'Melanoma']",PO
+Procarbazine,"['Low-grade glioma', 'Classical Hodgkin lymphoma', 'Glioblastoma', 'Anaplastic glioma', 'Classical Hodgkin lymphoma pediatric', 'Non-small cell lung cancer', 'Small cell lung cancer', 'CNS lymphoma', 'Indolent lymphoma', 'Mantle cell lymphoma', 'Diffuse large B-cell lymphoma']",PO
+Belumosudil,['Graft versus host disease'],PO
+Belzutifan,"['Renal cell carcinoma', 'Clear cell renal cell carcinoma']",PO
+Ibrutinib,"['Waldenstroem macroglobulinemia', 'T-cell prolymphocytic leukemia', 'Marginal zone lymphoma', 'Chronic lymphocytic leukemia', 'Mantle cell lymphoma', 'Graft versus host disease', 'Diffuse large B-cell lymphoma', 'Follicular lymphoma']",PO
+Idelalisib,"['Indolent lymphoma', 'Chronic lymphocytic leukemia']",PO
+Bexarotene,['Cutaneous T-cell lymphoma'],PO
+Ixazomib,"['Waldenstroem macroglobulinemia', 'Light-chain (AL) amyloidosis', 'Multiple myeloma']",PO
+Binimetinib,"['Melanoma', 'Non-small cell lung cancer', 'Colorectal cancer']",PO
+Encorafenib,"['Melanoma', 'Non-small cell lung cancer', 'Colorectal cancer']",PO
+Thalidomide,"['Waldenstroem macroglobulinemia', 'Castleman disease', 'Pancreatic NET', 'Smoldering multiple myeloma', 'Venous thromboembolism', 'Peripheral T-cell lymphoma', 'Light-chain (AL) amyloidosis', 'Multiple myeloma']",PO
+Bosutinib,"['Chronic myeloid leukemia pediatric', 'Chronic myeloid leukemia', 'B-cell acute lymphoblastic leukemia']",PO
+Pomalidomide,"['Kaposi sarcoma', 'Hereditary hemorrhagic telangiectasia', 'Myelofibrosis', 'Light-chain (AL) amyloidosis', 'Multiple myeloma']",PO
+Brigatinib,['Non-small cell lung cancer'],PO
+Busulfan,"['CNS lymphoma', 'Chronic myeloid leukemia', 'Acute myeloid leukemia', 'Acute myeloid leukemia pediatric', 'Ewing sarcoma', 'Chronic lymphocytic leukemia', 'Acute promyelocytic leukemia']",PO
+Cabozantinib,"['Pancreatic NET', 'Renal cell carcinoma', 'Neuroendocrine tumor', 'Thyroid cancer medullary', 'Non-small cell lung cancer', 'Osteosarcoma', 'Clear cell renal cell carcinoma', 'Thyroid cancer differentiated', 'Gastrointestinal stromal tumor', 'Hepatocellular carcinoma', 'Prostate cancer', 'Papillary renal cell carcinoma']",PO
+Erlotinib,"['Carcinoma of unknown primary', 'Esophageal adenocarcinoma', 'Biliary tract cancer', 'Pancreatic cancer', 'Non-small cell lung cancer', 'Colorectal cancer', 'Non-small cell lung cancer nonsquamous', 'Head and neck cancer', 'Clear cell renal cell carcinoma', 'Non-small cell lung cancer squamous', 'Hepatocellular carcinoma', 'Malignant solid neoplasm', 'Myelodysplastic syndrome', 'Papillary renal cell carcinoma', 'Esophageal cancer']",PO
+Capecitabine,"['Esophageal adenocarcinoma', 'Pancreatic NET', 'Esophageal squamous cell carcinoma', 'Pancreatic cancer', 'Gastric cancer', 'Breast cancer', 'Neuroendocrine tumor', 'Colorectal cancer', 'Gallbladder cancer', 'Thymoma', 'Cholangiocarcinoma', 'Biliary tract cancer', 'Rectal cancer', 'Hepatocellular carcinoma', 'Colon cancer', 'Esophageal cancer', 'Nasopharyngeal carcinoma']",PO
+Neratinib,"['Breast cancer', 'Malignant solid neoplasm']",PO
+Pyrotinib,['Breast cancer'],PO
+Temozolomide,"['Pancreatic NET', 'Acute myeloid leukemia', 'Soft tissue sarcoma', 'Neuroendocrine tumor', 'Small cell lung cancer', 'Uveal melanoma', 'Low-grade glioma', 'Glioblastoma', 'Anaplastic glioma', 'Neuroblastoma', 'Ewing sarcoma', 'Melanoma', 'Low-grade glioma pediatric', 'CNS lymphoma', 'Myelodysplastic syndrome', 'High-grade glioma pediatric']",PO
+Tucatinib,"['Breast cancer', 'Colorectal cancer']",PO
+Capivasertib,['Breast cancer'],PO
+Capmatinib,['Non-small cell lung cancer'],PO
+Nintedanib,"['Ovarian cancer', 'Non-small cell lung cancer', 'Non-small cell lung cancer nonsquamous']",PO
+Tegafur gimeracil oteracil,"['Biliary tract cancer', 'Pancreatic cancer', 'Gastric cancer', 'Non-small cell lung cancer', 'Colorectal cancer', 'Non-small cell lung cancer squamous', 'Colon cancer', 'Esophageal cancer']",PO
+Cladribine,['Chronic lymphocytic leukemia'],PO
+Vinorelbine,"['Breast cancer', 'Malignant pleural mesothelioma', 'Non-small cell lung cancer']",PO
+Lazertinib,['Non-small cell lung cancer'],PO
+Osimertinib,['Non-small cell lung cancer'],PO
+Ceritinib,['Non-small cell lung cancer'],PO
+Chidamide,"['Breast cancer', 'Peripheral T-cell lymphoma']",PO
+Everolimus,"['Waldenstroem macroglobulinemia', 'Non-clear cell renal cell carcinoma', 'Pancreatic NET', 'Renal cell carcinoma', 'Breast cancer', 'Neuroendocrine tumor', 'Thymoma', 'Clear cell renal cell carcinoma', 'Peripheral T-cell lymphoma', 'Subependymal giant cell astrocytoma', 'Classical Hodgkin lymphoma', 'Mantle cell lymphoma', 'Diffuse large B-cell lymphoma']",PO
+Mitotane,['Adrenocortical carcinoma'],PO
+Isotretinoin,"['Neuroblastoma', 'Renal cell carcinoma', 'Cutaneous squamous cell carcinoma']",PO
+Clofarabine,"['Myelodysplastic syndrome', 'Acute myeloid leukemia']",PO
+Cobimetinib,"['Rosai-Dorfman-Destombes disease', 'Erdheim-Chester disease', 'Melanoma', 'Langerhans cell histiocytosis', 'Craniopharyngioma']",PO
+Vemurafenib,"['Thyroid cancer', 'Colorectal cancer', 'CNS melanoma', 'Malignant solid neoplasm', 'Erdheim-Chester disease', 'Melanoma', 'Hairy cell leukemia', 'Langerhans cell histiocytosis', 'Craniopharyngioma', 'Multiple myeloma']",PO
+Crizotinib,"['Inflammatory myofibroblastic tumor', 'Anaplastic large cell lymphoma pediatric', 'Non-small cell lung cancer']",PO
+Fludarabine,"['Waldenstroem macroglobulinemia', 'Marginal zone lymphoma', 'Acute myeloid leukemia', 'Mantle cell lymphoma', 'Chronic lymphocytic leukemia', 'Cold agglutinin disease', 'Follicular lymphoma']",PO
+Diethylstilbestrol,"['Breast cancer', 'Prostate cancer']",PO
+Mycophenolate mofetil,"['Graft versus host disease', 'Immune thrombocytopenia']",PO
+Sirolimus,"['Graft versus host disease', 'Classical Hodgkin lymphoma']",PO
+Cyproterone acetate,['Prostate cancer'],PO
+Imatinib,"['B-cell acute lymphoblastic leukemia pediatric', 'Glioblastoma', 'CNS leukemia', 'Chronic myeloid leukemia pediatric', 'Desmoid tumor', 'Systemic mastocytosis', 'Dermatofibrosarcoma protuberans', 'B-cell acute lymphoblastic leukemia', 'Chronic myeloid leukemia', 'Gastrointestinal stromal tumor', 'Melanoma', 'Hypereosinophilic syndrome', 'T-cell acute lymphoblastic leukemia']",PO
+Dabrafenib,"['Low-grade glioma pediatric', 'CNS melanoma', 'Malignant solid neoplasm', 'Thyroid cancer', 'Melanoma', 'Non-small cell lung cancer', 'Colorectal cancer']",PO
+Trametinib,"['Low-grade serous ovarian cancer', 'Non-small cell lung cancer', 'Colorectal cancer', 'Low-grade glioma pediatric', 'CNS melanoma', 'Malignant solid neoplasm', 'Thyroid cancer', 'Melanoma']",PO
+Dacomitinib,['Non-small cell lung cancer'],PO
+Dasatinib,"['B-cell acute lymphoblastic leukemia', 'B-cell acute lymphoblastic leukemia pediatric', 'Chronic myeloid leukemia', 'CNS leukemia', 'Chronic myeloid leukemia pediatric', 'Systemic mastocytosis']",PO
+Nilotinib,"['CNS leukemia', 'Chronic myeloid leukemia pediatric', 'Systemic mastocytosis', 'B-cell acute lymphoblastic leukemia', 'Chronic myeloid leukemia', 'Hypereosinophilic syndrome']",PO
+Decitabine and cedazuridine,"['Myelodysplastic syndrome', 'Chronic myelomonocytic leukemia']",PO
+Valproate,"['Myelodysplastic syndrome', 'Acute myeloid leukemia']",PO
+Eltrombopag,"['Aplastic anemia', 'Immune thrombocytopenia']",PO
+Duvelisib,"['Indolent lymphoma', 'Chronic lymphocytic leukemia']",PO
+Estramustine,['Prostate cancer'],PO
+Vandetanib,"['Thyroid cancer differentiated', 'Thyroid cancer medullary', 'Non-small cell lung cancer']",PO
+Donafenib,"['Thyroid cancer differentiated', 'Hepatocellular carcinoma']",PO
+Doxifluridine,['Gastric cancer'],PO
+Eflornithine,['Neuroblastoma'],PO
+Elacestrant,['Breast cancer'],PO
+Enasidenib,['Acute myeloid leukemia'],PO
+Ensartinib,['Non-small cell lung cancer'],PO
+Entrectinib,"['Malignant solid neoplasm', 'Non-small cell lung cancer']",PO
+Erdafitinib,['Urothelial carcinoma'],PO
+Estradiol,['Breast cancer'],PO
+Exemestane,['Breast cancer'],PO
+Lenvatinib,"['Cholangiocarcinoma', 'Clear cell renal cell carcinoma', 'Hepatocellular carcinoma', 'Endometrial cancer', 'Thyroid cancer differentiated']",PO
+Fedratinib,['Myelofibrosis'],PO
+Levamisole,"['Colon cancer', 'Breast cancer']",PO
+Semustine,"['Colon cancer', 'Colorectal cancer']",PO
+Fluoxymesterone,['Breast cancer'],PO
+Forodesine,['Peripheral T-cell lymphoma'],PO
+Fostamatinib,['Immune thrombocytopenia'],PO
+Fruquintinib,"['Gastric cancer', 'Colorectal cancer']",PO
+Inavolisib,['Breast cancer'],PO
+Furmonertinib,['Non-small cell lung cancer'],PO
+Futibatinib,['Cholangiocarcinoma'],PO
+Sunitinib,"['Non-clear cell renal cell carcinoma', 'Renal cell carcinoma', 'Pancreatic NET', 'Gastrointestinal stromal tumor', 'Thyroid cancer medullary', 'Small cell lung cancer', 'Papillary renal cell carcinoma', 'Thymoma', 'Clear cell renal cell carcinoma', 'Sarcomatoid renal cell carcinoma', 'Thyroid cancer differentiated', 'Hepatocellular carcinoma', 'Testicular cancer']",PO
+Gilteritinib,['Acute myeloid leukemia'],PO
+Voxelotor,['Sickle cell disease'],PO
+Ponatinib,"['B-cell acute lymphoblastic leukemia', 'Chronic myeloid leukemia']",PO
+Icotinib,['Non-small cell lung cancer'],PO
+Infigratinib,['Cholangiocarcinoma'],PO
+Iptacopan,['Paroxysmal nocturnal hemoglobinuria'],PO
+Ketoconazole,['Prostate cancer'],PO
+Dutasteride,['Prostate cancer'],PO
+Larotrectinib,['Malignant solid neoplasm'],PO
+Linsitinib,['Gastrointestinal stromal tumor'],PO
+Lorlatinib,['Non-small cell lung cancer'],PO
+Lusutrombopag,['Thrombocytopenia in liver disease'],PO
+Mavorixafor,['WHIM syndrome'],PO
+Tacrolimus,['Graft versus host disease'],PO
+Mobocertinib,['Non-small cell lung cancer'],PO
+Momelotinib,['Myelofibrosis'],PO
+Nirogacestat,['Desmoid tumor'],PO
+Olutasidenib,['Acute myeloid leukemia'],PO
+Olverembatinib,['Chronic myeloid leukemia'],PO
+Pazopanib,"['Ovarian cancer', 'Clear cell renal cell carcinoma', 'Gastrointestinal stromal tumor', 'Angiosarcoma', 'Soft tissue sarcoma', 'Thyroid cancer differentiated', 'Desmoid tumor']",PO
+Pacritinib,['Myelofibrosis'],PO
+Pemigatinib,['Cholangiocarcinoma'],PO
+Pexidartinib,['Tenosynovial giant cell tumor'],PO
+Pimitespib,['Gastrointestinal stromal tumor'],PO
+Pirtobrutinib,"['Chronic lymphocytic leukemia', 'Mantle cell lymphoma']",PO
+Pralsetinib,"['Thyroid cancer', 'Non-small cell lung cancer']",PO
+Radotinib,['Chronic myeloid leukemia'],PO
+Regorafenib,"['Biliary tract cancer', 'Gastric cancer', 'Soft tissue sarcoma', 'Colorectal cancer', 'Osteosarcoma', 'Clear cell renal cell carcinoma', 'Gastrointestinal stromal tumor', 'Hepatocellular carcinoma', 'Leiomyosarcoma']",PO
+Relugolix,['Prostate cancer'],PO
+Repotrectinib,['Non-small cell lung cancer'],PO
+Ripretinib,['Gastrointestinal stromal tumor'],PO
+Rucaparib,"['Ovarian cancer', 'Prostate cancer']",PO
+Ruxolitinib,"['Acute myeloid leukemia', 'Essential thrombocythemia', 'Myelofibrosis', 'Graft versus host disease', 'Polycythemia vera', 'Chronic lymphocytic leukemia', 'Hypereosinophilic syndrome']",PO
+Selinexor,"['Transformed lymphoma', 'Liposarcoma', 'Diffuse large B-cell lymphoma', 'Multiple myeloma']",PO
+Selpercatinib,"['Malignant solid neoplasm', 'Thyroid cancer', 'Thyroid cancer medullary', 'Non-small cell lung cancer']",PO
+Selumetinib,"['Low-grade serous ovarian cancer', 'Uveal melanoma']",PO
+Sonidegib,['Cutaneous basal cell carcinoma'],PO
+Sotorasib,"['Non-small cell lung cancer', 'Colorectal cancer', 'Pancreatic cancer']",PO
+Tazemetostat,"['Epithelioid sarcoma', 'Follicular lymphoma']",PO
+Leucovorin,"['Colon cancer', 'Colorectal cancer']",PO
+Tegafur and uracil,"['Rectal cancer', 'Non-small cell lung cancer nonsquamous', 'Head and neck cancer', 'Gastric cancer', 'Colon cancer', 'Non-small cell lung cancer', 'Colorectal cancer']",PO
+Tepotinib,['Non-small cell lung cancer'],PO
+Tivozanib,['Clear cell renal cell carcinoma'],PO
+Topotecan,['Small cell lung cancer'],PO
+Toremifene,['Breast cancer'],PO
+Tovorafenib,['Low-grade glioma pediatric'],PO
+Trifluridine and tipiracil,"['Gastric cancer', 'Colorectal cancer']",PO
+Umbralisib,['Indolent lymphoma'],PO
+Quinine,['Multiple myeloma'],PO
+Valemetostat,['Adult T-cell leukemia-lymphoma'],PO
+Vimseltinib,['Tenosynovial giant cell tumor'],PO
+Vincristine,['Diffuse large B-cell lymphoma'],PO
+Vismodegib,"['Cutaneous basal cell carcinoma', 'Malignant solid neoplasm']",PO
+Vorasidenib,['Low-grade glioma'],PO
+Zanubrutinib,"['Waldenstroem macroglobulinemia', 'Marginal zone lymphoma', 'Mantle cell lymphoma', 'Chronic lymphocytic leukemia', 'Follicular lymphoma']",PO
+Flumatinib,['Chronic myeloid leukemia'],PO
+Gumarontinib,['Non-small cell lung cancer'],PO
+Revumenib,['Acute leukemia'],PO
+Rezivertinib,['Non-small cell lung cancer'],PO
+Tirabrutinib,"['Waldenstroem macroglobulinemia', 'CNS lymphoma']",PO
+Tunlametinib,['Melanoma'],PO
+Dordaviprone,,PO
+Mitapivat,"['Beta thalassemia', 'Pyruvate kinase deficiency']",PO
+Sunvozertinib,['Non-small cell lung cancer'],PO
+Taletrectinib,['Non-small cell lung cancer'],PO
+Zongertinib,['Non-small cell lung cancer'],PO

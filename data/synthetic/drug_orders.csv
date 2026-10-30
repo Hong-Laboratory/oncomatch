@@ -1,0 +1,5 @@
+person_id,Drug,MedicationName,AdministrationRoute,StartDateKeyValue,minimumdose,doseunit
+SYN_CAPE,Capecitabine,CAPECITABINE 500 MG TABLET,Oral,2024-01-01,1000,mg/m2
+SYN_CAPE,Capecitabine,CAPECITABINE 500 MG TABLET,Oral,2024-01-22,1000,mg/m2
+SYN_CAPE,Capecitabine,CAPECITABINE 500 MG TABLET,Oral,2024-02-12,1000,mg/m2
+SYN_CAPE,Capecitabine,CAPECITABINE 500 MG TABLET,Oral,2024-03-04,1000,mg/m2
