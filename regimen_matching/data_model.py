@@ -4,8 +4,8 @@ import pickle
 import os
 import re
 import ast
-from .defaults import (DISEASE_RESTRICTED_DRUGS, BAD_DRUGS, MTX_IT, SPECIAL_CASES, INPUT, PROTOCOL_SIM, DATA_DIR, CACHE_DIR_NAME,
-                       RG_UNIQ, RG_MAP, DX_RG, PROTOCOL_RG, DRUG_REF,
+from .defaults import (DISEASE_RESTRICTED_DRUGS, BAD_DRUGS, MTX_IT, SPECIAL_CASES, INPUT, PROTOCOL_SIM, CACHE_DIR_NAME,
+                       RG_UNIQ, RG_MAP, DX_RG, PROTOCOL_RG, DOSE_RG,
                        PT_COHORT_FILE, PT_ADMIN_FILE, PT_ORDER_FILE, ADMIN_RENAMES, ORDER_RENAMES)
 from .utils import protocol_similarity,idf_weights_from_regimens,precompute_schedule_similarity
 import itertools
@@ -24,7 +24,6 @@ class DataModel:
         rg_uniq_df (pd.DataFrame): DataFrame containing unique regimen data.
         rg_map_df (pd.DataFrame): DataFrame mapping regimens to diseases.
         dx_rg_df (pd.DataFrame): DataFrame mapping diseases to regimens.
-        drug_df_ref_raw (pd.DataFrame): Raw reference data for drugs.
         example_patient_dx_file_df (pd.DataFrame): DataFrame with example patient diagnosis data.
         drug_administration_example_df (pd.DataFrame): DataFrame with example drug administration data.
         drug_orders_example_df (pd.DataFrame): DataFrame with example drug order data.
@@ -35,20 +34,31 @@ class DataModel:
 
         Args:
             pt_data_path (str): The path to the directory containing the patient data files.
-            db_data_path (str): The path to the directory containing the hemonc database files.
-                           If None, uses the reference data shipped in regimen_matching/data.
+            db_data_path (str): The path to the directory with the reference data written by
+                           regimen-matching-data build.
         """
         if pt_data_path is None:
             raise ValueError("pt_data_path is required: the folder with the patient files "
                              f"{PT_COHORT_FILE}, {PT_ADMIN_FILE} and {PT_ORDER_FILE}")
-        if db_data_path is None:
-            db_data_path = DATA_DIR
+        self._check_reference_data(db_data_path)
 
         self.db_data_path = db_data_path
         # Load data
         self._load_data(db_data_path,pt_data_path)
         # Process data
         self._process_data()
+
+    @staticmethod
+    def _check_reference_data(db_data_path):
+        required = (RG_UNIQ, RG_MAP, DX_RG, PROTOCOL_RG)
+        missing = [name for name in required
+                   if db_data_path is None or not os.path.isfile(os.path.join(db_data_path, name))]
+        if missing:
+            raise FileNotFoundError(
+                f"Reference data not found{'' if db_data_path is None else ' in ' + str(db_data_path)} "
+                f"(missing {', '.join(missing)}). It is built from a HemOnc download with "
+                "'regimen-matching-data build --hemonc-tables <Tables folder> --out <folder>' and the "
+                "folder is passed with --database_dir; see docs/reference-data.md")
 
     def _load_data(self, db_data_path,pt_data_path):
         """
@@ -70,8 +80,13 @@ class DataModel:
             self.dx_rg_df = pickle.load(f)
         with open(os.path.join(db_data_path, PROTOCOL_RG), 'rb') as f:
             self.protocol_rg_df = pickle.load(f)
-
-        self.drug_df_ref_raw = pd.read_csv(os.path.join(db_data_path, DRUG_REF))
+        # Dose_RG.pkl (every variant's own dose frames) is written by regimen-matching-data build; older
+        # reference data does not have it, and the doses of the RG_uniq rows are used instead
+        self.dose_rg_df = None
+        dose_file = os.path.join(db_data_path, DOSE_RG)
+        if os.path.exists(dose_file):
+            with open(dose_file, 'rb') as f:
+                self.dose_rg_df = pickle.load(f)
 
         self.example_patient_dx_file_df = self._read_patient_file(pt_data_path, PT_COHORT_FILE)
         self.drug_administration_example_df = self._read_patient_file(pt_data_path, PT_ADMIN_FILE)
@@ -117,7 +132,10 @@ class DataModel:
         self.RG_map = self.rg_map_df.copy()
         self.Dx_RG = self.dx_rg_df.copy()
         self.Protocol_RG = self.protocol_rg_df.copy()
-        self.drug_df_ref = self.drug_df_ref_raw.copy()
+        # dose frames by Dose_ID, only usable together with the protocols' Dose_Options
+        self.dose_frames = {}
+        if self.dose_rg_df is not None and 'Dose_Options' in self.Protocol_RG.columns:
+            self.dose_frames = {row.Dose_ID: (row.Dose_IV, row.Dose_PO) for row in self.dose_rg_df.itertuples()}
         
         # Vectorized operation to create the 'Drug_list'
         self.RG_uniq['Drug_list'] = self.RG_uniq['iv_drug'] + self.RG_uniq['po_drug']
@@ -156,8 +174,10 @@ class DataModel:
             rg_drug_list = rg_drug_list.union(set(drugs_cur))
         self.all_drugs_list = list(rg_drug_list)
         
-        self.drug_IV = list(set(self.drug_df_ref.loc[self.drug_df_ref['ROA']=='IV','Drug']).intersection(set(self.all_drugs_list)))
-        self.drug_PO = list(set(self.drug_df_ref.loc[self.drug_df_ref['ROA']=='PO','Drug']).intersection(set(self.all_drugs_list)) - set(self.drug_IV))
+        iv_in_regimens = {drug for drugs in self.RG_uniq['iv_drug'] for drug in drugs}
+        po_in_regimens = {drug for drugs in self.RG_uniq['po_drug'] for drug in drugs}
+        self.drug_IV = list(iv_in_regimens.intersection(set(self.all_drugs_list)))
+        self.drug_PO = list(po_in_regimens.intersection(set(self.all_drugs_list)))
         self.drug_IV = list(set(self.drug_IV).union(set(['Octreotide LAR'])))
 
         # Replicate logic from load_pt_data
@@ -314,9 +334,6 @@ class DataModel:
         """Returns the disease-to-regimen map DataFrame."""
         return self.Dx_RG
 
-    def get_drug_df_ref(self):
-        """Returns the raw drug reference DataFrame."""
-        return self.drug_df_ref_raw
 
     def get_example_patient_dx_file(self):
         """Returns the example patient diagnosis DataFrame."""

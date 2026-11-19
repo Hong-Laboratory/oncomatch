@@ -10,6 +10,25 @@ import os
 import matplotlib.dates as mdates
 #from google import genai
 
+# Columns of a cycle's drug table that fix the order of its rows in the JSON, most important first.
+DRUG_ROW_ORDER = ['ROA', 'Drug', 'Relative_Day', 'matched_day', 'date', 'status', 'Dose', 'Dose_Unit', 'regimen_dose']
+
+
+def stable_rows(frame):
+    """The rows of a cycle's drug table in a fixed order, so the JSON is the same from run to run.
+
+    The order the rows are built in depends on the order Python iterates sets in, which changes between runs.
+    """
+    keys = [c for c in DRUG_ROW_ORDER if c in frame.columns]
+    if not keys or len(frame) < 2:
+        return frame
+    try:
+        ordered = frame.sort_values(keys, kind='mergesort', na_position='last')
+    except TypeError:  # a column mixes numbers and text
+        ordered = frame.loc[frame[keys].astype(str).sort_values(keys, kind='mergesort').index]
+    return ordered.reset_index(drop=True)
+
+
 class OutputGenerator:
     """
     Generates outputs from the processed pipeline results.
@@ -360,6 +379,7 @@ class OutputGenerator:
                     'regimen_index': int(row['Seg_RG']),
                     'regimen_cycles': row['protocol_cycle_name'],
                     'regimen_cycles_index': row['protocol_cycle'],
+                    'dose_reference': (row.get('Dose_Reference') or {}).get('variant'),
                     'diagnosis': row.get('Dx_for_rg', 'Unknown'),
                     'start_day': int(row['Seg_st']),
                     'end_day': int(row['Seg_ed']),
@@ -395,7 +415,7 @@ class OutputGenerator:
                             'day_difference': int(day_diff),
                             'score': float(score),
                             'drug_count': int(count),
-                            'drug_matrix': cycle_drug.replace({np.nan: None}).to_dict(orient="records")
+                            'drug_matrix': stable_rows(cycle_drug).replace({np.nan: None}).to_dict(orient="records")
                         }
                         
                         # Add dates if timeline is available

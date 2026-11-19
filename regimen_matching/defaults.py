@@ -4,18 +4,14 @@ Defaults file for regimen_matching package
 Store defaults for patient/drug naming to allow easy matching
 Default is based on OMOP structure
 '''
-import os
 from dataclasses import dataclass
 
-### reference data shipped inside the package
-DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
-
-### hemonc.org database files (shipped in regimen_matching/data/, see docs/inputs.md)
+### reference data files, written by regimen-matching-data build (see docs/reference-data.md and docs/inputs.md)
 RG_UNIQ = 'RG_uniq.pkl'
 RG_MAP = 'RG_map.pkl'
 DX_RG = 'Dx_RG.pkl'
 PROTOCOL_RG = 'Protocol_RG.pkl'
-DRUG_REF = 'drug2disease_hemonc.csv'
+DOSE_RG = 'Dose_RG.pkl' ### dose frames of every variant; written by regimen-matching-data build, optional for older data
 PROTOCOL_SIM = 'protocol.similarity.csv' ### cache, computed and written on first run if missing
 CACHE_DIR_NAME = 'regimen_matching' ### fallback under ~/.cache if the database folder is read-only
 

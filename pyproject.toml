@@ -7,7 +7,7 @@ name = "regimen-matching"
 version = "1.0.0"
 description = "Reconstruct cancer treatment regimens from medication administration and order data"
 readme = "README.md"
-license = "MIT"
+license = "CC-BY-NC-SA-4.0"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = [
@@ -19,15 +19,17 @@ dependencies = [
 
 [project.optional-dependencies]
 test = ["pytest>=8"]
+# Only needed to rebuild the reference data from HemOnc tables (regimen-matching-data build); needs Python 3.12+.
+# pyarrow comes in through hemonc-alchemy; version 26 needs NumPy 2, which this package does not allow.
+# DuckDB 2 prints binding leak warnings when the program exits; 1.x was used for testing.
+build = ["hemonc-alchemy[duckdb]==0.6.1", "pyarrow<26", "duckdb<2"]
 
 [project.scripts]
 regimen-matching = "regimen_matching.cli:cli"
+regimen-matching-data = "regimen_matching.build.cli:cli"
 
 [tool.setuptools]
-packages = ["regimen_matching"]
-
-[tool.setuptools.package-data]
-regimen_matching = ["data/*.pkl", "data/drug2disease_hemonc.csv"]
+packages = ["regimen_matching", "regimen_matching.build"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

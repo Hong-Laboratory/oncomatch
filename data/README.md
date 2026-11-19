@@ -11,5 +11,5 @@ else placed in this folder is ignored by git so real patient data cannot be comm
 Use your own cohort by creating a folder here (or anywhere else) with the three files described
 in [docs/inputs.md](../docs/inputs.md) and passing it with `regimen-matching -i <folder>`.
 
-The HemOnc reference data (regimens, protocols, drugs) is part of the package, in
-`regimen_matching/data/`.
+The HemOnc reference data (regimens, protocols, doses) is not part of the package. Build it from a HemOnc download with
+`regimen-matching-data build` (see [docs/reference-data.md](../docs/reference-data.md)) and pass the folder with `--database_dir`.

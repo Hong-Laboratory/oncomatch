@@ -4,7 +4,8 @@ from .timeline_builder import TimelineBuilder
 from .regimen_scorer import RegimenScorer
 from .segment_selector import SegmentSelector
 from .protocol_selector import ProtocolSelector
-from .defaults import INPUT, DATA_DIR
+from .defaults import INPUT
+from .dose_reference import cycle_tables
 
 class Pipeline:
     """
@@ -15,7 +16,7 @@ class Pipeline:
         Initializes the Pipeline.
         """
         self.config = config or {}
-        self.db_dir = self.config.get('db_dir', DATA_DIR)
+        self.db_dir = self.config.get('db_dir')
         self.pt_dir = self.config.get('pt_dir')
         self.results = {}
         if data_model:
@@ -63,7 +64,6 @@ class Pipeline:
             Dx_group_names, Dx_group_rg, Dx_group_drugs = self._create_Dx_groupings(
                 self.data_model.get_rg_uniq(),
                 self.data_model.get_dx_rg(),
-                self.data_model.get_drug_df_ref(),
                 pt_dxs_cur,
                 self.data_model.all_drugs_list,
                 set(df_time.columns[1:])
@@ -128,13 +128,15 @@ class Pipeline:
                 cycles_keep['actual_end'] = cycles_keep.apply(lambda x: x.actual_st[1:] + [x.Protocol_End],
                 axis = 1)
 
-                drug_data = cycles_keep.apply(lambda row: [self.timeline_builder.clean_cycle_data(df_iv_dose,
-                                                    df_po_dose,start = int(row.actual_st[_]),end = int(row.actual_end[_]),
-                                                    regimen_data = self.data_model.RG_uniq.loc[row.protocol_cycle[_]],
-                                                    drug_subset = Dx_group_drugs[int(row.Dx[_])])
-                                                        for _ in range(len(row.actual_st)) if not pd.isnull(row.protocol_cycle[_])],
-                                                            axis = 1)
-                cycles_keep['Drug_doses'] = drug_data
+                #### the dose tables of every cycle, compared with the doses of the variant that fits best
+                drug_data, dose_reference = [], []
+                for _, row in cycles_keep.iterrows():
+                    tables, reference = cycle_tables(self.data_model, self.timeline_builder, row,
+                                                     df_iv_dose, df_po_dose, Dx_group_drugs)
+                    drug_data.append(tables)
+                    dose_reference.append(reference)
+                cycles_keep['Drug_doses'] = pd.Series(drug_data, index=cycles_keep.index, dtype=object)
+                cycles_keep['Dose_Reference'] = pd.Series(dose_reference, index=cycles_keep.index, dtype=object)
                 df_out = cycles_keep.reindex(columns=cycles_keep.columns.tolist())
             else:
                 df_out = pd.DataFrame()
@@ -152,7 +154,7 @@ class Pipeline:
         
         return self.results
 
-    def _create_Dx_groupings(self, RG_uniq, Dx_RG, drug_df_ref,
+    def _create_Dx_groupings(self, RG_uniq, Dx_RG,
                              cur_dxs, all_drugs_list, pt_drugs):
         '''
         processes patient drugs/diagnoses and outputs
@@ -222,9 +224,7 @@ class Pipeline:
             # Intersection with kept regimen indices
             rg_cur = list(set(rg_cur).intersection(kept_rg_idx))
 
-            cur_drugs = set(drug_df_ref.loc[drug_df_ref['Disease'] == dx, 'Drug'].tolist())
-
-            #### potential fix here, get from RG_uniq
+            # the drugs of a diagnosis are the drugs of its regimens
             cur_drugs = set([xx for yy in RG_uniq.iloc[rg_cur]['Drug_list'].tolist()
                              for xx in yy])
             ### if no regimens, skip

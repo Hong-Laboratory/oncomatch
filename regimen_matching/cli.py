@@ -1,10 +1,9 @@
 from .pipeline import Pipeline
 from .outputs import OutputGenerator
-from .defaults import DATA_DIR
 from . import __version__
 import os,argparse,logging
 
-def main(input,output = 'outputs',db_dir = DATA_DIR,
+def main(input,output = 'outputs',db_dir = None,
          output_format = 'json'):
     """
     Main function to run the cancer treatment journey reconstruction pipeline.
@@ -104,9 +103,8 @@ def parse_args():
     parser.add_argument(
         "--database_dir",
         "-db",
-        default=DATA_DIR,
-        help="Folder with the HemOnc reference files (RG_uniq.pkl, ...) "
-             "(default: the reference data shipped with the package)"
+        required=True,
+        help="Folder with the reference data (RG_uniq.pkl, ...) written by regimen-matching-data build"
     )
 
     parser.add_argument(

@@ -8,7 +8,7 @@ REPO_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if REPO_DIR not in sys.path:
     sys.path.insert(0, REPO_DIR)
 
-from regimen_matching.defaults import DATA_DIR as DB_DIR  # noqa: E402
+from reference_data import build as build_reference_data  # noqa: E402
 
 
 def _load_synthetic_module():
@@ -31,12 +31,14 @@ def synthetic_dir(tmp_path_factory, synthetic_module):
 
 
 @pytest.fixture(scope='session')
-def pipeline_results(synthetic_dir):
-    """Runs the full pipeline once on the synthetic cohort and shares the result.
+def reference_dir(tmp_path_factory):
+    """Small reference data for the synthetic cohort, built from a hand-written snapshot (tests/reference_data.py)."""
+    return build_reference_data(str(tmp_path_factory.mktemp('reference_data')))
 
-    The first run on a fresh checkout computes and caches the protocol similarity
-    matrix (regimen_matching/data/protocol.similarity.csv), which takes a few minutes.
-    """
+
+@pytest.fixture(scope='session')
+def pipeline_results(synthetic_dir, reference_dir):
+    """Runs the full pipeline once on the synthetic cohort and shares the result."""
     from regimen_matching.pipeline import Pipeline
-    pipeline = Pipeline(config={'pt_dir': synthetic_dir, 'db_dir': DB_DIR})
+    pipeline = Pipeline(config={'pt_dir': synthetic_dir, 'db_dir': reference_dir})
     return pipeline, pipeline.run(pipeline.data_model.get_patient_ids())
