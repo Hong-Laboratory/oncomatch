@@ -42,11 +42,10 @@ def test_oral_regimen_identified(pipeline_results):
     assert 'Capecitabine' in segs.iloc[0]['RG_name']
 
 
-def test_main_writes_json(synthetic_dir, tmp_path):
-    from conftest import DB_DIR
+def test_main_writes_json(synthetic_dir, tmp_path, reference_dir):
     out_dir = str(tmp_path / 'out')
     os.makedirs(out_dir)
-    main(input=synthetic_dir, output=out_dir, db_dir=DB_DIR, output_format='json')
+    main(input=synthetic_dir, output=out_dir, db_dir=reference_dir, output_format='json')
 
     files = sorted(os.listdir(out_dir))
     assert files == ['patient_SYN_CAPE.json', 'patient_SYN_FOLFOX.json']

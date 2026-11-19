@@ -42,6 +42,7 @@ A segment is one protocol (a regimen given for one or more cycles) over a span o
 | `regimen_index` | Row of the protocol in `Protocol_RG.pkl`. |
 | `regimen_cycles` | Name of each cycle template used, one per cycle. |
 | `regimen_cycles_index` | Row in `RG_uniq.pkl` of each cycle template. |
+| `dose_reference` | Name of the HemOnc variant whose doses the cycles were compared with (variant number, regimen and disease, as in `Protocol_RG.pkl` names), chosen as the variant of the matched protocol whose doses best fit the observed ones. `null` for reference data without dose options. Observed and reference doses are compared only when their units are equal. |
 | `diagnosis` | The diagnosis the regimen was matched under. Either a diagnosis from the cohort (`"Colorectal cancer"`), a combination (`"A or B"`), a group (`"Hormonal"`, `"ADT/OS"`, `"Supportive"`) or off-label: `"Off Label_in_drugs"` (drugs used in the patient's other diagnosis groups) or `"Off Label all drugs"`. The regimen is not listed under a diagnosis of the patient in HemOnc when it is off-label. |
 | `start_day`, `end_day` | First and last day of the segment (0-based, inclusive). |
 | `start_date`, `end_date` | The same as ISO timestamps. |
@@ -60,7 +61,7 @@ A segment is one protocol (a regimen given for one or more cycles) over a span o
 | `day_difference` | Actual minus ideal start, in days. Positive means the cycle was late. |
 | `score` | Goodness of fit of this cycle to the template, up to 1.0 for a perfect match. |
 | `drug_count` | Number of drug administrations counted for the cycle by the scorer. |
-| `drug_matrix` | Per drug-day detail, below. |
+| `drug_matrix` | Per drug-day detail, below. Rows are sorted by route, drug, day and status, so the same input gives the same JSON. |
 
 ### Drug matrix entry
 

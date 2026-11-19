@@ -4,6 +4,10 @@ import logging
 import numpy as np
 from .defaults import INPUT, ALGORITHM, ORAL_ROUTES, IV_ROUTES
 
+def _suffixed(frame, suffix):
+    return frame.rename(columns=lambda column: column if column == 'date' else f'{column}_{suffix}')
+
+
 class TimelineBuilder:
     """
     A class to construct a patient's treatment timeline from raw EHR data.
@@ -180,6 +184,7 @@ class TimelineBuilder:
                 pt_drug_names_order_po = []
 
             # Determine which DataFrame to use for testing
+            routes_suffixed = False
             if isinstance(df_po, list) or (isinstance(df_po, pd.DataFrame) and df_po.empty):
                 df_binary_test = df_iv
                 df_dose_test = df_dose_iv
@@ -191,7 +196,8 @@ class TimelineBuilder:
                 df_unit_test = df_unit_po
                 df_epic_id_test = df_epic_id_po
             else:
-                df_binary_test = pd.merge(df_iv, df_po, on=['date'], how="outer", sort=True).fillna(0)
+                routes_suffixed = True
+                df_binary_test = pd.merge(_suffixed(df_iv, 'iv'), _suffixed(df_po, 'po'), on=['date'], how="outer", sort=True).fillna(0)
                 df_dose_test = pd.merge(df_dose_po, df_dose_iv, on=['date'], how="outer", sort=True).fillna(0)
                 df_unit_test = pd.merge(df_unit_po, df_unit_iv, on=['date'], how="outer", sort=True).fillna('')
                 df_epic_id_test = pd.merge(df_epic_id_po, df_epic_id_iv, on=['date'], how="outer", sort=True).fillna('')
@@ -204,7 +210,7 @@ class TimelineBuilder:
             # Fill PO orders
             if len(pt_drug_names_order_po) > 0:
                 for drug_cur in pt_drug_names_order_po:
-                    drug_not_cur = drugs_all - {drug_cur}
+                    drug_not_cur = drugs_all - {f'{drug_cur}_po' if routes_suffixed else drug_cur}
                     bool_df = df_po.loc[df_po[drug_cur] == 1, :]
                     bool_test = bool_df.index.tolist()
 
@@ -236,12 +242,18 @@ class TimelineBuilder:
 
                 # Merge IV and PO data
                 if len(df_iv) > 0:
-                    df_pt_full = pd.merge(df_iv, df_po, on=['date'], how="outer", sort=True).fillna(0)
+                    df_pt_full = pd.merge(_suffixed(df_iv, 'iv'), _suffixed(df_po, 'po'), on=['date'], how="outer", sort=True).fillna(0)
                     df_dose_full = pd.merge(df_dose_po, df_dose_iv, on=['date'], how="outer", sort=True).fillna(0)
                     df_unit_full = pd.merge(df_unit_po, df_unit_iv, on=['date'], how="outer", sort=True).fillna('')
                     df_epic_id_full = pd.merge(df_epic_id_po, df_epic_id_iv, on=['date'], how="outer", sort=True).fillna('')
-                    df_iv = df_pt_full.loc[:, ['date'] + pt_drug_names_admin_iv]
-                    df_po = df_pt_full.loc[:, ['date'] + pt_drug_names_order_po]
+                    df_iv = df_pt_full.loc[:, ['date'] + [f'{drug}_iv' for drug in pt_drug_names_admin_iv]].rename(
+                        columns=lambda column: column if column == 'date' else column[:-3])
+                    df_po = df_pt_full.loc[:, ['date'] + [f'{drug}_po' for drug in pt_drug_names_order_po]].rename(
+                        columns=lambda column: column if column == 'date' else column[:-3])
+                    df_pt_full = pd.DataFrame({
+                        'date': df_pt_full['date'],
+                        **{drug: pd.concat([df_iv.get(drug), df_po.get(drug)], axis=1).max(axis=1)
+                           for drug in dict.fromkeys(pt_drug_names_admin_iv + pt_drug_names_order_po)}})
                 else:
                     df_pt_full = df_po.fillna(0).sort_values(by=['date'])
                     df_dose_full = df_dose_po.fillna(0).sort_values(by=['date']).reset_index(drop=True)

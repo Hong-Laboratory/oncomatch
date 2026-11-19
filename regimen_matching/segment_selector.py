@@ -259,7 +259,7 @@ class SegmentSelector:
                 ### back to single regimens
                 list_cols = ['Score','Count','ideal_st','actual_st','day_diff',
                              'drugs_present','Cycle_index','Dx','Segment_start','Segment_end','protocol_cycle',
-                             'protocol_cycle_name']
+                             'protocol_cycle_name','protocol_position']
                 append_cols = ['Holiday']
                 key_col = 'assigned_protocol'
                 max_cols = ['segment_score','segment_id',key_col]

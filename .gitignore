@@ -5,7 +5,7 @@ __pycache__/
 .venv/
 venv/
 *.egg-info/
-build/
+/build/
 dist/
 .pytest_cache/
 .idea/
@@ -13,12 +13,8 @@ dist/
 # Pipeline outputs
 /outputs/
 
-# Patient-level data must never be committed. Put your own cohorts in data/ (everything
-# there is ignored except the synthetic example) or, better, outside the repository.
+
 /data/*
 !/data/README.md
 !/data/make_synthetic.py
 !/data/synthetic/
-
-# Generated caches
-/regimen_matching/data/protocol.similarity.csv

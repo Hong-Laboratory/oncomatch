@@ -13,7 +13,10 @@ columns, and cleans the patient data:
   regimens can match without them. Regimens that lost a drug are marked `Removed_Drugs` and slightly
   disfavoured against otherwise identical complete ones.
 - Intrathecal methotrexate and intrathecal-route rows are removed.
-- Drugs are split into IV and oral using `drug2disease_hemonc.csv`.
+- Drug routes come from the regimens: a drug that any regimen gives IV (`iv_drug`) is read from the administration records, and a
+  drug that any regimen gives orally (`po_drug`) is read from the orders. A drug given both ways is read from both and kept as
+  separate IV and oral records, so an oral order never matches a regimen's IV entry and the reverse. The combined timeline has one
+  column per drug, present on any day the drug was given by either route.
 - The regimen-similarity matrix is loaded from `protocol.similarity.csv` in the reference data folder (or `~/.cache/regimen_matching/`), or
   computed and saved there if missing.
 - Regimens flagged as GnRH, hormone or supportive are grouped separately from disease regimens.

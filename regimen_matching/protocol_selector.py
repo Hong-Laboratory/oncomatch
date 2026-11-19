@@ -233,6 +233,10 @@ class ProtocolSelector:
             ``protocol_cycle``
                 Protocol step this cycle aligned to (``None`` = gap or
                 post-termination).
+            ``protocol_position``
+                Position of that step in the protocol's list of cycles (``None``
+                when ``protocol_cycle`` is ``None``); lets per-position data such
+                as dose references be looked up.
             ``post_termination``
                 ``True`` if this cycle falls after the end of a finite
                 protocol segment.
@@ -733,6 +737,7 @@ def _flatten_segments(
     out = df.copy()
     assigned_protocol = [None] * observed_len
     protocol_cycle    = [None] * observed_len
+    protocol_position = [None] * observed_len
     post_termination  = [False] * observed_len
     segment_id_col    = [None] * observed_len
     segment_score_col = [None] * observed_len
@@ -741,12 +746,14 @@ def _flatten_segments(
         for local_i, global_i in enumerate(range(seg.start, seg.end)):
             assigned_protocol[global_i] = seg.protocol_name
             protocol_cycle[global_i]    = seg.assigned_cycles[local_i]
+            protocol_position[global_i] = seg.assigned_indices[local_i]
             post_termination[global_i]  = seg.post_termination[local_i]
             segment_id_col[global_i]    = seg_idx
             segment_score_col[global_i] = seg.align_score
 
     out["assigned_protocol"] = assigned_protocol
     out["protocol_cycle"]    = protocol_cycle
+    out["protocol_position"] = protocol_position  # position within the protocol's cycles (None = not aligned)
     out["post_termination"]  = post_termination
     out["segment_id"]        = segment_id_col
     out["segment_score"]     = segment_score_col
