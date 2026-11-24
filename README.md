@@ -118,11 +118,7 @@ The tests run the whole pipeline on the synthetic cohort and need no patient dat
 
 ## Notes and limitations
 
-- The reference `.pkl` files are pandas pickles. Use pandas 2.x (see `pyproject.toml`) or
-  they may fail to load.
 - Drug names must match HemOnc drug names after `str.capitalize()` (see docs/inputs.md).
-- Oral data is less certain than infused data: an order is not proof of a taken dose, so
-  oral orders are extended forward in time.
 - Plot visualizations are in testing and may not render well for every patient.
 
 
