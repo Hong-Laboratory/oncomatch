@@ -80,7 +80,7 @@ A working example of all three files is in [data/synthetic](../data/synthetic)
 | `Dx_RG.pkl` | pandas DataFrame, one row per HemOnc condition. |
 | `Protocol_RG.pkl` | pandas DataFrame, one row per multi-cycle protocol. |
 | `Dose_RG.pkl` | Optional. pandas DataFrame, one row per distinct dose frame (written by `regimen-matching-data build`). |
-| `protocol.similarity.csv` | Cache, created on first run. Safe to delete; it is recomputed. |
+| `protocol.similarity.csv` | Written by `regimen-matching-data build`. It is indexed by the rows of `RG_uniq.pkl`, so it must come from the same build; if its size does not match, the pipeline recomputes it. Safe to delete. |
 
 ### RG_uniq.pkl
 

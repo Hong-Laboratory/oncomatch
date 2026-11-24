@@ -14,8 +14,17 @@ All notable changes to this project are recorded here. The format follows
   came from its regimens. A drug that regimens give both ways is now read from both the administration records (IV) and the orders
   (oral); before, it was read as IV only and its oral orders were ignored.
 
+### Fixed
+
+- When several protocols fit a patient's cycles equally well, the one with the fewest distinct cycles (then the fewest cycles) is
+  chosen, so a single-agent protocol is no longer replaced by a longer one that contains it (e.g. paclitaxel monotherapy vs T-AC).
+  Before, a tie went to whichever protocol came first in an unordered set, which changed whenever the reference data was rebuilt.
+
 ### Added
 
+- `regimen-matching-data build` also writes `protocol.similarity.csv`, so rebuilding the reference data rebuilds it. The pipeline now
+  recomputes a cached similarity matrix whose size does not match `RG_uniq.pkl` (a stale cache from other reference data gave
+  wrong regimens, e.g. lorlatinib orders labelled as loncastuximab tesirine).
 - `regimen-matching-data build` rebuilds the reference data from a local copy of the HemOnc tables, writing a manifest
   with it. Install with `pip install "regimen-matching[build]"` (Python 3.12 or newer). See `docs/reference-data.md`.
 - The build also writes `Dose_RG.pkl` (every distinct dose frame once) and gives `Protocol_RG` a `Dose_Options` column, so variants

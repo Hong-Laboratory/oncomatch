@@ -18,7 +18,8 @@ columns, and cleans the patient data:
   separate IV and oral records, so an oral order never matches a regimen's IV entry and the reverse. The combined timeline has one
   column per drug, present on any day the drug was given by either route.
 - The regimen-similarity matrix is loaded from `protocol.similarity.csv` in the reference data folder (or `~/.cache/regimen_matching/`), or
-  computed and saved there if missing.
+  computed and saved there if missing or if it does not match the reference data (a different number of cycle templates).
+- When several protocols score exactly the same, the simplest wins: fewest distinct cycle templates, then fewest cycles, then lowest index.
 - Regimens flagged as GnRH, hormone or supportive are grouped separately from disease regimens.
 
 ## 2. Timeline (`TimelineBuilder`)

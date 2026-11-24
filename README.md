@@ -2,31 +2,28 @@
 
 Reconstructs cancer treatment regimens from medication administration and order data.
 Given a cohort with diagnoses plus drug administrations and drug orders, the pipeline
-works out which [HemOnc](https://hemonc.org) regimens each patient received, when each
-cycle was given, the gaps between cycles, and which drugs could not be explained.
+matches medication administration/order data to [HemOnc](https://hemonc.org) regimens each patient received and
+deviations from standard regimens.
 
-Output is one JSON file per patient (and, optionally, a timeline plot).
+Output is one JSON file per patient.
 
 ## Quick start
 
-Requires Python 3.10 or newer .
+Due to terms of use, the package does not include the HemOnc reference data. 
+Download the HemOnc tables from 
+https://dataverse.harvard.edu/dataverse/HemOnc, 
+then build the reference data once:
 
-The package does not include the HemOnc reference data. Download the HemOnc tables from HemOnc.org (follow their terms
-of use), then build the reference data once (this step needs Python 3.12 or newer):
 
 ```bash
 git clone https://github.com/Hong-Laboratory/oncomatch.git
 cd oncomatch
 pip install -e ".[build]"
-regimen-matching-data build --hemonc-tables /path/to/HemOnc/Tables --out reference_data
+regimen-matching-data build --hemonc-tables /path/to/datavers_files/hemonc_tables/Tables --out reference_data
 regimen-matching -i data/synthetic -o outputs --database_dir reference_data
 ```
 
 This runs the pipeline on a tiny synthetic cohort and writes `outputs/patient_<id>.json`.
-
-The first run on a new reference data folder takes a few minutes longer than later runs: it computes a
-regimen-similarity matrix and caches it as `protocol.similarity.csv` in that folder (about 55 MB; if the folder is
-read-only it goes to `~/.cache/regimen_matching/`).
 
 To run it on your own data:
 

@@ -30,3 +30,16 @@ def test_missing_reference_data_points_to_the_build(synthetic_dir, tmp_path):
         DataModel(pt_data_path=synthetic_dir, db_data_path=str(tmp_path))
     with pytest.raises(FileNotFoundError, match='regimen-matching-data build'):
         DataModel(pt_data_path=synthetic_dir)
+
+
+def test_similarity_cache_from_other_reference_data_is_recomputed(synthetic_dir, reference_dir, tmp_path):
+    import shutil
+    import pandas as pd
+    from regimen_matching.data_model import DataModel
+    database = tmp_path / 'database'
+    shutil.copytree(reference_dir, database)
+    stale = pd.DataFrame([[1.0, 0.0], [0.0, 1.0]], columns=[0, 1], index=[0, 1])
+    stale.to_csv(database / 'protocol.similarity.csv')
+    model = DataModel(synthetic_dir, str(database))
+    assert model.protocol_similarity.shape == (len(model.RG_uniq), len(model.RG_uniq))
+    assert pd.read_csv(database / 'protocol.similarity.csv', index_col=0).shape == model.protocol_similarity.shape

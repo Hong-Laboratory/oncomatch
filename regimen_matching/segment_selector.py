@@ -1,3 +1,4 @@
+import logging
 import pandas as pd
 import numpy as np
 from collections import Counter
@@ -254,6 +255,10 @@ class SegmentSelector:
                     protocol_array = self.protocol_selector.assign(cycle_array)
                 except Exception as e:
                     raise(e)
+                if protocol_array is None:
+                    logging.warning("No protocol contains or resembles the cycles of patient %s starting on day %s; "
+                                    "they are left unassigned", patient_id, subdf['Segment_start'].iloc[0])
+                    continue
 
                 #### we will need to collapse
                 ### back to single regimens
@@ -291,6 +296,8 @@ class SegmentSelector:
                 else:
                     cycle_final = pd.concat([cycle_final,protocol_condensed],axis = 0).reset_index(drop = True)
 
+        if cycle_final.empty:
+            return None, cycle_final, None
         cycle_final['Therapy_line'] = cycle_final.groupby('Diagnosis')['Protocol_Start'].rank(method='first')
         return None,cycle_final,None #### adjusted output with protocols
         #return segs_final, cycle_final, Dx_final
