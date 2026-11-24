@@ -205,11 +205,11 @@ class ProtocolSelector:
             if cc in self.regimen_data.cycle2protocol
             for xx in self.regimen_data.cycle2protocol[cc]
         )
-        protocol_df = self.regimen_data.protocol_rg_df.loc[list(protocol_indices)]
-        return {
-            indx: list(row["Index_Order"])
-            for indx, row in protocol_df.iterrows()
-        }
+        protocol_df = self.regimen_data.protocol_rg_df.loc[sorted(protocol_indices)]
+        protocols = {indx: list(row["Index_Order"]) for indx, row in protocol_df.iterrows()}
+        simplest_first = sorted(protocols, key=lambda indx: (len(set(_defined_cycles(protocols[indx]))),
+                                                             len(_defined_cycles(protocols[indx])), indx))
+        return {indx: protocols[indx] for indx in simplest_first}
 
 
     def assign(self, df: pd.DataFrame) -> pd.DataFrame:

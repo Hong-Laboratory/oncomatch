@@ -1,3 +1,9 @@
+'''
+An example helper script to extract medication orders
+and medication administrations from OMOP database (parquet files) as input
+for regimen matching algorithm
+'''
+
 from pathlib import Path
 import sys, os, shutil, gzip
 import pandas as pd, numpy as np

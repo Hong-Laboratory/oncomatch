@@ -11,6 +11,42 @@ from .utils import protocol_similarity,idf_weights_from_regimens,precompute_sche
 import itertools
 import logging
 
+def prepare_cycles(rg_uniq):
+    cycles = rg_uniq.copy()
+    cycles['Drug_list'] = cycles['iv_drug'] + cycles['po_drug']
+    cycles = cycles.rename(columns={"cycle_len": "Cycle_len"})
+    cycles['Removed_Drugs'] = cycles['Drug_list'].apply(lambda x: any([xx in BAD_DRUGS for xx in x]))
+    for col in ['Binary_IV', 'Binary_PO', 'Binary_fuzzy']:
+        cycles[col] = cycles[col].apply(lambda x: x[[yy for yy in x.columns if yy not in BAD_DRUGS]])
+    for col in ['iv_drug', 'po_drug', 'Drug_list']:
+        cycles[col] = cycles[col].apply(lambda x: [yy for yy in x if yy not in BAD_DRUGS])
+    cycles['Cycle_score'] = cycles.apply(
+        lambda x: np.sum(x.Binary_IV.values) + x.Binary_PO.shape[1] - (0.1 * x.Removed_Drugs) + x.Cycle_len * 0.01,
+        axis=1)
+    return cycles
+
+
+def compute_protocol_similarity(cycle_data):
+    weights = idf_weights_from_regimens([row for x, row in cycle_data.iterrows()])
+    sim_data = precompute_schedule_similarity([row for x, row in cycle_data.iterrows()])
+
+    sim_mat = np.zeros((cycle_data.shape[0], cycle_data.shape[0]))
+    np.fill_diagonal(sim_mat, 1.0)
+    drug2index = {c: set([]) for c in weights}
+    for x, row in cycle_data.iterrows():
+        for c in row.Binary_PO.columns: drug2index[c + '_po'].add(x)
+        for c in row.Binary_fuzzy.columns: drug2index[c + '_iv'].add(x)
+    for dr in drug2index:
+        for ind1, ind2 in itertools.combinations(drug2index[dr], 2):
+            if ind1 == ind2: continue
+            if sim_mat[ind1, ind2] != 0: continue
+            similarity = protocol_similarity(cycle_data.iloc[ind1], cycle_data.iloc[ind2],
+                                             weights=weights, admin_similarities=sim_data)
+            sim_mat[ind1, ind2] = similarity
+            sim_mat[ind2, ind1] = similarity
+    return pd.DataFrame(sim_mat, columns=cycle_data.index, index=cycle_data.index)
+
+
 class DataModel:
     """
     Encapsulates all data loading and processing logic for the cancer treatment regimen analysis.
@@ -137,7 +173,6 @@ class DataModel:
         if self.dose_rg_df is not None and 'Dose_Options' in self.Protocol_RG.columns:
             self.dose_frames = {row.Dose_ID: (row.Dose_IV, row.Dose_PO) for row in self.dose_rg_df.itertuples()}
         
-        # Vectorized operation to create the 'Drug_list'
         self.RG_uniq['Drug_list'] = self.RG_uniq['iv_drug'] + self.RG_uniq['po_drug']
         self.RG_uniq = self.RG_uniq.rename(columns={"cycle_len": "Cycle_len"})
 
@@ -265,9 +300,15 @@ class DataModel:
         user_cache = os.path.join(os.path.expanduser('~'), '.cache', CACHE_DIR_NAME)
         candidates = [os.path.join(self.db_data_path, PROTOCOL_SIM), os.path.join(user_cache, PROTOCOL_SIM)]
         file = next((f for f in candidates if os.path.exists(f)), None)
+        self.protocol_similarity = None
         if file is not None:
-            self.protocol_similarity = pd.read_csv(file,index_col = 0)
-        else:
+            cached = pd.read_csv(file,index_col = 0)
+            if cached.shape == (len(self.RG_uniq), len(self.RG_uniq)):
+                self.protocol_similarity = cached
+            else:
+                logging.warning("%s has %s rows but the reference data has %d cycle templates (it was made from "
+                                "other reference data); recomputing it", file, cached.shape[0], len(self.RG_uniq))
+        if self.protocol_similarity is None:
             logging.warning("Computing the protocol similarity matrix (one-time, takes a few minutes)")
             self.protocol_similarity = self._create_protocol_matrix()
             for file in candidates:
@@ -283,31 +324,7 @@ class DataModel:
 
 
     def _create_protocol_matrix(self):
-        cycle_data =  self.RG_uniq
-        weights = idf_weights_from_regimens([row for x, row in cycle_data.iterrows()])
-        sim_data = precompute_schedule_similarity([row for x, row in cycle_data.iterrows()])
-
-        sim_mat = np.zeros((cycle_data.shape[0],cycle_data.shape[0]))
-        np.fill_diagonal(sim_mat, 1.0)
-        drug2index = {c:set([]) for c in weights}
-        for x,row in cycle_data.iterrows():
-            for c in row.Binary_PO.columns: drug2index[c+'_po'].add(x)
-            for c in row.Binary_fuzzy.columns: drug2index[c + '_iv'].add(x)
-        ### put this in the data model and calculate once...
-        for dr in drug2index:
-            comps = itertools.combinations(drug2index[dr],2)
-            for ind1,ind2 in comps:
-                if ind1 == ind2: continue
-                if sim_mat[ind1,ind2] != 0: continue
-                row1 = cycle_data.iloc[ind1]
-                row2 = cycle_data.iloc[ind2]
-                similarity = protocol_similarity(row1,row2,
-                weights = weights,admin_similarities = sim_data)
-                sim_mat[ind1,ind2] = similarity
-                sim_mat[ind2,ind1] = similarity
-
-        cycle_similarity = pd.DataFrame(sim_mat,columns = cycle_data.index, index = cycle_data.index)
-        return cycle_similarity
+        return compute_protocol_similarity(self.RG_uniq)
 
     def score_cycles(self):
         ### small offset for removed drugs is to preference the cleaner cycles if otherwise identical

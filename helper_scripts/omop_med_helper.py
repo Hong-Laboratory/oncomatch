@@ -1,7 +1,7 @@
 #! /usr/bin/env python
 '''
-Helper script to extract medication orders
-and medication administrations from OMOP database as input
+An example helper script to extract medication orders
+and medication administrations from OMOP database (parquet files) as input
 for reigmen matching algorithm
 
 Usage
